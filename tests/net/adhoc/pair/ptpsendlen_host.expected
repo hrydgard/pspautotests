@@ -1,0 +1,20 @@
+sceNetAdhocInit: 00000000
+Role: host
+sceNetAdhocctlInit: 00000000
+sceWlanGetEtherAddr: 00000000, switch 1
+Create group: 00000000, event 1 (error 00000000), state 1
+Peers: 1
+
+Non-blocking sends into a full buffer:
+  Accept: ok
+  Stream: ended with 80410715, pattern intact, matches what the sender counted
+
+Sends bigger than the buffer:
+  Accept: ok
+  Stream: ended with 80410715, pattern intact, matches what the sender counted
+
+After the peer closes:
+  Accept: ok
+  Send 3000: 00000000
+  Close: 00000000
+Leave group: 00000000, event 2, state 0
