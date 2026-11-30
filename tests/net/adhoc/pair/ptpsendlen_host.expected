@@ -17,4 +17,8 @@ After the peer closes:
   Accept: ok
   Send 3000: 00000000
   Close: 00000000
+
+Buffer size 0:
+  Accept: ok
+  Stream: ended with 80410715, pattern intact, matches what the sender counted
 Leave group: 00000000, event 2, state 0

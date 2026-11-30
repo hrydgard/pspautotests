@@ -257,6 +257,42 @@ static void testClosed() {
 #endif
 }
 
+// Both sides open with a buffer size of 0, which PtpOpen and PtpListen accept.
+static void testZero() {
+	printf("\nBuffer size 0:\n");
+#if HOST
+	int listener = sceNetAdhocPtpListen(&localMac, PTP_PORT + 3, 0, 200000, 5, 1, 0);
+	pairSync(30);
+	int id = sceNetAdhocPtpAccept(listener, NULL, NULL, 5000000, 0);
+	printf("  Accept: %s\n", id > 0 ? "ok" : "failed");
+	sceNetAdhocPtpClose(listener, 0);
+	pairSync(31);
+	// The client sends now, then waits while this reads.
+	pairSync(32);
+	checkStream(id, "Stream");
+	pairSync(33);
+	sceNetAdhocPtpClose(id, 0);
+#else
+	pairSync(30);
+	int id = sceNetAdhocPtpOpen(&localMac, PTP_PORT + 3, &peerMac, PTP_PORT + 3, 0, 200000, 5, 0);
+	printf("  Connect: %08x\n", sceNetAdhocPtpConnect(id, 5000000, 0));
+	sent = 0;
+	pairSync(31);
+	int len;
+	int result = sendStream(id, 100, 0, 1, &len);
+	printSend("Non-blocking 100", result, len, 100);
+	result = sendStream(id, 4000, 0, 1, &len);
+	printSend("Non-blocking 4000", result, len, 4000);
+	result = sendStream(id, 100, 300000, 0, &len);
+	printSend("Blocking 100, 300 ms", result, len, 100);
+	pairSync(32);
+	sceKernelDelayThread(300000);
+	tellTotal();
+	pairSync(33);
+	sceNetAdhocPtpClose(id, 0);
+#endif
+}
+
 int main(int argc, char *argv[]) {
 	if (!pairStartup()) {
 		pairShutdown();
@@ -266,6 +302,7 @@ int main(int argc, char *argv[]) {
 	testFull();
 	testBig();
 	testClosed();
+	testZero();
 	sceNetAdhocPdpDelete(pdp, 0);
 	pairShutdown();
 	return 0;

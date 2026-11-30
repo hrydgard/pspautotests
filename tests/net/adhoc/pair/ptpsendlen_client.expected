@@ -29,4 +29,10 @@ After the peer closes:
   Recv, nothing left, 200 ms: 8041070c, len all of it
   Non-blocking send 1000: 8041070c, len 0
   Blocking send 1000, 200 ms: 8041070c, len 0
+
+Buffer size 0:
+  Connect: 00000000
+  Non-blocking 100: 80410709, len 0
+  Non-blocking 4000: 80410709, len 0
+  Blocking 100, 300 ms: 80410715, len 0
 Leave group: 00000000, event 2, state 0
