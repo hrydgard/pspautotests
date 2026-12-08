@@ -1,0 +1,80 @@
+setup 00000000
+Translation 0400
+Pixel mode 0:
+  Reference: 00000000
+  Mirror 00000000:
+   sceMpegBaseCscAvc: 00000000
+    read linearly: ^0000 x512
+   CPU copy:
+    read linearly: ^0000 x512
+   sceDmacMemcpy: 00000000
+    read linearly: ^0000 x512
+  Mirror 00200000:
+   sceMpegBaseCscAvc: 00000000
+    read linearly: ^2040 x512
+    read through the mirror: ^0000 x512
+   CPU copy:
+    read linearly: ^2040 x512
+    read through the mirror: ^0000 x512
+   sceDmacMemcpy: 00000000
+    read linearly: ^2040 x512
+    read through the mirror: ^0000 x512
+  Mirror 00400000:
+   sceMpegBaseCscAvc: 00000000
+    read linearly: ^0000 x512
+    read through the mirror: ^0000 x512
+   CPU copy:
+    read linearly: ^0000 x512
+    read through the mirror: ^0000 x512
+   sceDmacMemcpy: 00000000
+    read linearly: ^0000 x512
+    read through the mirror: ^0000 x512
+  Mirror 00600000:
+   sceMpegBaseCscAvc: 00000000
+    read linearly: ^2020 x32 ^2200 x32 ^2040 x32 ^2260 x32 ^20e0 x32 ^22c0 x32 ^2080 x32 ^22a0 x32 ^21a0 x32 ^2380 x32 ^21c0 x32 ^23e0 x32 ^2160 x32 ^2340 x32 ^2100 x32 ^2320 x32
+    read through the mirror: ^0000 x512
+   CPU copy:
+    read linearly: ^2020 x32 ^2200 x32 ^2040 x32 ^2260 x32 ^20e0 x32 ^22c0 x32 ^2080 x32 ^22a0 x32 ^21a0 x32 ^2380 x32 ^21c0 x32 ^23e0 x32 ^2160 x32 ^2340 x32 ^2100 x32 ^2320 x32
+    read through the mirror: ^0000 x512
+   sceDmacMemcpy: 00000000
+    read linearly: ^2020 x32 ^2200 x32 ^2040 x32 ^2260 x32 ^20e0 x32 ^22c0 x32 ^2080 x32 ^22a0 x32 ^21a0 x32 ^2380 x32 ^21c0 x32 ^23e0 x32 ^2160 x32 ^2340 x32 ^2100 x32 ^2320 x32
+    read through the mirror: ^0000 x512
+Pixel mode 1:
+  Reference: 00000000
+  Mirror 00000000:
+   sceMpegBaseCscAvc: 00000000
+    read linearly: ^0000 x256 untouched x256
+   CPU copy:
+    read linearly: ^0000 x256 untouched x256
+   sceDmacMemcpy: 00000000
+    read linearly: ^0000 x256 untouched x256
+  Mirror 00200000:
+   sceMpegBaseCscAvc: 00000000
+    read linearly: ^2040 x256 untouched x256
+    read through the mirror: ^0000 x256
+   CPU copy:
+    read linearly: ^2040 x256 untouched x256
+    read through the mirror: ^0000 x256
+   sceDmacMemcpy: 00000000
+    read linearly: ^2040 x256 untouched x256
+    read through the mirror: ^0000 x256
+  Mirror 00400000:
+   sceMpegBaseCscAvc: 00000000
+    read linearly: ^0000 x256 untouched x256
+    read through the mirror: ^0000 x256
+   CPU copy:
+    read linearly: ^0000 x256 untouched x256
+    read through the mirror: ^0000 x256
+   sceDmacMemcpy: 00000000
+    read linearly: ^0000 x256 untouched x256
+    read through the mirror: ^0000 x256
+  Mirror 00600000:
+   sceMpegBaseCscAvc: 00000000
+    read linearly: ^2020 x16 ^2200 x16 ^2040 x16 ^2260 x16 ^20e0 x16 ^22c0 x16 ^2080 x16 ^22a0 x16 ^21a0 x16 ^2380 x16 ^21c0 x16 ^23e0 x16 ^2160 x16 ^2340 x16 ^2100 x16 ^2320 x16 untouched x256
+    read through the mirror: ^0000 x256
+   CPU copy:
+    read linearly: ^2020 x16 ^2200 x16 ^2040 x16 ^2260 x16 ^20e0 x16 ^22c0 x16 ^2080 x16 ^22a0 x16 ^21a0 x16 ^2380 x16 ^21c0 x16 ^23e0 x16 ^2160 x16 ^2340 x16 ^2100 x16 ^2320 x16 untouched x256
+    read through the mirror: ^0000 x256
+   sceDmacMemcpy: 00000000
+    read linearly: ^2020 x16 ^2200 x16 ^2040 x16 ^2260 x16 ^20e0 x16 ^22c0 x16 ^2080 x16 ^22a0 x16 ^21a0 x16 ^2380 x16 ^21c0 x16 ^23e0 x16 ^2160 x16 ^2340 x16 ^2100 x16 ^2320 x16 untouched x256
+    read through the mirror: ^0000 x256

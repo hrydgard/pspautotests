@@ -66,3 +66,7 @@ IMPORT_FUNC  "sceMpegbase",0x492B5E4B,sceMpegBaseCscInit
 IMPORT_FUNC  "sceMpegbase",0x91929A21,sceMpegBaseCscAvc
 IMPORT_FUNC  "sceMpegbase",0xBE45C284,sceMpegBaseYCrCbCopyVme
 IMPORT_FUNC  "sceMpegbase",0xCE8EB837,sceMpegBaseCscVme
+IMPORT_FUNC  "sceMpegbase",0x0530BE4E,sceMpegBaseCscSetPixelMode
+
+IMPORT_START "sceDmac",0x40010000
+IMPORT_FUNC  "sceDmac",0x617F3FE6,sceDmacMemcpy

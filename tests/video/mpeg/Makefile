@@ -1,4 +1,4 @@
-TARGETS = basic playertiming deletetiming decodeend avcdetail cscavc cscvme decoderepeat
+TARGETS = basic playertiming deletetiming decodeend avcdetail cscavc cscvme decoderepeat cscmirror
 EXTRA_OBJS = mpeg-imports.o shared.o sas-imports.o
 EXTRA_LIBS = -lpspaudio -lpsppower
 
