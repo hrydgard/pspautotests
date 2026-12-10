@@ -1,0 +1,61 @@
+sceNetAdhocInit: 00000000
+Role: client
+sceNetAdhocctlInit: 00000000
+sceWlanGetEtherAddr: 00000000, switch 1
+Scan: found the group
+  Scan info: channel 1/6/11, mode 0, bssid low bits 2
+Join: 00000000, event 1 (error 00000000), state 1
+  BSSID is the scanned one: yes
+Peers: 1
+
+Host cancels its partner:
+  Create: ok
+  Start: 00000000
+  Got HELLO: yes
+  SelectTarget: 00000000
+  Got ESTABLISHED: yes
+  Events, without hellos and LEAVEs:
+  LEAVEs: at most one
+  HELLOs from the peer since: some
+  Members: 1
+  Paired up again: yes
+  Members: 2
+
+Client cancels its partner:
+  Create: ok
+  Start: 00000000
+  Got HELLO: yes
+  SelectTarget: 00000000
+  Got ESTABLISHED: yes
+  CancelTarget: 00000000
+  Events, without hellos and LEAVEs:
+  LEAVEs: at most one
+  HELLOs from the peer since: some
+  Members: 1
+  Paired up again: yes
+  Members: 2
+
+Host cancels, then stops:
+  Create: ok
+  Start: 00000000
+  Got HELLO: yes
+  SelectTarget: 00000000
+  Got ESTABLISHED: yes
+  Got BYE: yes
+  Events, without hellos and LEAVEs: 10
+  Members: 1
+
+Host times out a partner that's still there:
+  Create: ok
+  Start: 00000000
+  Got HELLO: yes
+  SelectTarget: 00000000
+  Got ESTABLISHED: yes
+  TIMEOUTs: at most one
+  LEAVEs: at most one
+  Members: 1 after a TIMEOUT or LEAVE, else 2
+
+A peer known only from its hellos goes quiet:
+  Create: ok
+  Start: 00000000
+Leave group: 00000000, event 2, state 0

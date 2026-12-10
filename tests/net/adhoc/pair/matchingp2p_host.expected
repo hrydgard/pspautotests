@@ -1,0 +1,61 @@
+sceNetAdhocInit: 00000000
+Role: host
+sceNetAdhocctlInit: 00000000
+sceWlanGetEtherAddr: 00000000, switch 1
+Create group: 00000000, event 1 (error 00000000), state 1
+Peers: 1
+
+Host cancels its partner:
+  Create: ok
+  Start: 00000000
+  Got REQUEST: yes
+  SelectTarget: 00000000
+  Got ESTABLISHED: yes
+  CancelTarget: 00000000
+  Events, without hellos and LEAVEs:
+  LEAVEs: at most one
+  HELLOs from the peer since: some
+  Members: 1
+  Paired up again: yes
+  Members: 2
+
+Client cancels its partner:
+  Create: ok
+  Start: 00000000
+  Got REQUEST: yes
+  SelectTarget: 00000000
+  Got ESTABLISHED: yes
+  Events, without hellos and LEAVEs:
+  LEAVEs: at most one
+  HELLOs from the peer since: some
+  Members: 1
+  Paired up again: yes
+  Members: 2
+
+Host cancels, then stops:
+  Create: ok
+  Start: 00000000
+  Got REQUEST: yes
+  SelectTarget: 00000000
+  Got ESTABLISHED: yes
+  CancelTarget: 00000000
+  Stop: 00000000
+  Events, without hellos and LEAVEs:
+
+Host times out a partner that's still there:
+  Create: ok
+  Start: 00000000
+  Got REQUEST: yes
+  SelectTarget: 00000000
+  Got ESTABLISHED: yes
+  TIMEOUTs: at most one
+  LEAVEs: at most one
+  Members: 1 after a TIMEOUT or LEAVE, else 2
+
+A peer known only from its hellos goes quiet:
+  Create: ok
+  Start: 00000000
+  Got HELLO: yes
+  TIMEOUTs: 0
+  Events, without hellos and LEAVEs:
+Leave group: 00000000, event 2, state 0
