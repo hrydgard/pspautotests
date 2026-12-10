@@ -1,0 +1,47 @@
+socket:
+  Type 0, protocol 0: -1, errno 123
+  Type 1, protocol 0: a socket, SO_TYPE 1 (0)
+  Type 2, protocol 0: a socket, SO_TYPE 2 (0)
+  Type 3, protocol 0: a socket, SO_TYPE 3 (0)
+  Type 4, protocol 0: -1, errno 123
+  Type 5, protocol 0: -1, errno 123
+  Type 7, protocol 0: -1, errno 123
+  Type 8, protocol 0: -1, errno 123
+  Type 9, protocol 0: -1, errno 123
+  Type 10, protocol 0: a socket, SO_TYPE 10 (0)
+  Type 11, protocol 0: -1, errno 123
+  Type 12, protocol 0: -1, errno 123
+  Type 10, protocol 6: a socket, SO_TYPE 10 (0)
+  Type 10, protocol 17: -1, errno 123
+
+Type 10 listener, type 10 client:
+  bind: 0
+  listen: 0
+  connect: -1, errno 119
+  writable within 1s: 1, SO_ERROR 0
+  accept: a socket, SO_TYPE 10
+  send 10: 10
+  send 10 more: 10
+  server recv 256: 10, first byte 01
+  server recv 256 again: 10, first byte 0b
+  server recv with nothing there: -1, ready 0, errno 11
+  send 100: 100
+  server recv 30: 30, first byte 01
+  server recv 256: 70, first byte 1f
+  server send 6: 6
+  client recv 256: 6, first byte 1f
+  client recv after the server closed: 0, first byte 00
+
+TCP listener, type 10 client:
+  bind: 0
+  listen: 0
+  connect: -1, errno 119
+  writable within 1s: 0, SO_ERROR 0
+  accept: -1, errno 11
+
+Type 10 listener, TCP client:
+  bind: 0
+  listen: 0
+  connect: -1, errno 119
+  writable within 1s: 0, SO_ERROR 0
+  accept: -1, errno 11
