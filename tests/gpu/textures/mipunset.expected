@@ -1,0 +1,15 @@
+[x] 8888:
+[r]   8888, const 1, level 1 valid: 00000000, 0000ff00 0000ff00
+[r]   8888, auto, level 1 valid: 00000000, 0000ff00 0000ff00
+[r]   8888, const 1, level 1 stride 0: 00000000, 0000ff00 0000ff00
+[r]   8888, auto, level 1 stride 0: 00000000, 0000ff00 0000ff00
+[r]   8888, const 1, level 1 size 1x1: 00000000, 0000ff00 0000ff00
+[r]   8888, auto, level 1 size 1x1: 00000000, 0000ff00 0000ff00
+
+[x] DXT1:
+[r]   DXT1, const 1, level 1 valid: 00000000, 0000fc00 0000fc00
+[r]   DXT1, auto, level 1 valid: 00000000, 0000fc00 0000fc00
+[r]   DXT1, const 1, level 1 stride 0: 00000000, 0000fc00 0000fc00
+[r]   DXT1, auto, level 1 stride 0: 00000000, 0000fc00 0000fc00
+[r]   DXT1, const 1, level 1 size 1x1: 00000000, 0000fc00 0000fc00
+[r]   DXT1, auto, level 1 size 1x1: 00000000, 0000fc00 0000fc00

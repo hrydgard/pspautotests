@@ -1,4 +1,4 @@
-TARGETS = mipinvalid mipmap rotate size
+TARGETS = mipinvalid mipmap mipunset rotate size
 EXTRA_OBJS = ../../dmac/dmac-imports.o
 
 COMMON_DIR = ../../../common
