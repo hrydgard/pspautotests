@@ -40,6 +40,7 @@ __depth.bin
 
 libpsmfplayer.prx
 psmf.prx
+libfont.prx
 usbhostfs_pc.exe.stackdump
 
 # For VS Code

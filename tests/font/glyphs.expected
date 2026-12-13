@@ -1,0 +1,1631 @@
+Fonts: 18
+Font 0:
+  info 00000000: max 19x20 bpp=4 charmap=9778 shadowmap=0
+    I: w=1161 h=1251 a=1013 d=-139 lx=1008 by=1204 cx=-580 ty=1151 ax=1198 ay=1152
+    F*64: w=1161 h=1251 a=1013 d=-139 lx=1008 by=1204 cx=-580 ty=1151 ax=1198 ay=1152
+    style: H*64=648 V*64=648 res*64=8192,8192 fam=1 style=103 sub=0 lang=1 region=0 country=1 'FTT-NewRodin Pro DB' 'jpn0.pgf' attr=0 expire=0
+  0020: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,1014 adv=397,1152 sf=0046 sid=1
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 8x8 @-3,3 m=0x0 a=0 d=0 bh=0,0 bv=0,1014 adv=397,1152 sf=0046 sid=1
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  0041: 15x15 @0,14 m=936x916 a=896 d=-20 bh=18,896 bv=-468,118 adv=972,1152 sf=0051 sid=20
+        img 4=3ea4cebc 4r=d2063dc5 8=2db72fc2 24=52965dc5 32=38699dc5 sub=8a792fe6,1be3e21e,203537e2
+        shadow 15x15 @-3,10 m=936x916 a=896 d=-20 bh=18,896 bv=-468,118 adv=972,1152 sf=0051 sid=20
+        shadow img 8=c0ab5cc3 4=9832532b sub=200500e7
+  0067: 13x16 @0,12 m=763x917 a=705 d=-212 bh=38,705 bv=-381,309 adv=818,1152 sf=0051 sid=52
+        img 4=81321436 4r=d2063dc5 8=f3b81334 24=52965dc5 32=38699dc5 sub=66b376e0,94376dd8,75ebf9cc
+        shadow 14x16 @-3,9 m=763x917 a=705 d=-212 bh=38,705 bv=-381,309 adv=818,1152 sf=0051 sid=52
+        shadow img 8=2a226c25 4=0c9db2ab sub=ea17e47b
+  3000: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,1014 adv=1152,1152 sf=0043 sid=1
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 8x8 @-3,3 m=0x0 a=0 d=0 bh=0,0 bv=0,1014 adv=1152,1152 sf=0043 sid=1
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  3042: 17x18 @1,16 m=1012x1078 a=962 d=-116 bh=82,962 bv=-506,52 adv=1152,1152 sf=002c sid=133
+        img 4=80258ab1 4r=d2063dc5 8=cc577442 24=52965dc5 32=38699dc5 sub=03759b62,0a7cfb9a,e7d716f4
+        shadow 16x17 @-3,11 m=1012x1078 a=962 d=-116 bh=82,962 bv=-506,52 adv=1152,1152 sf=002c sid=133
+        shadow img 8=5fe078b1 4=7e4ff2de sub=b39620e9
+  3093: 18x16 @0,15 m=1073x1014 a=953 d=-61 bh=52,953 bv=-536,61 adv=1152,1152 sf=002c sid=214
+        img 4=fcdc7c5d 4r=d2063dc5 8=7f24ae63 24=52965dc5 32=38699dc5 sub=fe543881,5a9f3141,80764d73
+        shadow 17x16 @-3,11 m=1073x1014 a=953 d=-61 bh=52,953 bv=-536,61 adv=1152,1152 sf=002c sid=214
+        shadow img 8=6e8c2ce6 4=582634ce sub=70471e1c
+  30a2: 16x16 @1,14 m=1011x941 a=870 d=-71 bh=68,870 bv=-505,144 adv=1152,1152 sf=002d sid=221
+        img 4=8924e7f5 4r=d2063dc5 8=b3bbb574 24=52965dc5 32=38699dc5 sub=e75d368a,c6cb60ca,1ca230be
+        shadow 16x16 @-3,10 m=1011x941 a=870 d=-71 bh=68,870 bv=-505,144 adv=1152,1152 sf=002d sid=221
+        shadow img 8=7427beba 4=b41446cc sub=0b399630
+  30f3: 16x15 @1,14 m=964x921 a=870 d=-51 bh=122,870 bv=-482,144 adv=1152,1152 sf=002d sid=302
+        img 4=d73233c0 4r=d2063dc5 8=1c6bfd7b 24=52965dc5 32=38699dc5 sub=b957b62f,9dd734bf,be6340e9
+        shadow 16x15 @-3,10 m=964x921 a=870 d=-51 bh=122,870 bv=-482,144 adv=1152,1152 sf=002d sid=302
+        shadow img 8=630b39b6 4=c77bc1d3 sub=7c66e9d2
+  4e00: 18x3 @0,9 m=1044x117 a=514 d=397 bh=55,514 bv=-522,500 adv=1152,1152 sf=002b sid=310
+        img 4=893c87fd 4r=d2063dc5 8=2ad26ab6 24=52965dc5 32=38699dc5 sub=0980f232,1884145a,ec6b2fce
+        shadow 16x9 @-3,7 m=1044x117 a=514 d=397 bh=55,514 bv=-522,500 adv=1152,1152 sf=002b sid=310
+        shadow img 8=e106b6b2 4=3e9bb6e9 sub=9479370c
+  65e5: 14x17 @2,15 m=836x1053 a=947 d=-106 bh=165,947 bv=-418,67 adv=1152,1152 sf=002b sid=80
+        img 4=62308fe4 4r=d2063dc5 8=a29deb02 24=52965dc5 32=38699dc5 sub=005f79c0,3b5099a0,443ca1f4
+        shadow 17x16 @-3,11 m=836x1053 a=947 d=-106 bh=165,947 bv=-418,67 adv=1152,1152 sf=002b sid=80
+        shadow img 8=d3f32dab 4=be1cb7fe sub=7834d061
+  6f22: 18x18 @0,16 m=1087x1089 a=983 d=-106 bh=33,983 bv=-543,31 adv=1152,1152 sf=002b sid=359
+        img 4=c0520912 4r=d2063dc5 8=00f7e8b4 24=52965dc5 32=38699dc5 sub=1537315a,a905d972,aabf2f0a
+        shadow 16x17 @-3,11 m=1087x1089 a=983 d=-106 bh=33,983 bv=-543,31 adv=1152,1152 sf=002b sid=359
+        shadow img 8=730e8dee 4=3b480c37 sub=b8cea318
+  9f8d: 18x18 @0,16 m=1091x1090 a=983 d=-107 bh=31,983 bv=-545,31 adv=1152,1152 sf=002b sid=131
+        img 4=d2b117a1 4r=d2063dc5 8=8994768e 24=52965dc5 32=38699dc5 sub=adf17700,159bafb8,25e7a5d8
+        shadow 17x17 @-3,11 m=1091x1090 a=983 d=-107 bh=31,983 bv=-545,31 adv=1152,1152 sf=002b sid=131
+        shadow img 8=a165df99 4=4204674a sub=11147779
+  ff01: 4x17 @7,15 m=188x1008 a=942 d=-66 bh=478,942 bv=-94,72 adv=1152,1152 sf=0046 sid=361
+        img 4=b68a6ddb 4r=d2063dc5 8=ad94acad 24=52965dc5 32=38699dc5 sub=de711843,b544e11b,c7793da1
+        shadow 10x16 @0,11 m=188x1008 a=942 d=-66 bh=478,942 bv=-94,72 adv=1152,1152 sf=0046 sid=361
+        shadow img 8=48d46aaa 4=a168befa sub=9100dfb4
+  ff21: 16x15 @1,14 m=936x916 a=896 d=-20 bh=108,896 bv=-468,118 adv=1152,1152 sf=0051 sid=393
+        img 4=e5837b6a 4r=d2063dc5 8=d953f56f 24=52965dc5 32=38699dc5 sub=6ebe532d,c225050d,bc87895f
+        shadow 16x15 @-3,10 m=936x916 a=896 d=-20 bh=108,896 bv=-468,118 adv=1152,1152 sf=0051 sid=393
+        shadow img 8=ba918536 4=91aea504 sub=0a0de4da
+  2605: 18x18 @0,16 m=1142x1084 a=1010 d=-74 bh=5,1010 bv=-571,4 adv=1152,1152 sf=0006 sid=73
+        img 4=642b146c 4r=d2063dc5 8=0ac36227 24=52965dc5 32=38699dc5 sub=4eaac3fd,41173b65,9116b899
+        shadow 13x16 @-1,11 m=1142x1084 a=1010 d=-74 bh=5,1010 bv=-571,4 adv=1152,1152 sf=0006 sid=73
+        shadow img 8=f9eab5d5 4=51b20993 sub=3f757501
+  00e9: 12x16 @0,15 m=691x980 a=947 d=-33 bh=54,947 bv=-345,67 adv=799,1152 sf=0051 sid=72
+        img 4=ea571a5b 4r=d2063dc5 8=351a5105 24=52965dc5 32=38699dc5 sub=d961e937,4d06eaf7,341eda11
+        shadow 15x16 @-3,11 m=691x980 a=947 d=-33 bh=54,947 bv=-345,67 adv=799,1152 sf=0051 sid=72
+        shadow img 8=0a9aec56 4=1be3eba8 sub=cd8006e6
+  ac00: 9x1 @0,-2 m=576x55 a=-137 d=-192 bh=0,-137 bv=-288,1151 adv=576,1152 sf=004e sid=7
+        img 4=900a1eeb 4r=d2063dc5 8=488c872b 24=52965dc5 32=38699dc5 sub=1a5e3a2b,cb89638b,7781fc03
+        shadow 10x11 @-3,5 m=576x55 a=-137 d=-192 bh=0,-137 bv=-288,1151 adv=576,1152 sf=004e sid=7
+        shadow img 8=b1042837 4=2d65f31e sub=7be9e24d
+  0000: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  ffff: 3x18 @3,16 m=110x1055 a=965 d=-90 bh=233,965 bv=-55,49 adv=576,1152 sf=0006 sid=0
+        img 4=70e412ed 4r=d2063dc5 8=84e0ea48 24=52965dc5 32=38699dc5 sub=9841df58,f951cc00,ee12be28
+        shadow 0x0 @0,0 m=110x1055 a=965 d=-90 bh=233,965 bv=-55,49 adv=576,1152 sf=0006 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+Font 1:
+  info 00000000: max 23x20 bpp=4 charmap=324 shadowmap=0
+    I: w=1455 h=1222 a=863 d=-196 lx=195 by=1202 cx=-727 ty=18 ax=1585 ay=1094
+    F*64: w=1455 h=1222 a=863 d=-196 lx=195 by=1202 cx=-727 ty=18 ax=1585 ay=1094
+    style: H*64=648 V*64=648 res*64=8192,8192 fam=1 style=1 sub=0 lang=2 region=0 country=1 'FTT-NewRodin Pro Latin' 'ltn0.pgf' attr=0 expire=0
+  0020: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,17 adv=397,1094 sf=0046 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 8x8 @-3,3 m=0x0 a=0 d=0 bh=0,0 bv=0,17 adv=397,1094 sf=0046 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  0021: 4x16 @0,15 m=170x917 a=897 d=-20 bh=51,897 bv=-85,18 adv=278,1094 sf=0046 sid=1
+        img 4=65f1c858 4r=d2063dc5 8=619714dd 24=52965dc5 32=38699dc5 sub=cd72af05,b4a7fdcd,71f4a871
+        shadow 10x16 @-3,11 m=170x917 a=897 d=-20 bh=51,897 bv=-85,18 adv=278,1094 sf=0046 sid=1
+        shadow img 8=6c1828c6 4=4fc7edf8 sub=62d51904
+  0030: 14x16 @0,15 m=806x959 a=918 d=-41 bh=63,918 bv=-403,17 adv=940,1094 sf=0052 sid=16
+        img 4=caf3ae8d 4r=d2063dc5 8=6efdb77f 24=52965dc5 32=38699dc5 sub=7dfe0f87,900c2f4f,24320e03
+        shadow 15x16 @-3,11 m=806x959 a=918 d=-41 bh=63,918 bv=-403,17 adv=940,1094 sf=0052 sid=16
+        shadow img 8=1d78e4d3 4=2fb3161d sub=b093d635
+  0041: 15x15 @0,14 m=936x916 a=896 d=-20 bh=18,896 bv=-468,18 adv=972,1094 sf=0051 sid=33
+        img 4=3ea4cebc 4r=d2063dc5 8=2db72fc2 24=52965dc5 32=38699dc5 sub=8a792fe6,1be3e21e,203537e2
+        shadow 15x15 @-3,10 m=936x916 a=896 d=-20 bh=18,896 bv=-468,18 adv=972,1094 sf=0051 sid=33
+        shadow img 8=c0ab5cc3 4=9832532b sub=200500e7
+  0057: 19x15 @0,14 m=1161x914 a=896 d=-18 bh=20,896 bv=-580,18 adv=1198,1094 sf=0051 sid=55
+        img 4=9ab2edcc 4r=d2063dc5 8=5f6acd5a 24=52965dc5 32=38699dc5 sub=110b42dc,d140cfa4,8279a7a4
+        shadow 17x15 @-3,10 m=1161x914 a=896 d=-18 bh=20,896 bv=-580,18 adv=1198,1094 sf=0051 sid=55
+        shadow img 8=f13608ba 4=9210d3f0 sub=5452d38c
+  0061: 12x12 @0,11 m=681x725 a=689 d=-36 bh=46,689 bv=-340,17 adv=783,1094 sf=0051 sid=65
+        img 4=a52ed55d 4r=d2063dc5 8=c6287d28 24=52965dc5 32=38699dc5 sub=bd2906aa,1986cc42,81ce435c
+        shadow 14x14 @-3,9 m=681x725 a=689 d=-36 bh=46,689 bv=-340,17 adv=783,1094 sf=0051 sid=65
+        shadow img 8=5f5893cb 4=e770549e sub=9f6cea39
+  0067: 13x16 @0,12 m=763x917 a=705 d=-212 bh=38,705 bv=-381,17 adv=818,1094 sf=0051 sid=71
+        img 4=b5f9fdf5 4r=d2063dc5 8=a0a5f2b5 24=52965dc5 32=38699dc5 sub=0463f52f,4f9ce54f,6e1e10d7
+        shadow 14x16 @-3,9 m=763x917 a=705 d=-212 bh=38,705 bv=-381,17 adv=818,1094 sf=0051 sid=71
+        shadow img 8=50130e6c 4=7d36c705 sub=3f73ffe0
+  006a: 6x18 @0,14 m=319x1103 a=896 d=-207 bh=5,896 bv=-159,18 adv=393,1094 sf=0051 sid=74
+        img 4=860f71e8 4r=d2063dc5 8=8f2e81f6 24=52965dc5 32=38699dc5 sub=e698ef14,e2416fdc,d60cf33c
+        shadow 11x17 @-3,10 m=319x1103 a=896 d=-207 bh=5,896 bv=-159,18 adv=393,1094 sf=0051 sid=74
+        shadow img 8=a3fdaa0f 4=aa9e1d2c sub=4ef86cff
+  0071: 12x15 @0,11 m=681x918 a=692 d=-226 bh=52,692 bv=-340,18 adv=824,1094 sf=0051 sid=81
+        img 4=33e2407a 4r=d2063dc5 8=8240cf07 24=52965dc5 32=38699dc5 sub=d68420cf,c588d337,ded2d6e3
+        shadow 14x15 @-3,9 m=681x918 a=692 d=-226 bh=52,692 bv=-340,18 adv=824,1094 sf=0051 sid=81
+        shadow img 8=11338834 4=feff4b83 sub=630d217e
+  0079: 12x15 @0,11 m=698x876 a=676 d=-200 bh=22,676 bv=-349,17 adv=738,1094 sf=0051 sid=89
+        img 4=1686421b 4r=d2063dc5 8=2ef77d4d 24=52965dc5 32=38699dc5 sub=93e09c21,7ea965b9,c5c0910b
+        shadow 14x15 @-3,9 m=698x876 a=676 d=-200 bh=22,676 bv=-349,17 adv=738,1094 sf=0051 sid=89
+        shadow img 8=a610fcf5 4=c5270caf sub=cd236897
+  007e: 9x3 @0,7 m=517x153 a=427 d=274 bh=45,427 bv=-258,18 adv=600,1094 sf=0006 sid=94
+        img 4=8fd993a9 4r=d2063dc5 8=bf852971 24=52965dc5 32=38699dc5 sub=71a2b117,02c738c7,f4970d1d
+        shadow 12x9 @-3,7 m=517x153 a=427 d=274 bh=45,427 bv=-258,18 adv=600,1094 sf=0006 sid=94
+        shadow img 8=02f80208 4=0007db2d sub=50fdec14
+  00a9: 16x15 @0,14 m=919x916 a=896 d=-20 bh=48,896 bv=-459,18 adv=1015,1094 sf=004e sid=104
+        img 4=258a04b7 4r=d2063dc5 8=b5906e27 24=52965dc5 32=38699dc5 sub=9b23cca5,fde1bc0d,af65e043
+        shadow 16x15 @-3,10 m=919x916 a=896 d=-20 bh=48,896 bv=-459,18 adv=1015,1094 sf=004e sid=104
+        shadow img 8=0765acc1 4=35f9d51a sub=aa2e72f5
+  00c5: 15x20 @0,19 m=936x1222 a=1202 d=-20 bh=18,1202 bv=-468,17 adv=972,1094 sf=0051 sid=132
+        img 4=cd3e971a 4r=d2063dc5 8=8d68a99b 24=52965dc5 32=38699dc5 sub=711a1333,533939c3,d3a9c9bb
+        shadow 15x18 @-3,13 m=936x1222 a=1202 d=-20 bh=18,1202 bv=-468,17 adv=972,1094 sf=0051 sid=132
+        shadow img 8=b5c6dafa 4=d98a7f17 sub=53b06080
+  00e9: 12x16 @0,15 m=691x980 a=947 d=-33 bh=54,947 bv=-345,17 adv=799,1094 sf=0051 sid=168
+        img 4=3cc783c1 4r=d2063dc5 8=00a22421 24=52965dc5 32=38699dc5 sub=cfd9deab,1e79506b,31f7bb83
+        shadow 14x16 @-3,11 m=691x980 a=947 d=-33 bh=54,947 bv=-345,17 adv=799,1094 sf=0051 sid=168
+        shadow img 8=0390c4fb 4=12181d22 sub=9f2da9c1
+  00ff: 12x19 @0,15 m=698x1124 a=924 d=-200 bh=22,924 bv=-349,17 adv=738,1094 sf=0051 sid=190
+        img 4=4ac5cf1c 4r=d2063dc5 8=43248bd4 24=52965dc5 32=38699dc5 sub=ac82621a,cbe2ae72,1f897e54
+        shadow 14x17 @-3,11 m=698x1124 a=924 d=-200 bh=22,924 bv=-349,17 adv=738,1094 sf=0051 sid=190
+        shadow img 8=42e74d10 4=27ca201f sub=21144f58
+  0152: 18x16 @0,15 m=1047x945 a=915 d=-30 bh=60,915 bv=-523,17 adv=1152,1094 sf=0051 sid=191
+        img 4=691fe5d6 4r=d2063dc5 8=0186c68b 24=52965dc5 32=38699dc5 sub=28eca569,4c22ad59,1d7ca4c3
+        shadow 17x16 @-3,11 m=1047x945 a=915 d=-30 bh=60,915 bv=-523,17 adv=1152,1094 sf=0051 sid=191
+        shadow img 8=e7cc044a 4=e5af747d sub=3a37ebf2
+  2026: 16x4 @1,3 m=944x170 a=150 d=-20 bh=104,150 bv=-472,17 adv=1152,1094 sf=0006 sid=309
+        img 4=fbb7d49a 4r=d2063dc5 8=f9ffd167 24=52965dc5 32=38699dc5 sub=be7808b7,f5183d1f,bbac39c9
+        shadow 16x10 @-3,5 m=944x170 a=150 d=-20 bh=104,150 bv=-472,17 adv=1152,1094 sf=0006 sid=309
+        shadow img 8=f72fd978 4=0d4550c7 sub=d7af944e
+  20ac: 15x16 @0,15 m=908x954 a=915 d=-39 bh=32,915 bv=-454,17 adv=1006,1094 sf=0016 sid=313
+        img 4=c5f1ab68 4r=d2063dc5 8=c00ed030 24=52965dc5 32=38699dc5 sub=3228af7c,51ec38bc,c365e6a2
+        shadow 15x16 @-3,11 m=908x954 a=915 d=-39 bh=32,915 bv=-454,17 adv=1006,1094 sf=0016 sid=313
+        shadow img 8=064af271 4=02e182b3 sub=68b979f3
+  3042: 9x1 @0,-2 m=576x55 a=-137 d=-192 bh=0,-137 bv=-288,17 adv=576,1094 sf=004e sid=63
+        img 4=900a1eeb 4r=d2063dc5 8=488c872b 24=52965dc5 32=38699dc5 sub=1a5e3a2b,cb89638b,7781fc03
+        shadow 12x8 @-3,2 m=576x55 a=-137 d=-192 bh=0,-137 bv=-288,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=6556a057 4=8d411c6a sub=8ba37343
+  ac00: 9x1 @0,-2 m=576x55 a=-137 d=-192 bh=0,-137 bv=-288,17 adv=576,1094 sf=004e sid=63
+        img 4=900a1eeb 4r=d2063dc5 8=488c872b 24=52965dc5 32=38699dc5 sub=1a5e3a2b,cb89638b,7781fc03
+        shadow 12x8 @-3,2 m=576x55 a=-137 d=-192 bh=0,-137 bv=-288,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=6556a057 4=8d411c6a sub=8ba37343
+  0000: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  ffff: 9x1 @0,-2 m=576x55 a=-137 d=-192 bh=0,-137 bv=-288,17 adv=576,1094 sf=004e sid=63
+        img 4=900a1eeb 4r=d2063dc5 8=488c872b 24=52965dc5 32=38699dc5 sub=1a5e3a2b,cb89638b,7781fc03
+        shadow 12x8 @-3,2 m=576x55 a=-137 d=-192 bh=0,-137 bv=-288,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=6556a057 4=8d411c6a sub=8ba37343
+Font 2:
+  info 00000000: max 23x20 bpp=4 charmap=324 shadowmap=0
+    I: w=1455 h=1175 a=863 d=-196 lx=212 by=1154 cx=-727 ty=18 ax=1585 ay=1094
+    F*64: w=1455 h=1175 a=863 d=-196 lx=212 by=1154 cx=-727 ty=18 ax=1585 ay=1094
+    style: H*64=648 V*64=648 res*64=8192,8192 fam=2 style=1 sub=0 lang=2 region=0 country=1 'FTT-Matisse Pro Latin' 'ltn1.pgf' attr=0 expire=0
+  0020: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,17 adv=423,1094 sf=0046 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 8x8 @-3,3 m=0x0 a=0 d=0 bh=0,0 bv=0,17 adv=423,1094 sf=0046 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  0021: 3x15 @2,14 m=147x868 a=862 d=-6 bh=138,862 bv=-73,17 adv=423,1094 sf=0046 sid=1
+        img 4=4e03892f 4r=d2063dc5 8=2a1642b9 24=52965dc5 32=38699dc5 sub=d270d31f,56d2e5e7,5b3242b9
+        shadow 9x15 @-2,10 m=147x868 a=862 d=-6 bh=138,862 bv=-73,17 adv=423,1094 sf=0046 sid=1
+        shadow img 8=52c6119d 4=d9b32ee4 sub=169a6f05
+  0030: 10x15 @1,14 m=594x889 a=872 d=-17 bh=76,872 bv=-297,17 adv=746,1094 sf=0052 sid=16
+        img 4=d991a110 4r=d2063dc5 8=1b886d90 24=52965dc5 32=38699dc5 sub=86578a62,03b2b622,854fc74e
+        shadow 13x15 @-3,10 m=594x889 a=872 d=-17 bh=76,872 bv=-297,17 adv=746,1094 sf=0052 sid=16
+        shadow img 8=b83a6032 4=1341608b sub=622b403c
+  0041: 15x14 @-1,14 m=889x872 a=872 d=0 bh=-38,872 bv=-444,17 adv=820,1094 sf=0051 sid=33
+        img 4=93208c17 4r=d2063dc5 8=6e0983ee 24=52965dc5 32=38699dc5 sub=0ca84614,da8cfba4,b6631dd8
+        shadow 15x15 @-4,10 m=889x872 a=872 d=0 bh=-38,872 bv=-444,17 adv=820,1094 sf=0051 sid=33
+        shadow img 8=9a8e625a 4=92980a68 sub=6fb8ba04
+  0057: 19x15 @-1,14 m=1165x872 a=856 d=-16 bh=-30,856 bv=-582,17 adv=1099,1094 sf=0051 sid=55
+        img 4=3328e610 4r=d2063dc5 8=132972b3 24=52965dc5 32=38699dc5 sub=0b4cb29b,e06db133,f28d78c1
+        shadow 17x15 @-4,10 m=1165x872 a=856 d=-16 bh=-30,856 bv=-582,17 adv=1099,1094 sf=0051 sid=55
+        shadow img 8=7ce9fd4a 4=b2bf480e sub=828debb2
+  0061: 11x11 @0,10 m=609x610 a=597 d=-13 bh=55,597 bv=-304,17 adv=672,1094 sf=0051 sid=65
+        img 4=ae458737 4r=d2063dc5 8=29902d86 24=52965dc5 32=38699dc5 sub=5f073fc4,1fd8636c,c8e687f8
+        shadow 13x13 @-3,8 m=609x610 a=597 d=-13 bh=55,597 bv=-304,17 adv=672,1094 sf=0051 sid=65
+        shadow img 8=a68af98f 4=0f518a60 sub=a7464143
+  0067: 11x14 @0,10 m=621x822 a=597 d=-225 bh=45,597 bv=-310,17 adv=658,1094 sf=0051 sid=71
+        img 4=46b92b27 4r=d2063dc5 8=d209bc02 24=52965dc5 32=38699dc5 sub=32796ae4,57818c5c,e1cd20fe
+        shadow 13x15 @-3,8 m=621x822 a=597 d=-225 bh=45,597 bv=-310,17 adv=658,1094 sf=0051 sid=71
+        shadow img 8=da7919f5 4=02a7a2ee sub=5052d56f
+  006a: 6x18 @-1,14 m=322x1097 a=872 d=-225 bh=-40,872 bv=-161,17 adv=379,1094 sf=0051 sid=74
+        img 4=cce137e7 4r=d2063dc5 8=a0b9671d 24=52965dc5 32=38699dc5 sub=84fc0821,09534d49,e3a18751
+        shadow 11x17 @-4,10 m=322x1097 a=872 d=-225 bh=-40,872 bv=-161,17 adv=379,1094 sf=0051 sid=74
+        shadow img 8=0727a70d 4=3eb9de90 sub=7cd8972b
+  0071: 11x14 @0,10 m=638x814 a=597 d=-217 bh=55,597 bv=-319,17 adv=726,1094 sf=0051 sid=81
+        img 4=9f11cc8c 4r=d2063dc5 8=91e73313 24=52965dc5 32=38699dc5 sub=edc8fc91,1eb7ba09,2d233f45
+        shadow 13x15 @-3,8 m=638x814 a=597 d=-217 bh=55,597 bv=-319,17 adv=726,1094 sf=0051 sid=81
+        shadow img 8=f0dfcaca 4=79a76be4 sub=804240c8
+  0079: 12x14 @-1,10 m=663x809 a=584 d=-225 bh=-6,584 bv=-331,17 adv=638,1094 sf=0051 sid=89
+        img 4=7621e2d9 4r=d2063dc5 8=1251b8f5 24=52965dc5 32=38699dc5 sub=1a3a4543,be5a732b,f355e6ad
+        shadow 14x15 @-4,8 m=663x809 a=584 d=-225 bh=-6,584 bv=-331,17 adv=638,1094 sf=0051 sid=89
+        shadow img 8=89d79c00 4=9ef7867a sub=c0dcd9b4
+  007e: 9x4 @1,7 m=511x166 a=399 d=233 bh=118,399 bv=-255,17 adv=746,1094 sf=0006 sid=94
+        img 4=24fff53c 4r=d2063dc5 8=3fa5bf1c 24=52965dc5 32=38699dc5 sub=99c6c194,54059b64,2c6905c2
+        shadow 12x10 @-3,7 m=511x166 a=399 d=233 bh=118,399 bv=-255,17 adv=746,1094 sf=0006 sid=94
+        shadow img 8=ea388e82 4=d3bedf96 sub=44bf5674
+  00a9: 13x14 @1,13 m=784x783 a=780 d=-3 bh=68,780 bv=-392,17 adv=920,1094 sf=004e sid=104
+        img 4=000c8249 4r=d2063dc5 8=540b1160 24=52965dc5 32=38699dc5 sub=b67c655e,8552c0c6,dd8b7428
+        shadow 14x15 @-3,10 m=784x783 a=780 d=-3 bh=68,780 bv=-392,17 adv=920,1094 sf=004e sid=104
+        shadow img 8=2395cdaf 4=cc56c0ae sub=e0955679
+  00c5: 15x18 @-1,18 m=889x1117 a=1117 d=0 bh=-38,1117 bv=-444,18 adv=820,1094 sf=0051 sid=132
+        img 4=f2aa9858 4r=d2063dc5 8=bd98482e 24=52965dc5 32=38699dc5 sub=366c1278,7dbcc680,6f6f878c
+        shadow 15x17 @-4,12 m=889x1117 a=1117 d=0 bh=-38,1117 bv=-444,18 adv=820,1094 sf=0051 sid=132
+        shadow img 8=9183626c 4=897a31cc sub=21109238
+  00e9: 10x15 @0,14 m=544x869 a=856 d=-13 bh=55,856 bv=-272,17 adv=653,1094 sf=0051 sid=168
+        img 4=6e63526f 4r=d2063dc5 8=ae5259b3 24=52965dc5 32=38699dc5 sub=2896cfa7,d79982bf,e3a76eff
+        shadow 13x15 @-3,10 m=544x869 a=856 d=-13 bh=55,856 bv=-272,17 adv=653,1094 sf=0051 sid=168
+        shadow img 8=668f52a9 4=4dbf53a8 sub=62875f07
+  00ff: 12x17 @-1,13 m=663x1042 a=817 d=-225 bh=-6,817 bv=-331,17 adv=672,1094 sf=0051 sid=190
+        img 4=40653b77 4r=d2063dc5 8=247d212c 24=52965dc5 32=38699dc5 sub=d27956d0,8aac4910,38dc5316
+        shadow 14x16 @-4,10 m=663x1042 a=817 d=-225 bh=-6,817 bv=-331,17 adv=672,1094 sf=0051 sid=190
+        shadow img 8=584c75e4 4=43f54499 sub=4186fb62
+  0152: 15x15 @1,14 m=910x888 a=872 d=-16 bh=65,872 bv=-455,17 adv=1026,1094 sf=0051 sid=191
+        img 4=d382de1e 4r=d2063dc5 8=54f32738 24=52965dc5 32=38699dc5 sub=3df5348c,441a5c04,22623fe8
+        shadow 15x15 @-3,10 m=910x888 a=872 d=-16 bh=65,872 bv=-455,17 adv=1026,1094 sf=0051 sid=191
+        shadow img 8=0f1b9f4e 4=677db03b sub=a630ae42
+  2026: 16x3 @1,3 m=924x153 a=153 d=0 bh=114,153 bv=-462,17 adv=1152,1094 sf=0006 sid=309
+        img 4=1e7cda83 4r=d2063dc5 8=e8439f68 24=52965dc5 32=38699dc5 sub=ce04567e,2f08f2b6,9f5d9a28
+        shadow 16x9 @-3,5 m=924x153 a=153 d=0 bh=114,153 bv=-462,17 adv=1152,1094 sf=0006 sid=309
+        shadow img 8=ed0b28be 4=3f03a20a sub=25198834
+  20ac: 13x15 @0,14 m=782x888 a=872 d=-16 bh=12,872 bv=-391,17 adv=858,1094 sf=0016 sid=313
+        img 4=850154f5 4r=d2063dc5 8=88bdaccb 24=52965dc5 32=38699dc5 sub=8cde2a1f,9132fe4f,164dcdd1
+        shadow 14x15 @-3,10 m=782x888 a=872 d=-16 bh=12,872 bv=-391,17 adv=858,1094 sf=0016 sid=313
+        shadow img 8=af0afa28 4=1ba28cc5 sub=82182dfc
+  3042: 9x2 @0,-2 m=576x60 a=-181 d=-241 bh=0,-181 bv=-288,17 adv=576,1094 sf=004e sid=63
+        img 4=08eece16 4r=d2063dc5 8=fd8d14d2 24=52965dc5 32=38699dc5 sub=01183f80,e18336e0,82702f2e
+        shadow 12x9 @-3,2 m=576x60 a=-181 d=-241 bh=0,-181 bv=-288,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=d9ae3ffd 4=e16a520b sub=50ac42fd
+  ac00: 9x2 @0,-2 m=576x60 a=-181 d=-241 bh=0,-181 bv=-288,17 adv=576,1094 sf=004e sid=63
+        img 4=08eece16 4r=d2063dc5 8=fd8d14d2 24=52965dc5 32=38699dc5 sub=01183f80,e18336e0,82702f2e
+        shadow 12x9 @-3,2 m=576x60 a=-181 d=-241 bh=0,-181 bv=-288,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=d9ae3ffd 4=e16a520b sub=50ac42fd
+  0000: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  ffff: 9x2 @0,-2 m=576x60 a=-181 d=-241 bh=0,-181 bv=-288,17 adv=576,1094 sf=004e sid=63
+        img 4=08eece16 4r=d2063dc5 8=fd8d14d2 24=52965dc5 32=38699dc5 sub=01183f80,e18336e0,82702f2e
+        shadow 12x9 @-3,2 m=576x60 a=-181 d=-241 bh=0,-181 bv=-288,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=d9ae3ffd 4=e16a520b sub=50ac42fd
+Font 3:
+  info 00000000: max 25x20 bpp=4 charmap=324 shadowmap=0
+    I: w=1541 h=1222 a=863 d=-196 lx=358 by=1202 cx=-770 ty=18 ax=1585 ay=1094
+    F*64: w=1541 h=1222 a=863 d=-196 lx=358 by=1202 cx=-770 ty=18 ax=1585 ay=1094
+    style: H*64=648 V*64=648 res*64=8192,8192 fam=1 style=2 sub=0 lang=2 region=0 country=1 'FTT-NewRodin Pro Latin' 'ltn2.pgf' attr=0 expire=0
+  0020: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,17 adv=397,1094 sf=0046 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 8x8 @-3,3 m=0x0 a=0 d=0 bh=0,0 bv=0,17 adv=397,1094 sf=0046 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  0021: 7x15 @0,14 m=353x916 a=896 d=-20 bh=46,896 bv=-176,18 adv=278,1094 sf=0046 sid=1
+        img 4=1ac2304d 4r=d2063dc5 8=63bd3eaf 24=52965dc5 32=38699dc5 sub=127f52a5,8e462aa5,f3eef783
+        shadow 11x15 @-3,10 m=353x916 a=896 d=-20 bh=46,896 bv=-176,18 adv=278,1094 sf=0046 sid=1
+        shadow img 8=4055a81f 4=a89f047f sub=43230091
+  0030: 15x16 @1,15 m=875x959 a=918 d=-41 bh=120,918 bv=-437,17 adv=940,1094 sf=0052 sid=16
+        img 4=66bf3196 4r=d2063dc5 8=0abb4805 24=52965dc5 32=38699dc5 sub=b10bca8b,77523053,ef0df501
+        shadow 15x16 @-3,11 m=875x959 a=918 d=-41 bh=120,918 bv=-437,17 adv=940,1094 sf=0052 sid=16
+        shadow img 8=96bc7e38 4=e499174b sub=068638b2
+  0041: 15x15 @0,14 m=935x914 a=896 d=-18 bh=15,896 bv=-467,18 adv=972,1094 sf=0051 sid=33
+        img 4=2d028ec1 4r=d2063dc5 8=e05e3c9a 24=52965dc5 32=38699dc5 sub=25aa8868,d832f280,6ee1331c
+        shadow 15x15 @-3,10 m=935x914 a=896 d=-18 bh=15,896 bv=-467,18 adv=972,1094 sf=0051 sid=33
+        shadow img 8=49a77354 4=22f1004d sub=fd84ce4a
+  0057: 19x15 @3,14 m=1161x916 a=896 d=-20 bh=210,896 bv=-580,18 adv=1198,1094 sf=0051 sid=55
+        img 4=9f10e28d 4r=d2063dc5 8=5b750b9c 24=52965dc5 32=38699dc5 sub=c5ff6164,243be3b4,767b71c0
+        shadow 17x15 @-2,10 m=1161x916 a=896 d=-20 bh=210,896 bv=-580,18 adv=1198,1094 sf=0051 sid=55
+        shadow img 8=71ac3637 4=a0c9908b sub=5cb2dcfb
+  0061: 12x12 @1,11 m=737x725 a=689 d=-36 bh=76,689 bv=-368,17 adv=783,1094 sf=0051 sid=65
+        img 4=7182d39d 4r=d2063dc5 8=df958925 24=52965dc5 32=38699dc5 sub=0b4869e7,671724bf,efefe691
+        shadow 14x14 @-3,9 m=737x725 a=689 d=-36 bh=76,689 bv=-368,17 adv=783,1094 sf=0051 sid=65
+        shadow img 8=ad0ea5a5 4=62d78659 sub=35449d43
+  0067: 15x16 @0,12 m=924x917 a=705 d=-212 bh=26,705 bv=-462,17 adv=818,1094 sf=0051 sid=71
+        img 4=fb7c0039 4r=d2063dc5 8=d1ada260 24=52965dc5 32=38699dc5 sub=09741980,b88dcc70,92b40240
+        shadow 15x16 @-3,9 m=924x917 a=705 d=-212 bh=26,705 bv=-462,17 adv=818,1094 sf=0051 sid=71
+        shadow img 8=d06e01f3 4=b0f64666 sub=4585d7bd
+  006a: 10x18 @-1,14 m=552x1103 a=896 d=-207 bh=-38,896 bv=-276,18 adv=393,1094 sf=0051 sid=74
+        img 4=52f55452 4r=d2063dc5 8=d172bd06 24=52965dc5 32=38699dc5 sub=a3ab661a,2a6f7ab2,34e7246a
+        shadow 13x17 @-4,10 m=552x1103 a=896 d=-207 bh=-38,896 bv=-276,18 adv=393,1094 sf=0051 sid=74
+        shadow img 8=7bc49f7f 4=280c80d7 sub=fbef25ff
+  0071: 13x15 @1,11 m=779x918 a=693 d=-225 bh=98,693 bv=-389,18 adv=824,1094 sf=0051 sid=81
+        img 4=39b7b206 4r=d2063dc5 8=ce6b9a09 24=52965dc5 32=38699dc5 sub=b8c0e067,fd9da287,a0f95485
+        shadow 14x15 @-3,9 m=779x918 a=693 d=-225 bh=98,693 bv=-389,18 adv=824,1094 sf=0051 sid=81
+        shadow img 8=3135bf18 4=f0dc51ca sub=61b7bb58
+  0079: 14x15 @0,11 m=842x876 a=676 d=-200 bh=21,676 bv=-421,17 adv=738,1094 sf=0051 sid=89
+        img 4=3195c68b 4r=d2063dc5 8=7a744065 24=52965dc5 32=38699dc5 sub=3b36a361,afcf3f69,2ec2c05f
+        shadow 15x15 @-3,9 m=842x876 a=676 d=-200 bh=21,676 bv=-421,17 adv=738,1094 sf=0051 sid=89
+        shadow img 8=81877b9f 4=ed30572a sub=572065dd
+  007e: 10x3 @1,7 m=548x153 a=427 d=274 bh=105,427 bv=-274,18 adv=600,1094 sf=0006 sid=94
+        img 4=a5fec808 4r=d2063dc5 8=46823961 24=52965dc5 32=38699dc5 sub=6191c7e7,af40d8c7,aaa21701
+        shadow 13x9 @-3,7 m=548x153 a=427 d=274 bh=105,427 bv=-274,18 adv=600,1094 sf=0006 sid=94
+        shadow img 8=d9aed7bc 4=77648c54 sub=1591ea22
+  00a9: 15x15 @2,14 m=919x916 a=896 d=-20 bh=142,896 bv=-459,18 adv=1015,1094 sf=004e sid=104
+        img 4=929630c5 4r=d2063dc5 8=d0b8e577 24=52965dc5 32=38699dc5 sub=c4701717,cb6a495f,4b0e4bd5
+        shadow 15x15 @-2,10 m=919x916 a=896 d=-20 bh=142,896 bv=-459,18 adv=1015,1094 sf=004e sid=104
+        shadow img 8=e36a66ac 4=26ff3d30 sub=84263f00
+  00c5: 15x20 @0,19 m=935x1222 a=1202 d=-20 bh=15,1202 bv=-467,17 adv=972,1094 sf=0051 sid=132
+        img 4=5374b566 4r=d2063dc5 8=ff9d5342 24=52965dc5 32=38699dc5 sub=6b4988c2,331752c2,c852a1be
+        shadow 15x18 @-3,13 m=935x1222 a=1202 d=-20 bh=15,1202 bv=-467,17 adv=972,1094 sf=0051 sid=132
+        shadow img 8=cc576e10 4=28ded66a sub=d81fb002
+  00e9: 13x16 @1,15 m=749x980 a=947 d=-33 bh=99,947 bv=-374,17 adv=799,1094 sf=0051 sid=168
+        img 4=4812f2f6 4r=d2063dc5 8=6b836cd7 24=52965dc5 32=38699dc5 sub=5a9d7913,46b922db,f4b82f2f
+        shadow 14x16 @-3,11 m=749x980 a=947 d=-33 bh=99,947 bv=-374,17 adv=799,1094 sf=0051 sid=168
+        shadow img 8=6f357e20 4=61521ee9 sub=50b8bc36
+  00ff: 14x19 @0,15 m=842x1124 a=924 d=-200 bh=21,924 bv=-421,17 adv=738,1094 sf=0051 sid=190
+        img 4=dc30c85c 4r=d2063dc5 8=6f9490e8 24=52965dc5 32=38699dc5 sub=7492dc66,e7750b5e,e486ef9c
+        shadow 15x17 @-3,11 m=842x1124 a=924 d=-200 bh=21,924 bv=-421,17 adv=738,1094 sf=0051 sid=190
+        shadow img 8=9386d403 4=801b4390 sub=d3aceec5
+  0152: 20x16 @1,15 m=1170x945 a=915 d=-30 bh=111,915 bv=-585,17 adv=1152,1094 sf=0051 sid=191
+        img 4=50087aac 4r=d2063dc5 8=4ce0cb8a 24=52965dc5 32=38699dc5 sub=3762012e,7815ddf6,dd7c3c2a
+        shadow 18x16 @-3,11 m=1170x945 a=915 d=-30 bh=111,915 bv=-585,17 adv=1152,1094 sf=0051 sid=191
+        shadow img 8=e3db0d1c 4=befa6bb8 sub=67fba688
+  2026: 16x4 @1,3 m=979x168 a=150 d=-18 bh=100,150 bv=-489,17 adv=1152,1094 sf=0006 sid=309
+        img 4=0874f853 4r=d2063dc5 8=d7671729 24=52965dc5 32=38699dc5 sub=ff263ffd,477f70b5,9e622efb
+        shadow 16x10 @-3,5 m=979x168 a=150 d=-18 bh=100,150 bv=-489,17 adv=1152,1094 sf=0006 sid=309
+        shadow img 8=339332f0 4=17a53131 sub=af6e7718
+  20ac: 16x16 @1,15 m=978x954 a=915 d=-39 bh=96,915 bv=-489,17 adv=1006,1094 sf=0016 sid=313
+        img 4=63fac213 4r=d2063dc5 8=fbfca515 24=52965dc5 32=38699dc5 sub=81ddc1a1,ddb1e169,fdfe2337
+        shadow 16x16 @-3,11 m=978x954 a=915 d=-39 bh=96,915 bv=-489,17 adv=1006,1094 sf=0016 sid=313
+        shadow img 8=201ab11d 4=073df4a6 sub=b2439661
+  3042: 10x1 @-1,-2 m=585x54 a=-137 d=-191 bh=-39,-137 bv=-292,17 adv=576,1094 sf=004e sid=63
+        img 4=4f9ed976 4r=d2063dc5 8=2b717998 24=52965dc5 32=38699dc5 sub=f9badf34,2270f32c,77eb13d2
+        shadow 13x8 @-4,2 m=585x54 a=-137 d=-191 bh=-39,-137 bv=-292,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=9bffa683 4=f94bcdca sub=582cddeb
+  ac00: 10x1 @-1,-2 m=585x54 a=-137 d=-191 bh=-39,-137 bv=-292,17 adv=576,1094 sf=004e sid=63
+        img 4=4f9ed976 4r=d2063dc5 8=2b717998 24=52965dc5 32=38699dc5 sub=f9badf34,2270f32c,77eb13d2
+        shadow 13x8 @-4,2 m=585x54 a=-137 d=-191 bh=-39,-137 bv=-292,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=9bffa683 4=f94bcdca sub=582cddeb
+  0000: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  ffff: 10x1 @-1,-2 m=585x54 a=-137 d=-191 bh=-39,-137 bv=-292,17 adv=576,1094 sf=004e sid=63
+        img 4=4f9ed976 4r=d2063dc5 8=2b717998 24=52965dc5 32=38699dc5 sub=f9badf34,2270f32c,77eb13d2
+        shadow 13x8 @-4,2 m=585x54 a=-137 d=-191 bh=-39,-137 bv=-292,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=9bffa683 4=f94bcdca sub=582cddeb
+Font 4:
+  info 00000000: max 25x20 bpp=4 charmap=324 shadowmap=0
+    I: w=1541 h=1175 a=863 d=-196 lx=305 by=1154 cx=-770 ty=18 ax=1585 ay=1094
+    F*64: w=1541 h=1175 a=863 d=-196 lx=305 by=1154 cx=-770 ty=18 ax=1585 ay=1094
+    style: H*64=648 V*64=648 res*64=8192,8192 fam=2 style=2 sub=0 lang=2 region=0 country=1 'FTT-Matisse Pro Latin' 'ltn3.pgf' attr=0 expire=0
+  0020: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,17 adv=423,1094 sf=0046 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 8x8 @-3,3 m=0x0 a=0 d=0 bh=0,0 bv=0,17 adv=423,1094 sf=0046 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  0021: 7x15 @0,14 m=329x839 a=833 d=-6 bh=59,833 bv=-164,17 adv=423,1094 sf=0046 sid=1
+        img 4=6e17c001 4r=d2063dc5 8=084412c3 24=52965dc5 32=38699dc5 sub=ab21f4f5,5eca3b95,b4148119
+        shadow 11x15 @-3,10 m=329x839 a=833 d=-6 bh=59,833 bv=-164,17 adv=423,1094 sf=0046 sid=1
+        shadow img 8=bf4f9992 4=a1fc0712 sub=abc882f4
+  0030: 11x15 @1,14 m=623x861 a=848 d=-13 bh=91,848 bv=-311,17 adv=746,1094 sf=0052 sid=16
+        img 4=3babf347 4r=d2063dc5 8=3674bcd8 24=52965dc5 32=38699dc5 sub=cf492cbe,99c0438e,73718bd6
+        shadow 13x15 @-3,10 m=623x861 a=848 d=-13 bh=91,848 bv=-311,17 adv=746,1094 sf=0052 sid=16
+        shadow img 8=bef48825 4=f62c17c8 sub=ee06a869
+  0041: 15x14 @-2,14 m=856x857 a=857 d=0 bh=-65,857 bv=-428,17 adv=828,1094 sf=0051 sid=33
+        img 4=f3e4bbc3 4r=d2063dc5 8=3f30f3e1 24=52965dc5 32=38699dc5 sub=77242b97,8757f6ef,9194afb5
+        shadow 15x15 @-4,10 m=856x857 a=857 d=0 bh=-65,857 bv=-428,17 adv=828,1094 sf=0051 sid=33
+        shadow img 8=d37766a3 4=498c8bd1 sub=3ab07b73
+  0057: 18x15 @1,14 m=1106x846 a=833 d=-13 bh=71,833 bv=-553,17 adv=1076,1094 sf=0051 sid=55
+        img 4=0d6fa216 4r=d2063dc5 8=6ba79591 24=52965dc5 32=38699dc5 sub=4f286883,d562d193,3aa503b7
+        shadow 17x15 @-3,10 m=1106x846 a=833 d=-13 bh=71,833 bv=-553,17 adv=1076,1094 sf=0051 sid=55
+        shadow img 8=0ce25cf7 4=965410b5 sub=06e4a3ff
+  0061: 11x11 @0,10 m=646x591 a=581 d=-10 bh=37,581 bv=-323,17 adv=680,1094 sf=0051 sid=65
+        img 4=665b162c 4r=d2063dc5 8=2256fdcd 24=52965dc5 32=38699dc5 sub=c440090d,ab2bda45,5d73c2e9
+        shadow 13x13 @-3,8 m=646x591 a=581 d=-10 bh=37,581 bv=-323,17 adv=680,1094 sf=0051 sid=65
+        shadow img 8=3aa3d026 4=f9c087b4 sub=5549268c
+  0067: 13x14 @-1,10 m=736x792 a=579 d=-213 bh=-16,579 bv=-368,18 adv=626,1094 sf=0051 sid=71
+        img 4=eacfde4a 4r=d2063dc5 8=8bdcc355 24=52965dc5 32=38699dc5 sub=f87e5c71,dc3a00f9,546dfe8d
+        shadow 14x15 @-4,8 m=736x792 a=579 d=-213 bh=-16,579 bv=-368,18 adv=626,1094 sf=0051 sid=71
+        shadow img 8=a5811a81 4=0d78d7de sub=d9d9d975
+  006a: 9x18 @-2,14 m=547x1068 a=855 d=-213 bh=-115,855 bv=-273,17 adv=379,1094 sf=0051 sid=74
+        img 4=58bffe13 4r=d2063dc5 8=ddcb8c7c 24=52965dc5 32=38699dc5 sub=f72343c2,d08f1a2a,d19324f0
+        shadow 12x17 @-4,10 m=547x1068 a=855 d=-213 bh=-115,855 bv=-273,17 adv=379,1094 sf=0051 sid=74
+        shadow img 8=81af0080 4=f6b4667e sub=83edd0a8
+  0071: 11x14 @0,10 m=620x784 a=578 d=-206 bh=59,578 bv=-310,18 adv=722,1094 sf=0051 sid=81
+        img 4=deb5b1d3 4r=d2063dc5 8=156e29bf 24=52965dc5 32=38699dc5 sub=151b0603,a3f40bab,71c27de5
+        shadow 13x15 @-3,8 m=620x784 a=578 d=-206 bh=59,578 bv=-310,18 adv=722,1094 sf=0051 sid=81
+        shadow img 8=53fd5c67 4=8a4b57e0 sub=1c5c9a5f
+  0079: 11x14 @-1,10 m=638x792 a=578 d=-214 bh=-50,578 bv=-319,18 adv=620,1094 sf=0051 sid=89
+        img 4=3bda40de 4r=d2063dc5 8=7e134790 24=52965dc5 32=38699dc5 sub=13b47b24,3d56953c,dd824434
+        shadow 13x15 @-4,8 m=638x792 a=578 d=-214 bh=-50,578 bv=-319,18 adv=620,1094 sf=0051 sid=89
+        shadow img 8=726fcf30 4=0f7ea2f3 sub=d293be38
+  007e: 9x4 @1,7 m=511x166 a=399 d=233 bh=118,399 bv=-255,17 adv=746,1094 sf=0006 sid=94
+        img 4=1d72c422 4r=d2063dc5 8=765942e2 24=52965dc5 32=38699dc5 sub=06880f9e,6bb20e0e,8396d864
+        shadow 12x10 @-3,7 m=511x166 a=399 d=233 bh=118,399 bv=-255,17 adv=746,1094 sf=0006 sid=94
+        shadow img 8=ea388e82 4=d3bedf96 sub=44bf5674
+  00a9: 13x14 @1,13 m=784x783 a=780 d=-3 bh=68,780 bv=-392,17 adv=920,1094 sf=004e sid=104
+        img 4=000c8249 4r=d2063dc5 8=540b1160 24=52965dc5 32=38699dc5 sub=b67c655e,8552c0c6,dd8b7428
+        shadow 14x15 @-3,10 m=784x783 a=780 d=-3 bh=68,780 bv=-392,17 adv=920,1094 sf=004e sid=104
+        shadow img 8=2395cdaf 4=cc56c0ae sub=e0955679
+  00c5: 15x18 @-2,18 m=856x1094 a=1094 d=0 bh=-65,1094 bv=-428,18 adv=828,1094 sf=0051 sid=132
+        img 4=9417b025 4r=d2063dc5 8=e6d24c95 24=52965dc5 32=38699dc5 sub=4f6a4893,89fdf18b,9a0ebba1
+        shadow 15x17 @-4,12 m=856x1094 a=1094 d=0 bh=-65,1094 bv=-428,18 adv=828,1094 sf=0051 sid=132
+        shadow img 8=dd6ad7cc 4=a8950c85 sub=6e98576a
+  00e9: 9x14 @1,13 m=539x820 a=810 d=-10 bh=68,810 bv=-269,17 adv=642,1094 sf=0051 sid=168
+        img 4=843fa186 4r=d2063dc5 8=412e2cd0 24=52965dc5 32=38699dc5 sub=c85e656e,8801539e,ef9edf62
+        shadow 12x15 @-3,10 m=539x820 a=810 d=-10 bh=68,810 bv=-269,17 adv=642,1094 sf=0051 sid=168
+        shadow img 8=9a59eb36 4=e61c0494 sub=297f90a6
+  00ff: 11x16 @-1,12 m=638x960 a=746 d=-214 bh=-50,746 bv=-319,18 adv=620,1094 sf=0051 sid=190
+        img 4=833e74a2 4r=d2063dc5 8=fc59284a 24=52965dc5 32=38699dc5 sub=daca80b0,224cf918,e62376b2
+        shadow 13x16 @-4,9 m=638x960 a=746 d=-214 bh=-50,746 bv=-319,18 adv=620,1094 sf=0051 sid=190
+        shadow img 8=2931be09 4=71f526c8 sub=48f6468b
+  0152: 18x15 @0,14 m=1078x860 a=847 d=-13 bh=47,847 bv=-539,17 adv=1152,1094 sf=0051 sid=191
+        img 4=03ccac6d 4r=d2063dc5 8=81aae75c 24=52965dc5 32=38699dc5 sub=43876c3e,f0d1772e,150184e4
+        shadow 17x15 @-3,10 m=1078x860 a=847 d=-13 bh=47,847 bv=-539,17 adv=1152,1094 sf=0051 sid=191
+        shadow img 8=fa8238a3 4=df689d15 sub=98c1d7d7
+  2026: 16x3 @1,3 m=924x153 a=153 d=0 bh=114,153 bv=-462,17 adv=1152,1094 sf=0006 sid=309
+        img 4=1e7cda83 4r=d2063dc5 8=e8439f68 24=52965dc5 32=38699dc5 sub=ce04567e,2f08f2b6,9f5d9a28
+        shadow 16x9 @-3,5 m=924x153 a=153 d=0 bh=114,153 bv=-462,17 adv=1152,1094 sf=0006 sid=309
+        shadow img 8=ed0b28be 4=3f03a20a sub=25198834
+  20ac: 14x15 @-1,14 m=835x860 a=847 d=-13 bh=-3,847 bv=-417,17 adv=809,1094 sf=0016 sid=313
+        img 4=801541cc 4r=d2063dc5 8=bde6693b 24=52965dc5 32=38699dc5 sub=36a6fd85,3bc92e8d,e7331a23
+        shadow 15x15 @-4,10 m=835x860 a=847 d=-13 bh=-3,847 bv=-417,17 adv=809,1094 sf=0016 sid=313
+        shadow img 8=2bbe4ca7 4=e3f8e76f sub=f1e776b9
+  3042: 9x2 @0,-2 m=576x60 a=-181 d=-241 bh=0,-181 bv=-288,17 adv=576,1094 sf=004e sid=63
+        img 4=08eece16 4r=d2063dc5 8=fd8d14d2 24=52965dc5 32=38699dc5 sub=01183f80,e18336e0,82702f2e
+        shadow 12x9 @-3,2 m=576x60 a=-181 d=-241 bh=0,-181 bv=-288,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=d9ae3ffd 4=e16a520b sub=50ac42fd
+  ac00: 9x2 @0,-2 m=576x60 a=-181 d=-241 bh=0,-181 bv=-288,17 adv=576,1094 sf=004e sid=63
+        img 4=08eece16 4r=d2063dc5 8=fd8d14d2 24=52965dc5 32=38699dc5 sub=01183f80,e18336e0,82702f2e
+        shadow 12x9 @-3,2 m=576x60 a=-181 d=-241 bh=0,-181 bv=-288,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=d9ae3ffd 4=e16a520b sub=50ac42fd
+  0000: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  ffff: 9x2 @0,-2 m=576x60 a=-181 d=-241 bh=0,-181 bv=-288,17 adv=576,1094 sf=004e sid=63
+        img 4=08eece16 4r=d2063dc5 8=fd8d14d2 24=52965dc5 32=38699dc5 sub=01183f80,e18336e0,82702f2e
+        shadow 12x9 @-3,2 m=576x60 a=-181 d=-241 bh=0,-181 bv=-288,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=d9ae3ffd 4=e16a520b sub=50ac42fd
+Font 5:
+  info 00000000: max 24x21 bpp=4 charmap=324 shadowmap=0
+    I: w=1509 h=1299 a=863 d=-196 lx=185 by=1271 cx=-754 ty=18 ax=1625 ay=1094
+    F*64: w=1509 h=1299 a=863 d=-196 lx=185 by=1271 cx=-754 ty=18 ax=1625 ay=1094
+    style: H*64=648 V*64=648 res*64=8192,8192 fam=1 style=5 sub=0 lang=2 region=0 country=1 'FTT-NewRodin Pro Latin' 'ltn4.pgf' attr=0 expire=0
+  0020: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,17 adv=397,1094 sf=0046 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 8x8 @-3,3 m=0x0 a=0 d=0 bh=0,0 bv=0,17 adv=397,1094 sf=0046 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  0021: 5x16 @0,15 m=231x937 a=907 d=-30 bh=55,907 bv=-115,17 adv=351,1094 sf=0046 sid=1
+        img 4=d0b945a4 4r=d2063dc5 8=0041abdd 24=52965dc5 32=38699dc5 sub=ceb5c32d,2832577d,69d9a4df
+        shadow 10x16 @-3,11 m=231x937 a=907 d=-30 bh=55,907 bv=-115,17 adv=351,1094 sf=0046 sid=1
+        shadow img 8=09b2d1b6 4=b97ca638 sub=c1f8f564
+  0030: 15x16 @0,15 m=850x983 a=932 d=-51 bh=50,932 bv=-425,17 adv=953,1094 sf=0052 sid=16
+        img 4=d1c590fd 4r=d2063dc5 8=b71323b5 24=52965dc5 32=38699dc5 sub=c545e533,0e2447f3,e426562d
+        shadow 15x16 @-3,11 m=850x983 a=932 d=-51 bh=50,932 bv=-425,17 adv=953,1094 sf=0052 sid=16
+        shadow img 8=3ef23f8f 4=daeae1b0 sub=af7a0d87
+  0041: 16x16 @0,15 m=1002x935 a=907 d=-28 bh=15,907 bv=-501,17 adv=1030,1094 sf=0051 sid=33
+        img 4=23103c9c 4r=d2063dc5 8=92e804f2 24=52965dc5 32=38699dc5 sub=15c8caea,93c2f052,f364cc26
+        shadow 16x16 @-3,11 m=1002x935 a=907 d=-28 bh=15,907 bv=-501,17 adv=1030,1094 sf=0051 sid=33
+        shadow img 8=315649f3 4=3ca2fbd3 sub=87bf9e11
+  0057: 19x16 @0,15 m=1194x935 a=905 d=-30 bh=14,905 bv=-597,18 adv=1225,1094 sf=0051 sid=55
+        img 4=7f394c00 4r=d2063dc5 8=f1d8af66 24=52965dc5 32=38699dc5 sub=4cea9e9c,45eb0b3c,a5fae548
+        shadow 17x16 @-3,11 m=1194x935 a=905 d=-30 bh=14,905 bv=-597,18 adv=1225,1094 sf=0051 sid=55
+        shadow img 8=f9c9a7ae 4=f51c0891 sub=4e4594c0
+  0061: 12x13 @0,12 m=722x748 a=705 d=-43 bh=36,705 bv=-361,17 adv=802,1094 sf=0051 sid=65
+        img 4=c3d971bf 4r=d2063dc5 8=1e4f0992 24=52965dc5 32=38699dc5 sub=c712d8e6,05b66f06,23c9442e
+        shadow 14x14 @-3,9 m=722x748 a=705 d=-43 bh=36,705 bv=-361,17 adv=802,1094 sf=0051 sid=65
+        shadow img 8=54e80dd5 4=86a5f201 sub=bb58c57d
+  0067: 13x16 @0,12 m=805x949 a=727 d=-222 bh=24,727 bv=-402,17 adv=854,1094 sf=0051 sid=71
+        img 4=36d33b2d 4r=d2063dc5 8=a785c658 24=52965dc5 32=38699dc5 sub=96ca6b46,d05e04d6,4e34002c
+        shadow 14x16 @-3,9 m=805x949 a=727 d=-222 bh=24,727 bv=-402,17 adv=854,1094 sf=0051 sid=71
+        shadow img 8=8f933b9b 4=6e1a03bf sub=84c5e557
+  006a: 7x19 @0,15 m=398x1119 a=907 d=-212 bh=22,907 bv=-199,17 adv=476,1094 sf=0051 sid=74
+        img 4=0804111f 4r=d2063dc5 8=3b39923d 24=52965dc5 32=38699dc5 sub=989f1a59,7ac4ca11,706965cd
+        shadow 11x17 @-3,11 m=398x1119 a=907 d=-212 bh=22,907 bv=-199,17 adv=476,1094 sf=0051 sid=74
+        shadow img 8=1d0e089c 4=7259a267 sub=8f397518
+  0071: 13x15 @0,11 m=748x917 a=704 d=-213 bh=35,704 bv=-374,17 adv=849,1094 sf=0051 sid=81
+        img 4=1816616c 4r=d2063dc5 8=3f3bb57a 24=52965dc5 32=38699dc5 sub=f4bca570,336b3518,183678ae
+        shadow 14x15 @-3,9 m=748x917 a=704 d=-213 bh=35,704 bv=-374,17 adv=849,1094 sf=0051 sid=81
+        shadow img 8=be7e9ea3 4=f099cdf3 sub=da186c69
+  0079: 13x15 @0,11 m=780x896 a=687 d=-209 bh=10,687 bv=-390,17 adv=803,1094 sf=0051 sid=89
+        img 4=0a8edb57 4r=d2063dc5 8=be7f2a70 24=52965dc5 32=38699dc5 sub=1d1af4ba,498a6092,e635ca10
+        shadow 14x15 @-3,9 m=780x896 a=687 d=-209 bh=10,687 bv=-390,17 adv=803,1094 sf=0051 sid=89
+        shadow img 8=a757dcfc 4=3290f94e sub=920c92a8
+  007e: 10x5 @0,8 m=560x194 a=449 d=255 bh=32,449 bv=-280,18 adv=615,1094 sf=0006 sid=94
+        img 4=6d905af8 4r=d2063dc5 8=101f7f50 24=52965dc5 32=38699dc5 sub=85f7644e,2e3254ce,82df9172
+        shadow 13x10 @-3,7 m=560x194 a=449 d=255 bh=32,449 bv=-280,18 adv=615,1094 sf=0006 sid=94
+        shadow img 8=5bd05b7d 4=863c0f10 sub=0dcaad8d
+  00a9: 16x16 @0,15 m=935x929 a=903 d=-26 bh=48,903 bv=-467,17 adv=1034,1094 sf=004e sid=104
+        img 4=ff02420d 4r=d2063dc5 8=ecb3ab7d 24=52965dc5 32=38699dc5 sub=de277d55,e9ce2e35,815bc20b
+        shadow 16x16 @-3,11 m=935x929 a=903 d=-26 bh=48,903 bv=-467,17 adv=1034,1094 sf=004e sid=104
+        shadow img 8=59f4fc64 4=4d4e3601 sub=feb8ee48
+  00c5: 16x21 @0,20 m=1002x1299 a=1271 d=-28 bh=15,1271 bv=-501,17 adv=1030,1094 sf=0051 sid=132
+        img 4=4bf9f641 4r=d2063dc5 8=0209dc55 24=52965dc5 32=38699dc5 sub=0708bd59,1459e2c9,ab7cab55
+        shadow 16x18 @-3,13 m=1002x1299 a=1271 d=-28 bh=15,1271 bv=-501,17 adv=1030,1094 sf=0051 sid=132
+        shadow img 8=694c3588 4=f6d31f4e sub=e7e2fa72
+  00e9: 13x17 @0,16 m=740x1029 a=978 d=-51 bh=39,978 bv=-370,17 adv=819,1094 sf=0051 sid=168
+        img 4=d31ffd90 4r=d2063dc5 8=9a028bdf 24=52965dc5 32=38699dc5 sub=b007ffff,f43e13ff,bba8b1c3
+        shadow 14x16 @-3,11 m=740x1029 a=978 d=-51 bh=39,978 bv=-370,17 adv=819,1094 sf=0051 sid=168
+        shadow img 8=e42dce38 4=250d1668 sub=543096a0
+  00ff: 13x20 @0,16 m=780x1177 a=968 d=-209 bh=10,968 bv=-390,17 adv=803,1094 sf=0051 sid=190
+        img 4=a88e077d 4r=d2063dc5 8=d289a33c 24=52965dc5 32=38699dc5 sub=99a157c4,57c0110c,f5e8823c
+        shadow 14x18 @-3,11 m=780x1177 a=968 d=-209 bh=10,968 bv=-390,17 adv=803,1094 sf=0051 sid=190
+        shadow img 8=ffcde55f 4=18603943 sub=d46b6e9b
+  0152: 18x16 @0,15 m=1061x961 a=918 d=-43 bh=53,918 bv=-530,17 adv=1152,1094 sf=0051 sid=191
+        img 4=1d422a67 4r=d2063dc5 8=5b25b624 24=52965dc5 32=38699dc5 sub=4e47e772,af79d0ea,756e5ba0
+        shadow 17x16 @-3,11 m=1061x961 a=918 d=-43 bh=53,918 bv=-530,17 adv=1152,1094 sf=0051 sid=191
+        shadow img 8=b935ef49 4=3690fffb sub=780b5d9d
+  2026: 16x5 @1,4 m=1010x236 a=206 d=-30 bh=71,206 bv=-505,17 adv=1152,1094 sf=0006 sid=309
+        img 4=dd127b04 4r=d2063dc5 8=81156b6b 24=52965dc5 32=38699dc5 sub=8d7e4c97,7f000f2f,74a0c1c3
+        shadow 16x10 @-3,5 m=1010x236 a=206 d=-30 bh=71,206 bv=-505,17 adv=1152,1094 sf=0006 sid=309
+        shadow img 8=9dafd792 4=a84d709b sub=a54fad0c
+  20ac: 16x16 @0,15 m=976x977 a=925 d=-52 bh=29,925 bv=-488,17 adv=1034,1094 sf=0016 sid=313
+        img 4=4c6f10d4 4r=d2063dc5 8=cef6a697 24=52965dc5 32=38699dc5 sub=447efe69,03ff7ab9,18f99057
+        shadow 16x16 @-3,11 m=976x977 a=925 d=-52 bh=29,925 bv=-488,17 adv=1034,1094 sf=0016 sid=313
+        shadow img 8=082d5ffa 4=9f2d1338 sub=4dce58f4
+  3042: 9x1 @0,-2 m=576x55 a=-137 d=-192 bh=0,-137 bv=-288,17 adv=576,1094 sf=004e sid=63
+        img 4=900a1eeb 4r=d2063dc5 8=488c872b 24=52965dc5 32=38699dc5 sub=1a5e3a2b,cb89638b,7781fc03
+        shadow 12x8 @-3,2 m=576x55 a=-137 d=-192 bh=0,-137 bv=-288,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=6556a057 4=8d411c6a sub=8ba37343
+  ac00: 9x1 @0,-2 m=576x55 a=-137 d=-192 bh=0,-137 bv=-288,17 adv=576,1094 sf=004e sid=63
+        img 4=900a1eeb 4r=d2063dc5 8=488c872b 24=52965dc5 32=38699dc5 sub=1a5e3a2b,cb89638b,7781fc03
+        shadow 12x8 @-3,2 m=576x55 a=-137 d=-192 bh=0,-137 bv=-288,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=6556a057 4=8d411c6a sub=8ba37343
+  0000: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  ffff: 9x1 @0,-2 m=576x55 a=-137 d=-192 bh=0,-137 bv=-288,17 adv=576,1094 sf=004e sid=63
+        img 4=900a1eeb 4r=d2063dc5 8=488c872b 24=52965dc5 32=38699dc5 sub=1a5e3a2b,cb89638b,7781fc03
+        shadow 12x8 @-3,2 m=576x55 a=-137 d=-192 bh=0,-137 bv=-288,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=6556a057 4=8d411c6a sub=8ba37343
+Font 6:
+  info 00000000: max 24x20 bpp=4 charmap=324 shadowmap=0
+    I: w=1509 h=1210 a=863 d=-196 lx=210 by=1180 cx=-754 ty=18 ax=1625 ay=1094
+    F*64: w=1509 h=1210 a=863 d=-196 lx=210 by=1180 cx=-754 ty=18 ax=1625 ay=1094
+    style: H*64=648 V*64=648 res*64=8192,8192 fam=2 style=5 sub=0 lang=2 region=0 country=1 'FTT-Matisse Pro Latin' 'ltn5.pgf' attr=0 expire=0
+  0020: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,17 adv=439,1094 sf=0046 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 8x8 @-3,3 m=0x0 a=0 d=0 bh=0,0 bv=0,17 adv=439,1094 sf=0046 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  0021: 5x15 @1,14 m=207x893 a=876 d=-17 bh=116,876 bv=-103,17 adv=439,1094 sf=0046 sid=1
+        img 4=c3a6d39b 4r=d2063dc5 8=26d43599 24=52965dc5 32=38699dc5 sub=f59ce945,aefedd65,f6a5c7c9
+        shadow 10x15 @-3,10 m=207x893 a=876 d=-17 bh=116,876 bv=-103,17 adv=439,1094 sf=0046 sid=1
+        shadow img 8=f435d299 4=4db15f22 sub=a12d445b
+  0030: 10x15 @1,14 m=627x900 a=879 d=-21 bh=69,879 bv=-313,17 adv=765,1094 sf=0052 sid=16
+        img 4=cbc79067 4r=d2063dc5 8=80214cf8 24=52965dc5 32=38699dc5 sub=8260ce7e,fc638226,9b2e8338
+        shadow 13x15 @-3,10 m=627x900 a=879 d=-21 bh=69,879 bv=-313,17 adv=765,1094 sf=0052 sid=16
+        shadow img 8=b9a12f03 4=83d40cc7 sub=3cbbea21
+  0041: 15x14 @-1,14 m=909x879 a=879 d=0 bh=-52,879 bv=-454,17 adv=817,1094 sf=0051 sid=33
+        img 4=720d9d40 4r=d2063dc5 8=7d431daf 24=52965dc5 32=38699dc5 sub=1db5d69b,2fcacb1b,fd910683
+        shadow 15x15 @-4,10 m=909x879 a=879 d=0 bh=-52,879 bv=-454,17 adv=817,1094 sf=0051 sid=33
+        shadow img 8=b25bede6 4=65beac51 sub=17505f84
+  0057: 20x15 @-1,14 m=1214x879 a=858 d=-21 bh=-33,858 bv=-607,18 adv=1135,1094 sf=0051 sid=55
+        img 4=d535363d 4r=d2063dc5 8=b17ea0d1 24=52965dc5 32=38699dc5 sub=93f7bc05,4ddf4d6d,9ebfd385
+        shadow 18x15 @-4,10 m=1214x879 a=858 d=-21 bh=-33,858 bv=-607,18 adv=1135,1094 sf=0051 sid=55
+        shadow img 8=b3b37b3a 4=3f0d7453 sub=84c03900
+  0061: 11x11 @0,10 m=642x618 a=601 d=-17 bh=51,601 bv=-321,18 adv=702,1094 sf=0051 sid=65
+        img 4=9351c318 4r=d2063dc5 8=092e7a39 24=52965dc5 32=38699dc5 sub=8bf7a323,bc1025db,1017c213
+        shadow 13x13 @-3,8 m=642x618 a=601 d=-17 bh=51,601 bv=-321,18 adv=702,1094 sf=0051 sid=65
+        shadow img 8=983f2a8e 4=d0013e49 sub=0e849696
+  0067: 11x14 @0,10 m=662x837 a=601 d=-236 bh=31,601 bv=-331,18 adv=683,1094 sf=0051 sid=71
+        img 4=4eb6bb7e 4r=d2063dc5 8=b4cbc0f0 24=52965dc5 32=38699dc5 sub=7c1b94ca,329d6fda,e9744f22
+        shadow 13x15 @-3,8 m=662x837 a=601 d=-236 bh=31,601 bv=-331,18 adv=683,1094 sf=0051 sid=71
+        shadow img 8=c4562d3d 4=d670d2af sub=10028fed
+  006a: 7x18 @-2,14 m=399x1115 a=879 d=-236 bh=-83,879 bv=-199,17 adv=414,1094 sf=0051 sid=74
+        img 4=70365990 4r=d2063dc5 8=ca72cf3d 24=52965dc5 32=38699dc5 sub=69693a7b,d31feedb,9d50cb55
+        shadow 11x17 @-4,10 m=399x1115 a=879 d=-236 bh=-83,879 bv=-199,17 adv=414,1094 sf=0051 sid=74
+        shadow img 8=29c18c4b 4=955e451f sub=3d7e05a1
+  0071: 12x14 @0,10 m=682x827 a=601 d=-226 bh=51,601 bv=-341,18 adv=757,1094 sf=0051 sid=81
+        img 4=93f2b97e 4r=d2063dc5 8=d1eb7f34 24=52965dc5 32=38699dc5 sub=3f513064,806d92f4,87db8e42
+        shadow 14x15 @-3,8 m=682x827 a=601 d=-226 bh=51,601 bv=-341,18 adv=757,1094 sf=0051 sid=81
+        shadow img 8=a5ee35be 4=b3b198f5 sub=1fefbeca
+  0079: 12x14 @-1,10 m=693x820 a=584 d=-236 bh=-24,584 bv=-346,17 adv=626,1094 sf=0051 sid=89
+        img 4=4087ff45 4r=d2063dc5 8=8f4a465c 24=52965dc5 32=38699dc5 sub=b67c7184,f8c451ec,dbe75568
+        shadow 14x15 @-4,8 m=693x820 a=584 d=-236 bh=-24,584 bv=-346,17 adv=626,1094 sf=0051 sid=89
+        shadow img 8=01dc3e0c 4=cb2599b1 sub=ce625198
+  007e: 10x4 @1,7 m=578x201 a=431 d=230 bh=92,431 bv=-289,17 adv=765,1094 sf=0006 sid=94
+        img 4=74d626ee 4r=d2063dc5 8=a1175052 24=52965dc5 32=38699dc5 sub=3ae1ac8a,c1a3293a,6a693732
+        shadow 13x10 @-3,7 m=578x201 a=431 d=230 bh=92,431 bv=-289,17 adv=765,1094 sf=0006 sid=94
+        shadow img 8=de4eb738 4=cc39c054 sub=5c47d282
+  00a9: 14x14 @0,13 m=839x836 a=818 d=-18 bh=46,818 bv=-419,17 adv=930,1094 sf=004e sid=104
+        img 4=bff1e932 4r=d2063dc5 8=1e07866c 24=52965dc5 32=38699dc5 sub=ad3a2a88,981fad58,911f1e36
+        shadow 15x15 @-3,10 m=839x836 a=818 d=-18 bh=46,818 bv=-419,17 adv=930,1094 sf=004e sid=104
+        shadow img 8=6de38772 4=7619b50a sub=8bdeb54c
+  00c5: 15x18 @-1,18 m=916x1135 a=1135 d=0 bh=-59,1135 bv=-458,17 adv=817,1094 sf=0051 sid=132
+        img 4=33d29893 4r=d2063dc5 8=52e39803 24=52965dc5 32=38699dc5 sub=b0b60f7d,b606f78d,f405d3fb
+        shadow 15x17 @-4,12 m=916x1135 a=1135 d=0 bh=-59,1135 bv=-458,17 adv=817,1094 sf=0051 sid=132
+        shadow img 8=fb5e2e95 4=5551d1ae sub=ee5095cb
+  00e9: 10x15 @0,14 m=588x886 a=869 d=-17 bh=51,869 bv=-294,17 adv=687,1094 sf=0051 sid=168
+        img 4=be929ca3 4r=d2063dc5 8=8b3a73d3 24=52965dc5 32=38699dc5 sub=c92a864d,aa1c9c2d,017dcacd
+        shadow 13x15 @-3,10 m=588x886 a=869 d=-17 bh=51,869 bv=-294,17 adv=687,1094 sf=0051 sid=168
+        shadow img 8=46d7b798 4=9f802ebc sub=c4a8c8c8
+  00ff: 12x17 @-1,13 m=693x1061 a=825 d=-236 bh=-24,825 bv=-346,17 adv=626,1094 sf=0051 sid=190
+        img 4=d8c729f0 4r=d2063dc5 8=96072c3a 24=52965dc5 32=38699dc5 sub=3ce7946c,82370ab4,5ebc2e64
+        shadow 14x16 @-4,10 m=693x1061 a=825 d=-236 bh=-24,825 bv=-346,17 adv=626,1094 sf=0051 sid=190
+        shadow img 8=ca21eef6 4=188dc784 sub=906f2a74
+  0152: 16x15 @0,14 m=908x900 a=879 d=-21 bh=60,879 bv=-454,17 adv=1013,1094 sf=0051 sid=191
+        img 4=380147de 4r=d2063dc5 8=4436697a 24=52965dc5 32=38699dc5 sub=c212c086,c4dabcd6,12204e14
+        shadow 16x15 @-3,10 m=908x900 a=879 d=-21 bh=60,879 bv=-454,17 adv=1013,1094 sf=0051 sid=191
+        shadow img 8=d1ef0e27 4=a185b182 sub=0a7e8995
+  2026: 16x4 @1,4 m=970x199 a=199 d=0 bh=91,199 bv=-485,18 adv=1152,1094 sf=0006 sid=309
+        img 4=cd816c22 4r=d2063dc5 8=31a57f14 24=52965dc5 32=38699dc5 sub=b112cf46,5de32576,d9efecaa
+        shadow 16x10 @-3,5 m=970x199 a=199 d=0 bh=91,199 bv=-485,18 adv=1152,1094 sf=0006 sid=309
+        shadow img 8=356f1e95 4=9a5ae9ab sub=10870bf5
+  20ac: 13x15 @0,14 m=817x900 a=879 d=-21 bh=15,879 bv=-408,17 adv=881,1094 sf=0016 sid=313
+        img 4=57c73937 4r=d2063dc5 8=fdd485e9 24=52965dc5 32=38699dc5 sub=c1231343,d685bacb,f7079d7f
+        shadow 14x15 @-3,10 m=817x900 a=879 d=-21 bh=15,879 bv=-408,17 adv=881,1094 sf=0016 sid=313
+        shadow img 8=80d9c659 4=a025300f sub=c5d143ed
+  3042: 9x3 @0,-2 m=576x83 a=-175 d=-258 bh=0,-175 bv=-288,17 adv=576,1094 sf=004e sid=63
+        img 4=b163253f 4r=d2063dc5 8=6a5b198f 24=52965dc5 32=38699dc5 sub=3a47bb01,a342e459,b148b381
+        shadow 12x9 @-3,2 m=576x83 a=-175 d=-258 bh=0,-175 bv=-288,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=f023d0fa 4=b30c99c7 sub=388c35ea
+  ac00: 9x3 @0,-2 m=576x83 a=-175 d=-258 bh=0,-175 bv=-288,17 adv=576,1094 sf=004e sid=63
+        img 4=b163253f 4r=d2063dc5 8=6a5b198f 24=52965dc5 32=38699dc5 sub=3a47bb01,a342e459,b148b381
+        shadow 12x9 @-3,2 m=576x83 a=-175 d=-258 bh=0,-175 bv=-288,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=f023d0fa 4=b30c99c7 sub=388c35ea
+  0000: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  ffff: 9x3 @0,-2 m=576x83 a=-175 d=-258 bh=0,-175 bv=-288,17 adv=576,1094 sf=004e sid=63
+        img 4=b163253f 4r=d2063dc5 8=6a5b198f 24=52965dc5 32=38699dc5 sub=3a47bb01,a342e459,b148b381
+        shadow 12x9 @-3,2 m=576x83 a=-175 d=-258 bh=0,-175 bv=-288,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=f023d0fa 4=b30c99c7 sub=388c35ea
+Font 7:
+  info 00000000: max 27x21 bpp=4 charmap=324 shadowmap=0
+    I: w=1622 h=1299 a=863 d=-196 lx=334 by=1271 cx=-811 ty=18 ax=1625 ay=1094
+    F*64: w=1622 h=1299 a=863 d=-196 lx=334 by=1271 cx=-811 ty=18 ax=1625 ay=1094
+    style: H*64=648 V*64=648 res*64=8192,8192 fam=1 style=6 sub=0 lang=2 region=0 country=1 'FTT-NewRodin Pro Latin' 'ltn6.pgf' attr=0 expire=0
+  0020: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,17 adv=397,1094 sf=0046 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 8x8 @-3,3 m=0x0 a=0 d=0 bh=0,0 bv=0,17 adv=397,1094 sf=0046 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  0021: 8x16 @0,15 m=429x936 a=907 d=-29 bh=48,907 bv=-214,17 adv=351,1094 sf=0046 sid=1
+        img 4=2113cb5e 4r=d2063dc5 8=14e80fae 24=52965dc5 32=38699dc5 sub=44d50a46,abc17846,428b339e
+        shadow 12x16 @-3,11 m=429x936 a=907 d=-29 bh=48,907 bv=-214,17 adv=351,1094 sf=0046 sid=1
+        shadow img 8=c12255f9 4=2f0b0258 sub=c699e2cb
+  0030: 16x16 @1,15 m=932x983 a=932 d=-51 bh=100,932 bv=-466,17 adv=953,1094 sf=0052 sid=16
+        img 4=afa8d4f2 4r=d2063dc5 8=2bda68b7 24=52965dc5 32=38699dc5 sub=1f644fc3,bbafff9b,831977c3
+        shadow 16x16 @-3,11 m=932x983 a=932 d=-51 bh=100,932 bv=-466,17 adv=953,1094 sf=0052 sid=16
+        shadow img 8=0eb6e9e4 4=c3b90e66 sub=3686f104
+  0041: 16x16 @0,15 m=1002x935 a=907 d=-28 bh=9,907 bv=-501,17 adv=1030,1094 sf=0051 sid=33
+        img 4=2507871f 4r=d2063dc5 8=9a3fdb2a 24=52965dc5 32=38699dc5 sub=fea42f28,8b9b8b98,e32466e0
+        shadow 16x16 @-3,11 m=1002x935 a=907 d=-28 bh=9,907 bv=-501,17 adv=1030,1094 sf=0051 sid=33
+        shadow img 8=ead46424 4=5c1d9da8 sub=b7822516
+  0057: 19x16 @3,15 m=1206x935 a=905 d=-30 bh=195,905 bv=-603,18 adv=1225,1094 sf=0051 sid=55
+        img 4=7f798db5 4r=d2063dc5 8=efa47765 24=52965dc5 32=38699dc5 sub=c3d07b61,932b2ac1,a922ce9b
+        shadow 17x16 @-2,11 m=1206x935 a=905 d=-30 bh=195,905 bv=-603,18 adv=1225,1094 sf=0051 sid=55
+        shadow img 8=897ef826 4=c350dde0 sub=bba17a36
+  0061: 13x13 @1,12 m=787x748 a=705 d=-43 bh=65,705 bv=-393,17 adv=802,1094 sf=0051 sid=65
+        img 4=6901ebaa 4r=d2063dc5 8=04c3882a 24=52965dc5 32=38699dc5 sub=ec82952e,65254d5e,4cec0a2c
+        shadow 14x14 @-3,9 m=787x748 a=705 d=-43 bh=65,705 bv=-393,17 adv=802,1094 sf=0051 sid=65
+        shadow img 8=aab3b5b3 4=28297d18 sub=fe0c12ed
+  0067: 16x16 @0,12 m=975x949 a=727 d=-222 bh=9,727 bv=-487,17 adv=854,1094 sf=0051 sid=71
+        img 4=f9122647 4r=d2063dc5 8=9ee8332e 24=52965dc5 32=38699dc5 sub=69f4486e,5c47fc4e,76168974
+        shadow 16x16 @-3,9 m=975x949 a=727 d=-222 bh=9,727 bv=-487,17 adv=854,1094 sf=0051 sid=71
+        shadow img 8=7d4604a0 4=9d8421c6 sub=a12b2854
+  006a: 11x19 @-1,15 m=635x1119 a=907 d=-212 bh=-22,907 bv=-317,17 adv=476,1094 sf=0051 sid=74
+        img 4=65844150 4r=d2063dc5 8=540de42d 24=52965dc5 32=38699dc5 sub=5ffe308f,e17b13e7,faee2c5b
+        shadow 13x17 @-4,11 m=635x1119 a=907 d=-212 bh=-22,907 bv=-317,17 adv=476,1094 sf=0051 sid=74
+        shadow img 8=e1d10b25 4=5152035d sub=44f05f85
+  0071: 14x15 @1,11 m=850x916 a=704 d=-212 bh=79,704 bv=-425,17 adv=849,1094 sf=0051 sid=81
+        img 4=4cf5046c 4r=d2063dc5 8=10f5055f 24=52965dc5 32=38699dc5 sub=ff82e477,a3268f17,36d31da5
+        shadow 15x15 @-3,9 m=850x916 a=704 d=-212 bh=79,704 bv=-425,17 adv=849,1094 sf=0051 sid=81
+        shadow img 8=dbcd5fb6 4=625d1641 sub=5d0de86e
+  0079: 15x15 @0,11 m=929x896 a=687 d=-209 bh=8,687 bv=-464,17 adv=803,1094 sf=0051 sid=89
+        img 4=d3987e39 4r=d2063dc5 8=29337b22 24=52965dc5 32=38699dc5 sub=78e63aa4,b0034f04,045a1152
+        shadow 15x15 @-3,9 m=929x896 a=687 d=-209 bh=8,687 bv=-464,17 adv=803,1094 sf=0051 sid=89
+        shadow img 8=ab9dc8ae 4=e10cac52 sub=5f9aaaec
+  007e: 10x5 @1,8 m=600x194 a=449 d=255 bh=82,449 bv=-300,18 adv=615,1094 sf=0006 sid=94
+        img 4=1342141c 4r=d2063dc5 8=6330ee7d 24=52965dc5 32=38699dc5 sub=28e94a0b,3effd95b,207af5b7
+        shadow 13x10 @-3,7 m=600x194 a=449 d=255 bh=82,449 bv=-300,18 adv=615,1094 sf=0006 sid=94
+        shadow img 8=af2b2e4e 4=46f49577 sub=07cf47f4
+  00a9: 15x16 @2,15 m=933x929 a=903 d=-26 bh=146,903 bv=-466,17 adv=1034,1094 sf=004e sid=104
+        img 4=ac822075 4r=d2063dc5 8=ef0569f0 24=52965dc5 32=38699dc5 sub=d63e3c42,54c3648a,6f80070a
+        shadow 15x16 @-2,11 m=933x929 a=903 d=-26 bh=146,903 bv=-466,17 adv=1034,1094 sf=004e sid=104
+        shadow img 8=9950fec7 4=62fedbe2 sub=2b54208d
+  00c5: 16x21 @0,20 m=1002x1299 a=1271 d=-28 bh=9,1271 bv=-501,17 adv=1030,1094 sf=0051 sid=132
+        img 4=1700a873 4r=d2063dc5 8=b3ebe69a 24=52965dc5 32=38699dc5 sub=c92e8b36,ebcbcec6,e5151e24
+        shadow 16x18 @-3,13 m=1002x1299 a=1271 d=-28 bh=9,1271 bv=-501,17 adv=1030,1094 sf=0051 sid=132
+        shadow img 8=26b1964d 4=c0f87c3d sub=4acedef9
+  00e9: 13x17 @1,16 m=799x1028 a=977 d=-51 bh=81,977 bv=-399,17 adv=819,1094 sf=0051 sid=168
+        img 4=57de46a4 4r=d2063dc5 8=7df30524 24=52965dc5 32=38699dc5 sub=c8754e42,32b30a6a,bd76edee
+        shadow 14x16 @-3,11 m=799x1028 a=977 d=-51 bh=81,977 bv=-399,17 adv=819,1094 sf=0051 sid=168
+        shadow img 8=cb4c4c0b 4=3085724c sub=6f0a6b79
+  00ff: 15x20 @0,16 m=929x1176 a=967 d=-209 bh=8,967 bv=-464,17 adv=803,1094 sf=0051 sid=190
+        img 4=8d3ab1ba 4r=d2063dc5 8=0f67055d 24=52965dc5 32=38699dc5 sub=5573e0e9,7db79da9,db6b2501
+        shadow 15x18 @-3,11 m=929x1176 a=967 d=-209 bh=8,967 bv=-464,17 adv=803,1094 sf=0051 sid=190
+        shadow img 8=105fb62e 4=4e76400e sub=3b85b14e
+  0152: 20x16 @1,15 m=1185x961 a=917 d=-44 bh=99,917 bv=-592,17 adv=1152,1094 sf=0051 sid=191
+        img 4=d6274199 4r=d2063dc5 8=1601bc00 24=52965dc5 32=38699dc5 sub=744b7570,1c4154b0,0dd4b0ac
+        shadow 18x16 @-3,11 m=1185x961 a=917 d=-44 bh=99,917 bv=-592,17 adv=1152,1094 sf=0051 sid=191
+        shadow img 8=22d6d765 4=fb4cef1f sub=b704b8e7
+  2026: 17x5 @1,4 m=1060x235 a=206 d=-29 bh=65,206 bv=-530,17 adv=1152,1094 sf=0006 sid=309
+        img 4=50849553 4r=d2063dc5 8=6a07ed96 24=52965dc5 32=38699dc5 sub=6c48b9f0,75494b08,bbd9f32c
+        shadow 16x10 @-3,5 m=1060x235 a=206 d=-29 bh=65,206 bv=-530,17 adv=1152,1094 sf=0006 sid=309
+        shadow img 8=963f533d 4=af211ee3 sub=ef48a691
+  20ac: 17x16 @1,15 m=1057x977 a=925 d=-52 bh=83,925 bv=-528,17 adv=1034,1094 sf=0016 sid=313
+        img 4=3b058989 4r=d2063dc5 8=36316eb4 24=52965dc5 32=38699dc5 sub=624099ea,17453982,4e9dcda8
+        shadow 16x16 @-3,11 m=1057x977 a=925 d=-52 bh=83,925 bv=-528,17 adv=1034,1094 sf=0016 sid=313
+        shadow img 8=8e75c80c 4=165b9bcc sub=83a52224
+  3042: 10x1 @-1,-2 m=585x54 a=-137 d=-191 bh=-39,-137 bv=-292,17 adv=576,1094 sf=004e sid=63
+        img 4=4f9ed976 4r=d2063dc5 8=2b717998 24=52965dc5 32=38699dc5 sub=f9badf34,2270f32c,77eb13d2
+        shadow 13x8 @-4,2 m=585x54 a=-137 d=-191 bh=-39,-137 bv=-292,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=9bffa683 4=f94bcdca sub=582cddeb
+  ac00: 10x1 @-1,-2 m=585x54 a=-137 d=-191 bh=-39,-137 bv=-292,17 adv=576,1094 sf=004e sid=63
+        img 4=4f9ed976 4r=d2063dc5 8=2b717998 24=52965dc5 32=38699dc5 sub=f9badf34,2270f32c,77eb13d2
+        shadow 13x8 @-4,2 m=585x54 a=-137 d=-191 bh=-39,-137 bv=-292,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=9bffa683 4=f94bcdca sub=582cddeb
+  0000: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  ffff: 10x1 @-1,-2 m=585x54 a=-137 d=-191 bh=-39,-137 bv=-292,17 adv=576,1094 sf=004e sid=63
+        img 4=4f9ed976 4r=d2063dc5 8=2b717998 24=52965dc5 32=38699dc5 sub=f9badf34,2270f32c,77eb13d2
+        shadow 13x8 @-4,2 m=585x54 a=-137 d=-191 bh=-39,-137 bv=-292,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=9bffa683 4=f94bcdca sub=582cddeb
+Font 8:
+  info 00000000: max 27x20 bpp=4 charmap=324 shadowmap=0
+    I: w=1622 h=1210 a=863 d=-196 lx=276 by=1180 cx=-811 ty=18 ax=1625 ay=1094
+    F*64: w=1622 h=1210 a=863 d=-196 lx=276 by=1180 cx=-811 ty=18 ax=1625 ay=1094
+    style: H*64=648 V*64=648 res*64=8192,8192 fam=2 style=6 sub=0 lang=2 region=0 country=1 'FTT-Matisse Pro Latin' 'ltn7.pgf' attr=0 expire=0
+  0020: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,17 adv=439,1094 sf=0046 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 8x8 @-3,3 m=0x0 a=0 d=0 bh=0,0 bv=0,17 adv=439,1094 sf=0046 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  0021: 7x15 @0,14 m=387x859 a=841 d=-18 bh=32,841 bv=-193,17 adv=439,1094 sf=0046 sid=1
+        img 4=f11bfce8 4r=d2063dc5 8=8ac6adfd 24=52965dc5 32=38699dc5 sub=42ad06a3,3cf4b62b,ddc95551
+        shadow 11x15 @-3,10 m=387x859 a=841 d=-18 bh=32,841 bv=-193,17 adv=439,1094 sf=0046 sid=1
+        shadow img 8=632258ba 4=5f875cb6 sub=175a995a
+  0030: 11x15 @1,14 m=671x868 a=855 d=-13 bh=69,855 bv=-335,17 adv=765,1094 sf=0052 sid=16
+        img 4=a4fc58f3 4r=d2063dc5 8=f07b9757 24=52965dc5 32=38699dc5 sub=e5863bfd,8a2f77bd,5ea23dc3
+        shadow 13x15 @-3,10 m=671x868 a=855 d=-13 bh=69,855 bv=-335,17 adv=765,1094 sf=0052 sid=16
+        shadow img 8=b98af0d5 4=e9505df8 sub=4afefb03
+  0041: 15x14 @-2,14 m=908x864 a=864 d=0 bh=-84,864 bv=-454,17 adv=840,1094 sf=0051 sid=33
+        img 4=4f7da8e3 4r=d2063dc5 8=15be94b9 24=52965dc5 32=38699dc5 sub=14852b5f,0f063a07,552b9e4d
+        shadow 15x15 @-4,10 m=908x864 a=864 d=0 bh=-84,864 bv=-454,17 adv=840,1094 sf=0051 sid=33
+        shadow img 8=10729a2c 4=1a854552 sub=f17f73a0
+  0057: 18x15 @1,14 m=1129x853 a=840 d=-13 bh=71,840 bv=-564,17 adv=1087,1094 sf=0051 sid=55
+        img 4=ef627e23 4r=d2063dc5 8=cada0ec1 24=52965dc5 32=38699dc5 sub=a73a2733,d929689b,d63b627b
+        shadow 17x15 @-3,10 m=1129x853 a=840 d=-13 bh=71,840 bv=-564,17 adv=1087,1094 sf=0051 sid=55
+        shadow img 8=f08c3da4 4=61ebe827 sub=fff2d472
+  0061: 12x11 @0,10 m=652x596 a=586 d=-10 bh=54,586 bv=-326,18 adv=703,1094 sf=0051 sid=65
+        img 4=4e23ec2c 4r=d2063dc5 8=24ff3164 24=52965dc5 32=38699dc5 sub=ec88f2c4,332da914,b0d3f886
+        shadow 14x13 @-3,8 m=652x596 a=586 d=-10 bh=54,586 bv=-326,18 adv=703,1094 sf=0051 sid=65
+        shadow img 8=8ae27556 4=34d94171 sub=d47791e8
+  0067: 13x14 @-1,10 m=783x799 a=586 d=-213 bh=-20,586 bv=-391,18 adv=660,1094 sf=0051 sid=71
+        img 4=e561f7c5 4r=d2063dc5 8=592a007a 24=52965dc5 32=38699dc5 sub=d00ce53a,75fdb8b2,f719584a
+        shadow 14x15 @-4,8 m=783x799 a=586 d=-213 bh=-20,586 bv=-391,18 adv=660,1094 sf=0051 sid=71
+        shadow img 8=1870e59b 4=dbd991b0 sub=2a6b0c59
+  006a: 10x18 @-2,14 m=589x1093 a=880 d=-213 bh=-109,880 bv=-294,17 adv=414,1094 sf=0051 sid=74
+        img 4=634ebcbe 4r=d2063dc5 8=c51b26b7 24=52965dc5 32=38699dc5 sub=8b141441,6c755ea1,e8fbe1a9
+        shadow 13x17 @-4,10 m=589x1093 a=880 d=-213 bh=-109,880 bv=-294,17 adv=414,1094 sf=0051 sid=74
+        shadow img 8=1c9f0ef3 4=13130d9d sub=386b1777
+  0071: 12x14 @0,10 m=652x792 a=586 d=-206 bh=59,586 bv=-326,18 adv=722,1094 sf=0051 sid=81
+        img 4=1e71774b 4r=d2063dc5 8=2810380d 24=52965dc5 32=38699dc5 sub=6d24b381,f05e3e31,1d8b641d
+        shadow 14x15 @-3,8 m=652x792 a=586 d=-206 bh=59,586 bv=-326,18 adv=722,1094 sf=0051 sid=81
+        shadow img 8=6a1c1940 4=623216f8 sub=670b9060
+  0079: 11x14 @-1,10 m=652x800 a=585 d=-215 bh=-45,585 bv=-326,17 adv=602,1094 sf=0051 sid=89
+        img 4=4f13e4fe 4r=d2063dc5 8=2d316493 24=52965dc5 32=38699dc5 sub=bca72685,5854cc35,54f99e51
+        shadow 13x15 @-4,8 m=652x800 a=585 d=-215 bh=-45,585 bv=-326,17 adv=602,1094 sf=0051 sid=89
+        shadow img 8=117084f0 4=e2bdd363 sub=a8e83996
+  007e: 10x4 @1,7 m=578x202 a=432 d=230 bh=92,432 bv=-289,17 adv=765,1094 sf=0006 sid=94
+        img 4=f634075e 4r=d2063dc5 8=7d87e7c1 24=52965dc5 32=38699dc5 sub=2911372b,10fb135b,61d7d063
+        shadow 13x10 @-3,7 m=578x202 a=432 d=230 bh=92,432 bv=-289,17 adv=765,1094 sf=0006 sid=94
+        shadow img 8=de4eb738 4=cc39c054 sub=5c47d282
+  00a9: 14x14 @0,13 m=839x836 a=818 d=-18 bh=46,818 bv=-419,17 adv=930,1094 sf=004e sid=104
+        img 4=bff1e932 4r=d2063dc5 8=1e07866c 24=52965dc5 32=38699dc5 sub=ad3a2a88,981fad58,911f1e36
+        shadow 15x15 @-3,10 m=839x836 a=818 d=-18 bh=46,818 bv=-419,17 adv=930,1094 sf=004e sid=104
+        shadow img 8=6de38772 4=7619b50a sub=8bdeb54c
+  00c5: 15x17 @-2,17 m=908x1077 a=1077 d=0 bh=-84,1077 bv=-454,17 adv=840,1094 sf=0051 sid=132
+        img 4=95bc81cc 4r=d2063dc5 8=fdd093fb 24=52965dc5 32=38699dc5 sub=efc15379,b0375099,5a2f19c7
+        shadow 15x16 @-4,12 m=908x1077 a=1077 d=0 bh=-84,1077 bv=-454,17 adv=840,1094 sf=0051 sid=132
+        shadow img 8=02a0668a 4=e0d92f68 sub=01675308
+  00e9: 10x15 @1,14 m=597x845 a=835 d=-10 bh=73,835 bv=-298,17 adv=651,1094 sf=0051 sid=168
+        img 4=4428c5e3 4r=d2063dc5 8=7a5f6feb 24=52965dc5 32=38699dc5 sub=887e6729,f9c0c7c9,4ecdc6cd
+        shadow 13x15 @-3,10 m=597x845 a=835 d=-10 bh=73,835 bv=-298,17 adv=651,1094 sf=0051 sid=168
+        shadow img 8=6382d250 4=3b75b758 sub=d17c6204
+  00ff: 11x17 @-1,13 m=656x1002 a=787 d=-215 bh=-45,787 bv=-328,17 adv=602,1094 sf=0051 sid=190
+        img 4=4756070b 4r=d2063dc5 8=398aae12 24=52965dc5 32=38699dc5 sub=b84413e4,3b1cbe34,4a41b5b2
+        shadow 13x16 @-4,10 m=656x1002 a=787 d=-215 bh=-45,787 bv=-328,17 adv=602,1094 sf=0051 sid=190
+        shadow img 8=ce412654 4=fde31d87 sub=ff1debba
+  0152: 19x15 @0,14 m=1135x868 a=854 d=-14 bh=40,854 bv=-567,17 adv=1152,1094 sf=0051 sid=191
+        img 4=890152a0 4r=d2063dc5 8=a1c0454d 24=52965dc5 32=38699dc5 sub=e17e1f63,73bc5af3,a259d3ad
+        shadow 17x15 @-3,10 m=1135x868 a=854 d=-14 bh=40,854 bv=-567,17 adv=1152,1094 sf=0051 sid=191
+        shadow img 8=eddc5bd1 4=aa7121fe sub=a0774251
+  2026: 16x4 @1,4 m=970x199 a=199 d=0 bh=91,199 bv=-485,18 adv=1152,1094 sf=0006 sid=309
+        img 4=cd816c22 4r=d2063dc5 8=31a57f14 24=52965dc5 32=38699dc5 sub=b112cf46,5de32576,d9efecaa
+        shadow 16x10 @-3,5 m=970x199 a=199 d=0 bh=91,199 bv=-485,18 adv=1152,1094 sf=0006 sid=309
+        shadow img 8=356f1e95 4=9a5ae9ab sub=10870bf5
+  20ac: 15x15 @-1,14 m=842x867 a=854 d=-13 bh=-3,854 bv=-421,17 adv=809,1094 sf=0016 sid=313
+        img 4=c710ac26 4r=d2063dc5 8=af212bf9 24=52965dc5 32=38699dc5 sub=c5d1a237,fbcf1bcf,a8e2dd6f
+        shadow 15x15 @-4,10 m=842x867 a=854 d=-13 bh=-3,854 bv=-421,17 adv=809,1094 sf=0016 sid=313
+        shadow img 8=b023d276 4=5971f955 sub=f0a091d4
+  3042: 9x3 @0,-2 m=576x84 a=-174 d=-258 bh=0,-174 bv=-288,17 adv=576,1094 sf=004e sid=63
+        img 4=bee0cb82 4r=d2063dc5 8=2c60e1e6 24=52965dc5 32=38699dc5 sub=b99f721c,63df0bfc,0008a27a
+        shadow 12x9 @-3,2 m=576x84 a=-174 d=-258 bh=0,-174 bv=-288,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=cee83bc0 4=e103fe4e sub=89846870
+  ac00: 9x3 @0,-2 m=576x84 a=-174 d=-258 bh=0,-174 bv=-288,17 adv=576,1094 sf=004e sid=63
+        img 4=bee0cb82 4r=d2063dc5 8=2c60e1e6 24=52965dc5 32=38699dc5 sub=b99f721c,63df0bfc,0008a27a
+        shadow 12x9 @-3,2 m=576x84 a=-174 d=-258 bh=0,-174 bv=-288,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=cee83bc0 4=e103fe4e sub=89846870
+  0000: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  ffff: 9x3 @0,-2 m=576x84 a=-174 d=-258 bh=0,-174 bv=-288,17 adv=576,1094 sf=004e sid=63
+        img 4=bee0cb82 4r=d2063dc5 8=2c60e1e6 24=52965dc5 32=38699dc5 sub=b99f721c,63df0bfc,0008a27a
+        shadow 12x9 @-3,2 m=576x84 a=-174 d=-258 bh=0,-174 bv=-288,17 adv=576,1094 sf=004e sid=63
+        shadow img 8=cee83bc0 4=e103fe4e sub=89846870
+Font 9:
+  info 00000000: max 16x14 bpp=4 charmap=324 shadowmap=0
+    I: w=970 h=814 a=576 d=-131 lx=130 by=801 cx=-485 ty=12 ax=1057 ay=730
+    F*64: w=970 h=814 a=576 d=-131 lx=130 by=801 cx=-485 ty=12 ax=1057 ay=730
+    style: H*64=448 V*64=448 res*64=8192,8192 fam=1 style=1 sub=0 lang=2 region=0 country=1 'FTT-NewRodin Pro Latin' 'ltn8.pgf' attr=0 expire=0
+  0020: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,12 adv=265,730 sf=0046 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 8x8 @-3,3 m=0x0 a=0 d=0 bh=0,0 bv=0,12 adv=265,730 sf=0046 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  0021: 3x11 @0,10 m=113x611 a=598 d=-13 bh=34,598 bv=-56,12 adv=185,730 sf=0046 sid=1
+        img 4=d7283f3a 4r=d2063dc5 8=d77cefb7 24=52965dc5 32=38699dc5 sub=29678689,b08af849,c1d1a887
+        shadow 9x13 @-3,8 m=113x611 a=598 d=-13 bh=34,598 bv=-56,12 adv=185,730 sf=0046 sid=1
+        shadow img 8=21d4edf7 4=f892f22b sub=80badf23
+  0030: 10x11 @0,10 m=537x640 a=612 d=-28 bh=42,612 bv=-268,12 adv=627,730 sf=0052 sid=15
+        img 4=e5217df1 4r=d2063dc5 8=77bd6bed 24=52965dc5 32=38699dc5 sub=3c830eab,2ff3ce43,98f48cf7
+        shadow 13x13 @-3,8 m=537x640 a=612 d=-28 bh=42,612 bv=-268,12 adv=627,730 sf=0052 sid=15
+        shadow img 8=a89e3b6f 4=9d880d61 sub=af86551f
+  0041: 10x11 @0,10 m=624x611 a=598 d=-13 bh=12,598 bv=-312,11 adv=648,730 sf=0051 sid=30
+        img 4=aab257b4 4r=d2063dc5 8=d5fe3399 24=52965dc5 32=38699dc5 sub=624a0b8f,82f1ea1f,5c22b4ad
+        shadow 13x13 @-3,8 m=624x611 a=598 d=-13 bh=12,598 bv=-312,11 adv=648,730 sf=0051 sid=30
+        shadow img 8=e0e9f5da 4=a84271af sub=0f8e9a18
+  0057: 13x11 @0,10 m=774x610 a=598 d=-12 bh=13,598 bv=-387,11 adv=799,730 sf=0051 sid=52
+        img 4=e56a9582 4r=d2063dc5 8=b829ac19 24=52965dc5 32=38699dc5 sub=86419a3d,3cff8795,4a5d28f3
+        shadow 14x13 @-3,8 m=774x610 a=598 d=-12 bh=13,598 bv=-387,11 adv=799,730 sf=0051 sid=52
+        shadow img 8=218ca735 4=3b684548 sub=05646f0b
+  0061: 8x9 @0,8 m=454x483 a=459 d=-24 bh=31,459 bv=-227,12 adv=522,730 sf=0051 sid=57
+        img 4=bfbaef67 4r=d2063dc5 8=93a3a93d 24=52965dc5 32=38699dc5 sub=1d715283,b265353b,529aa1b9
+        shadow 12x12 @-3,7 m=454x483 a=459 d=-24 bh=31,459 bv=-227,12 adv=522,730 sf=0051 sid=57
+        shadow img 8=83fd0181 4=69bef172 sub=c3fcf087
+  0067: 9x11 @0,8 m=509x611 a=470 d=-141 bh=25,470 bv=-254,12 adv=545,730 sf=0051 sid=63
+        img 4=7edea9e5 4r=d2063dc5 8=9679283c 24=52965dc5 32=38699dc5 sub=0dd6ebf0,053b07b8,4fc63792
+        shadow 12x13 @-3,7 m=509x611 a=470 d=-141 bh=25,470 bv=-254,12 adv=545,730 sf=0051 sid=63
+        shadow img 8=05b7c96f 4=212abae4 sub=8a8ff38d
+  006a: 4x13 @0,10 m=213x736 a=598 d=-138 bh=3,598 bv=-106,11 adv=262,730 sf=0051 sid=66
+        img 4=5acdefe5 4r=d2063dc5 8=d7c8cc1f 24=52965dc5 32=38699dc5 sub=e696e54f,fcf444af,edd99687
+        shadow 10x14 @-3,8 m=213x736 a=598 d=-138 bh=3,598 bv=-106,11 adv=262,730 sf=0051 sid=66
+        shadow img 8=7cdc26ed 4=b762a87e sub=50d78c0b
+  0071: 8x11 @0,8 m=453x613 a=462 d=-151 bh=35,462 bv=-226,11 adv=549,730 sf=0051 sid=73
+        img 4=70082fda 4r=d2063dc5 8=8ccbcc0e 24=52965dc5 32=38699dc5 sub=eb55dc84,aa33329c,a7f777ec
+        shadow 12x13 @-3,7 m=453x613 a=462 d=-151 bh=35,462 bv=-226,11 adv=549,730 sf=0051 sid=73
+        shadow img 8=08dedfef 4=63debd6a sub=90e04527
+  0079: 8x11 @0,8 m=465x585 a=451 d=-134 bh=15,451 bv=-232,11 adv=492,730 sf=0051 sid=81
+        img 4=b355ac95 4r=d2063dc5 8=6f9b50bf 24=52965dc5 32=38699dc5 sub=c3221b13,a88d0b03,8546f6b5
+        shadow 12x13 @-3,7 m=465x585 a=451 d=-134 bh=15,451 bv=-232,11 adv=492,730 sf=0051 sid=81
+        shadow img 8=74415631 4=fb9a572b sub=6fa24dbb
+  007e: 6x3 @0,5 m=345x102 a=285 d=183 bh=30,285 bv=-172,11 adv=400,730 sf=0006 sid=12
+        img 4=61a84459 4r=d2063dc5 8=26d3f6ad 24=52965dc5 32=38699dc5 sub=c60e3b7f,4c0dde5f,16ed0b91
+        shadow 10x9 @-3,6 m=345x102 a=285 d=183 bh=30,285 bv=-172,11 adv=400,730 sf=0006 sid=12
+        shadow img 8=e905de6e 4=3988f0a2 sub=51519584
+  00a9: 11x11 @0,10 m=612x611 a=598 d=-13 bh=32,598 bv=-306,11 adv=677,730 sf=004e sid=53
+        img 4=91ef3222 4r=d2063dc5 8=7a3b0404 24=52965dc5 32=38699dc5 sub=8501f46c,0f1a7fc4,21680b42
+        shadow 13x13 @-3,8 m=612x611 a=598 d=-13 bh=32,598 bv=-306,11 adv=677,730 sf=004e sid=53
+        shadow img 8=bcd4f106 4=acc54a20 sub=882adb0a
+  00c5: 10x14 @0,13 m=624x814 a=801 d=-13 bh=12,801 bv=-312,12 adv=648,730 sf=0051 sid=96
+        img 4=4cddda04 4r=d2063dc5 8=ac5fe224 24=52965dc5 32=38699dc5 sub=ab8d0620,d9d21d30,81f1bd8e
+        shadow 13x15 @-3,10 m=624x814 a=801 d=-13 bh=12,801 bv=-312,12 adv=648,730 sf=0051 sid=96
+        shadow img 8=8e1927c6 4=0b905115 sub=fda12436
+  00e9: 8x11 @0,10 m=461x653 a=631 d=-22 bh=36,631 bv=-230,12 adv=533,730 sf=0051 sid=114
+        img 4=7b5fa701 4r=d2063dc5 8=13a28133 24=52965dc5 32=38699dc5 sub=b06c26f9,05ddb819,c2bf9081
+        shadow 12x13 @-3,8 m=461x653 a=631 d=-22 bh=36,631 bv=-230,12 adv=533,730 sf=0051 sid=114
+        shadow img 8=0562003a 4=a589d55a sub=654d67b4
+  00ff: 8x13 @0,10 m=465x750 a=616 d=-134 bh=15,616 bv=-232,11 adv=492,730 sf=0051 sid=118
+        img 4=0a92a348 4r=d2063dc5 8=ab84b1e1 24=52965dc5 32=38699dc5 sub=323ebde9,5a9fbd39,dba2a845
+        shadow 12x14 @-3,8 m=465x750 a=616 d=-134 bh=15,616 bv=-232,11 adv=492,730 sf=0051 sid=118
+        shadow img 8=4d6a1e01 4=4671c985 sub=21a338ad
+  0152: 12x11 @0,10 m=698x630 a=610 d=-20 bh=40,610 bv=-349,11 adv=768,730 sf=0051 sid=36
+        img 4=cbf3af83 4r=d2063dc5 8=a0a5ee79 24=52965dc5 32=38699dc5 sub=f96f61a5,f1348eed,f7657b33
+        shadow 13x13 @-3,8 m=698x630 a=610 d=-20 bh=40,610 bv=-349,11 adv=768,730 sf=0051 sid=36
+        shadow img 8=72263130 4=a09b6e31 sub=bc900952
+  2026: 10x3 @1,2 m=630x113 a=100 d=-13 bh=69,100 bv=-315,11 adv=768,730 sf=0006 sid=13
+        img 4=5a7d1341 4r=d2063dc5 8=fb129d79 24=52965dc5 32=38699dc5 sub=c50b12ed,3cda1725,b3f2848f
+        shadow 9x9 @-3,4 m=630x113 a=100 d=-13 bh=69,100 bv=-315,11 adv=768,730 sf=0006 sid=13
+        shadow img 8=1c423017 4=2057623f sub=80926f5d
+  20ac: 10x11 @0,10 m=605x636 a=610 d=-26 bh=22,610 bv=-302,11 adv=670,730 sf=0016 sid=85
+        img 4=fba4b165 4r=d2063dc5 8=9acfef2b 24=52965dc5 32=38699dc5 sub=06b76d41,291000c9,3feeaa6b
+        shadow 13x13 @-3,8 m=605x636 a=610 d=-26 bh=22,610 bv=-302,11 adv=670,730 sf=0016 sid=85
+        shadow img 8=714fbc25 4=b563b38c sub=67beb665
+  3042: 6x1 @0,-1 m=384x37 a=-91 d=-128 bh=0,-91 bv=-192,11 adv=384,730 sf=004e sid=13
+        img 4=88e4b77e 4r=d2063dc5 8=e5ac11a3 24=52965dc5 32=38699dc5 sub=fef8b233,8f3ce9b3,7b5a846b
+        shadow 9x9 @-3,4 m=384x37 a=-91 d=-128 bh=0,-91 bv=-192,11 adv=384,730 sf=004e sid=13
+        shadow img 8=1c423017 4=2057623f sub=80926f5d
+  ac00: 6x1 @0,-1 m=384x37 a=-91 d=-128 bh=0,-91 bv=-192,11 adv=384,730 sf=004e sid=13
+        img 4=88e4b77e 4r=d2063dc5 8=e5ac11a3 24=52965dc5 32=38699dc5 sub=fef8b233,8f3ce9b3,7b5a846b
+        shadow 9x9 @-3,4 m=384x37 a=-91 d=-128 bh=0,-91 bv=-192,11 adv=384,730 sf=004e sid=13
+        shadow img 8=1c423017 4=2057623f sub=80926f5d
+  0000: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  ffff: 6x1 @0,-1 m=384x37 a=-91 d=-128 bh=0,-91 bv=-192,11 adv=384,730 sf=004e sid=13
+        img 4=88e4b77e 4r=d2063dc5 8=e5ac11a3 24=52965dc5 32=38699dc5 sub=fef8b233,8f3ce9b3,7b5a846b
+        shadow 9x9 @-3,4 m=384x37 a=-91 d=-128 bh=0,-91 bv=-192,11 adv=384,730 sf=004e sid=13
+        shadow img 8=1c423017 4=2057623f sub=80926f5d
+Font 10:
+  info 00000000: max 16x14 bpp=4 charmap=324 shadowmap=0
+    I: w=970 h=784 a=576 d=-131 lx=141 by=770 cx=-485 ty=12 ax=1057 ay=730
+    F*64: w=970 h=784 a=576 d=-131 lx=141 by=770 cx=-485 ty=12 ax=1057 ay=730
+    style: H*64=448 V*64=448 res*64=8192,8192 fam=2 style=1 sub=0 lang=2 region=0 country=1 'FTT-Matisse Pro Latin' 'ltn9.pgf' attr=0 expire=0
+  0020: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,12 adv=282,730 sf=0046 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 8x8 @-3,3 m=0x0 a=0 d=0 bh=0,0 bv=0,12 adv=282,730 sf=0046 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  0021: 2x10 @1,9 m=98x578 a=574 d=-4 bh=92,574 bv=-49,12 adv=282,730 sf=0046 sid=1
+        img 4=1fa852bf 4r=d2063dc5 8=2c5c5ac2 24=52965dc5 32=38699dc5 sub=5a99f378,9bf23dc8,38c52a0e
+        shadow 9x13 @-3,8 m=98x578 a=574 d=-4 bh=92,574 bv=-49,12 adv=282,730 sf=0046 sid=1
+        shadow img 8=fab2f22b 4=e993a449 sub=2c349b61
+  0030: 7x11 @0,10 m=396x593 a=581 d=-12 bh=51,581 bv=-198,12 adv=498,730 sf=0052 sid=15
+        img 4=cf0e3295 4r=d2063dc5 8=428b4eb4 24=52965dc5 32=38699dc5 sub=8f34b776,229dae1e,1ad471b4
+        shadow 11x13 @-3,8 m=396x593 a=581 d=-12 bh=51,581 bv=-198,12 adv=498,730 sf=0052 sid=15
+        shadow img 8=6a442ec7 4=dacd9af9 sub=eb004c43
+  0041: 10x10 @-1,10 m=593x581 a=581 d=0 bh=-25,581 bv=-296,12 adv=547,730 sf=0051 sid=29
+        img 4=173ba5c0 4r=d2063dc5 8=90dc1feb 24=52965dc5 32=38699dc5 sub=79bd81c3,5a937143,1f646705
+        shadow 13x13 @-4,8 m=593x581 a=581 d=0 bh=-25,581 bv=-296,12 adv=547,730 sf=0051 sid=29
+        shadow img 8=c3757071 4=6e34c8ec sub=b03340d7
+  0057: 13x10 @-1,9 m=776x582 a=571 d=-11 bh=-20,571 bv=-388,11 adv=733,730 sf=0051 sid=51
+        img 4=7895b67c 4r=d2063dc5 8=be4a6332 24=52965dc5 32=38699dc5 sub=3f3cbb88,3ed59670,ab174804
+        shadow 14x13 @-4,8 m=776x582 a=571 d=-11 bh=-20,571 bv=-388,11 adv=733,730 sf=0051 sid=51
+        shadow img 8=df5c5021 4=66667e68 sub=74fff787
+  0061: 7x8 @0,7 m=405x406 a=398 d=-8 bh=37,398 bv=-202,11 adv=448,730 sf=0051 sid=58
+        img 4=637d4ffd 4r=d2063dc5 8=249d3324 24=52965dc5 32=38699dc5 sub=e7e6a826,c1dcbd9e,6f097868
+        shadow 11x12 @-3,7 m=405x406 a=398 d=-8 bh=37,398 bv=-202,11 adv=448,730 sf=0051 sid=58
+        shadow img 8=dab2fffa 4=11ed3386 sub=7d328370
+  0067: 7x10 @0,7 m=414x548 a=398 d=-150 bh=30,398 bv=-207,11 adv=439,730 sf=0051 sid=64
+        img 4=0c6b4b01 4r=d2063dc5 8=7e32546c 24=52965dc5 32=38699dc5 sub=bd729146,92e5a41e,7740ff5c
+        shadow 11x13 @-3,7 m=414x548 a=398 d=-150 bh=30,398 bv=-207,11 adv=439,730 sf=0051 sid=64
+        shadow img 8=9543089c 4=9a77bddb sub=f0eab1c6
+  006a: 4x13 @-1,10 m=215x731 a=581 d=-150 bh=-27,581 bv=-107,12 adv=253,730 sf=0051 sid=67
+        img 4=28a12eca 4r=d2063dc5 8=9a4fee0e 24=52965dc5 32=38699dc5 sub=aaf97cb4,04ae3e9c,e5bfdf38
+        shadow 10x14 @-4,8 m=215x731 a=581 d=-150 bh=-27,581 bv=-107,12 adv=253,730 sf=0051 sid=67
+        shadow img 8=03ef05e4 4=2e95785a sub=f48925f6
+  0071: 8x10 @0,7 m=425x542 a=398 d=-144 bh=37,398 bv=-212,11 adv=484,730 sf=0051 sid=74
+        img 4=0009dc3a 4r=d2063dc5 8=3b570567 24=52965dc5 32=38699dc5 sub=93d8f0c3,88e4bf73,96601869
+        shadow 12x13 @-3,7 m=425x542 a=398 d=-144 bh=37,398 bv=-212,11 adv=484,730 sf=0051 sid=74
+        shadow img 8=3711acc2 4=5cfd9bd5 sub=c9a83396
+  0079: 8x10 @-1,7 m=442x539 a=389 d=-150 bh=-4,389 bv=-221,12 adv=425,730 sf=0051 sid=82
+        img 4=bb394839 4r=d2063dc5 8=2b154a5b 24=52965dc5 32=38699dc5 sub=e11ddc99,4fbb4b39,3dcf759b
+        shadow 12x13 @-4,7 m=442x539 a=389 d=-150 bh=-4,389 bv=-221,12 adv=425,730 sf=0051 sid=82
+        shadow img 8=8db3a14e 4=80f959a4 sub=e4b510de
+  007e: 6x3 @1,5 m=341x111 a=266 d=155 bh=78,266 bv=-170,11 adv=498,730 sf=0006 sid=12
+        img 4=b279ecd2 4r=d2063dc5 8=e463f977 24=52965dc5 32=38699dc5 sub=f570e767,085639e7,a0121f2f
+        shadow 10x9 @-3,5 m=341x111 a=266 d=155 bh=78,266 bv=-170,11 adv=498,730 sf=0006 sid=12
+        shadow img 8=618d4132 4=5b1a8d80 sub=51b718a0
+  00a9: 9x10 @0,9 m=523x522 a=520 d=-2 bh=45,520 bv=-261,11 adv=614,730 sf=004e sid=87
+        img 4=4e74e68f 4r=d2063dc5 8=516ba3ec 24=52965dc5 32=38699dc5 sub=5152d4a8,631463d0,ee83966a
+        shadow 12x13 @-3,8 m=523x522 a=520 d=-2 bh=45,520 bv=-261,11 adv=614,730 sf=004e sid=87
+        shadow img 8=d0ba7dae 4=3e2c1248 sub=628107ee
+  00c5: 10x12 @-1,12 m=593x745 a=745 d=0 bh=-25,745 bv=-296,11 adv=547,730 sf=0051 sid=91
+        img 4=3a92f3b5 4r=d2063dc5 8=baea71b9 24=52965dc5 32=38699dc5 sub=f9f678a3,542f047b,e2a0638f
+        shadow 13x14 @-4,9 m=593x745 a=745 d=0 bh=-25,745 bv=-296,11 adv=547,730 sf=0051 sid=91
+        shadow img 8=cf9f4d4f 4=8a6a9b6e sub=45e25b01
+  00e9: 7x10 @0,9 m=362x579 a=571 d=-8 bh=37,571 bv=-181,11 adv=435,730 sf=0051 sid=107
+        img 4=a5655113 4r=d2063dc5 8=ad6d0413 24=52965dc5 32=38699dc5 sub=3a80fae3,89766f53,bbc1a6e5
+        shadow 11x13 @-3,8 m=362x579 a=571 d=-8 bh=37,571 bv=-181,11 adv=435,730 sf=0051 sid=107
+        shadow img 8=2fb18200 4=59000e48 sub=b4830f8e
+  00ff: 8x12 @-1,9 m=442x695 a=545 d=-150 bh=-4,545 bv=-221,11 adv=448,730 sf=0051 sid=84
+        img 4=edf6a699 4r=d2063dc5 8=15bb1747 24=52965dc5 32=38699dc5 sub=8adf38df,5be8953f,bbee29ad
+        shadow 11x13 @-3,7 m=442x695 a=545 d=-150 bh=-4,545 bv=-221,11 adv=448,730 sf=0051 sid=84
+        shadow img 8=02f71e18 4=4a36db53 sub=ad3b90ae
+  0152: 11x11 @0,10 m=607x592 a=581 d=-11 bh=43,581 bv=-303,12 adv=684,730 sf=0051 sid=93
+        img 4=b19022ed 4r=d2063dc5 8=259fe192 24=52965dc5 32=38699dc5 sub=f1e334e4,d9e7ae7c,138ab62e
+        shadow 14x13 @-4,8 m=607x592 a=581 d=-11 bh=43,581 bv=-303,12 adv=684,730 sf=0051 sid=93
+        shadow img 8=49548f6e 4=bd965d2e sub=47e4c95a
+  2026: 10x2 @1,2 m=616x102 a=102 d=0 bh=76,102 bv=-308,12 adv=768,730 sf=0006 sid=143
+        img 4=343ed45a 4r=d2063dc5 8=c6e30a3c 24=52965dc5 32=38699dc5 sub=38ae69fa,5ad6567a,8ab27162
+        shadow 14x9 @-3,5 m=616x102 a=102 d=0 bh=76,102 bv=-308,12 adv=768,730 sf=0006 sid=143
+        shadow img 8=87973c7c 4=6889d3fd sub=d44409de
+  20ac: 9x11 @0,10 m=521x592 a=581 d=-11 bh=8,581 bv=-260,12 adv=572,730 sf=0016 sid=33
+        img 4=94231b2a 4r=d2063dc5 8=7aa820ea 24=52965dc5 32=38699dc5 sub=d06f982c,3be5d0bc,249ce2a4
+        shadow 12x13 @-3,8 m=521x592 a=581 d=-11 bh=8,581 bv=-260,12 adv=572,730 sf=0016 sid=33
+        shadow img 8=cf1ce3c4 4=b6c2e3bf sub=f8ab6d7e
+  3042: 6x2 @0,-1 m=384x40 a=-121 d=-161 bh=0,-121 bv=-192,12 adv=384,730 sf=004e sid=13
+        img 4=f237a1a7 4r=d2063dc5 8=17698d8d 24=52965dc5 32=38699dc5 sub=212cd1c3,d5a11413,eb5659fd
+        shadow 9x9 @-3,4 m=384x40 a=-121 d=-161 bh=0,-121 bv=-192,12 adv=384,730 sf=004e sid=13
+        shadow img 8=2baf361c 4=47a251f8 sub=2488363c
+  ac00: 6x2 @0,-1 m=384x40 a=-121 d=-161 bh=0,-121 bv=-192,12 adv=384,730 sf=004e sid=13
+        img 4=f237a1a7 4r=d2063dc5 8=17698d8d 24=52965dc5 32=38699dc5 sub=212cd1c3,d5a11413,eb5659fd
+        shadow 9x9 @-3,4 m=384x40 a=-121 d=-161 bh=0,-121 bv=-192,12 adv=384,730 sf=004e sid=13
+        shadow img 8=2baf361c 4=47a251f8 sub=2488363c
+  0000: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  ffff: 6x2 @0,-1 m=384x40 a=-121 d=-161 bh=0,-121 bv=-192,12 adv=384,730 sf=004e sid=13
+        img 4=f237a1a7 4r=d2063dc5 8=17698d8d 24=52965dc5 32=38699dc5 sub=212cd1c3,d5a11413,eb5659fd
+        shadow 9x9 @-3,4 m=384x40 a=-121 d=-161 bh=0,-121 bv=-192,12 adv=384,730 sf=004e sid=13
+        shadow img 8=2baf361c 4=47a251f8 sub=2488363c
+Font 11:
+  info 00000000: max 17x14 bpp=4 charmap=324 shadowmap=0
+    I: w=1028 h=814 a=576 d=-131 lx=239 by=801 cx=-514 ty=12 ax=1057 ay=730
+    F*64: w=1028 h=814 a=576 d=-131 lx=239 by=801 cx=-514 ty=12 ax=1057 ay=730
+    style: H*64=448 V*64=448 res*64=8192,8192 fam=1 style=2 sub=0 lang=2 region=0 country=1 'FTT-NewRodin Pro Latin' 'ltn10.pgf' attr=0 expire=0
+  0020: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,12 adv=265,730 sf=0046 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 8x8 @-3,3 m=0x0 a=0 d=0 bh=0,0 bv=0,12 adv=265,730 sf=0046 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  0021: 5x11 @0,10 m=235x611 a=598 d=-13 bh=31,598 bv=-117,11 adv=185,730 sf=0046 sid=1
+        img 4=62e1b85d 4r=d2063dc5 8=d6296888 24=52965dc5 32=38699dc5 sub=f3d9ccd4,2585f66c,e5fa6c94
+        shadow 10x13 @-3,8 m=235x611 a=598 d=-13 bh=31,598 bv=-117,11 adv=185,730 sf=0046 sid=1
+        shadow img 8=7f9129ec 4=e8897e07 sub=74fdb85c
+  0030: 10x11 @1,10 m=584x640 a=612 d=-28 bh=80,612 bv=-292,12 adv=627,730 sf=0052 sid=15
+        img 4=d9e8b8de 4r=d2063dc5 8=edf55665 24=52965dc5 32=38699dc5 sub=5c4d0417,009fa18f,81180627
+        shadow 13x13 @-3,8 m=584x640 a=612 d=-28 bh=80,612 bv=-292,12 adv=627,730 sf=0052 sid=15
+        shadow img 8=3c2d2b89 4=04d5c3fc sub=acfb5f07
+  0041: 10x11 @0,10 m=624x610 a=598 d=-12 bh=10,598 bv=-312,11 adv=648,730 sf=0051 sid=30
+        img 4=b2459c56 4r=d2063dc5 8=4eb47a52 24=52965dc5 32=38699dc5 sub=4612fe82,24f5a6ea,75d30d5c
+        shadow 13x13 @-3,8 m=624x610 a=598 d=-12 bh=10,598 bv=-312,11 adv=648,730 sf=0051 sid=30
+        shadow img 8=f8b352c5 4=4ba267e1 sub=e50e87f5
+  0057: 13x11 @2,10 m=774x611 a=598 d=-13 bh=140,598 bv=-387,11 adv=799,730 sf=0051 sid=52
+        img 4=c1c8da64 4r=d2063dc5 8=f41a3269 24=52965dc5 32=38699dc5 sub=08bac2b9,e9b298b1,eb28f48d
+        shadow 14x13 @-2,8 m=774x611 a=598 d=-13 bh=140,598 bv=-387,11 adv=799,730 sf=0051 sid=52
+        shadow img 8=eb379de3 4=57f350fe sub=3c7ad01b
+  0061: 9x9 @0,8 m=491x483 a=459 d=-24 bh=51,459 bv=-245,12 adv=522,730 sf=0051 sid=57
+        img 4=0aa52e68 4r=d2063dc5 8=aabd0b8b 24=52965dc5 32=38699dc5 sub=1070e3d9,95c5acd9,01deac65
+        shadow 12x12 @-3,7 m=491x483 a=459 d=-24 bh=51,459 bv=-245,12 adv=522,730 sf=0051 sid=57
+        shadow img 8=b4f1758a 4=7a209f8e sub=91f6e2e8
+  0067: 10x11 @0,8 m=616x611 a=470 d=-141 bh=18,470 bv=-308,12 adv=545,730 sf=0051 sid=63
+        img 4=f82abe20 4r=d2063dc5 8=cece7389 24=52965dc5 32=38699dc5 sub=df1b1189,967d5b69,6ab77bd3
+        shadow 13x13 @-3,7 m=616x611 a=470 d=-141 bh=18,470 bv=-308,12 adv=545,730 sf=0051 sid=63
+        shadow img 8=6d468dc4 4=03a578ad sub=898f894a
+  006a: 7x13 @-1,10 m=368x736 a=598 d=-138 bh=-25,598 bv=-184,11 adv=262,730 sf=0051 sid=66
+        img 4=dd033427 4r=d2063dc5 8=0fa2f030 24=52965dc5 32=38699dc5 sub=6c8adc96,63805bce,5e618f6a
+        shadow 11x14 @-4,8 m=368x736 a=598 d=-138 bh=-25,598 bv=-184,11 adv=262,730 sf=0051 sid=66
+        shadow img 8=9208ace8 4=0ba0c32c sub=221b540c
+  0071: 9x11 @1,8 m=519x612 a=462 d=-150 bh=65,462 bv=-259,12 adv=549,730 sf=0051 sid=73
+        img 4=b350ebb4 4r=d2063dc5 8=133490bf 24=52965dc5 32=38699dc5 sub=cacd1a59,ee4a8951,9fc76cab
+        shadow 12x13 @-3,7 m=519x612 a=462 d=-150 bh=65,462 bv=-259,12 adv=549,730 sf=0051 sid=73
+        shadow img 8=c85ffd5a 4=fd106e7a sub=38bb1566
+  0079: 9x11 @0,8 m=561x585 a=451 d=-134 bh=14,451 bv=-280,11 adv=492,730 sf=0051 sid=81
+        img 4=245dd75f 4r=d2063dc5 8=17d8f111 24=52965dc5 32=38699dc5 sub=b8748b3f,5bdf38d7,bf96eba3
+        shadow 12x13 @-3,7 m=561x585 a=451 d=-134 bh=14,451 bv=-280,11 adv=492,730 sf=0051 sid=81
+        shadow img 8=dd54cefe 4=f5b5d5a5 sub=3f061fcc
+  007e: 6x3 @1,5 m=365x102 a=285 d=183 bh=70,285 bv=-182,11 adv=400,730 sf=0006 sid=12
+        img 4=696f92d5 4r=d2063dc5 8=9f536ab3 24=52965dc5 32=38699dc5 sub=979bfc97,1c295957,4d6fce3f
+        shadow 10x9 @-3,6 m=365x102 a=285 d=183 bh=70,285 bv=-182,11 adv=400,730 sf=0006 sid=12
+        shadow img 8=735f3d6a 4=57737f41 sub=41b841d6
+  00a9: 11x11 @1,10 m=613x611 a=598 d=-13 bh=94,598 bv=-306,11 adv=677,730 sf=004e sid=28
+        img 4=c49f454b 4r=d2063dc5 8=f00b40a3 24=52965dc5 32=38699dc5 sub=a9e6fc55,e97206b5,33d8daaf
+        shadow 13x13 @-3,8 m=613x611 a=598 d=-13 bh=94,598 bv=-306,11 adv=677,730 sf=004e sid=28
+        shadow img 8=e5e0adcd 4=5b403676 sub=d133c1df
+  00c5: 10x14 @0,13 m=624x814 a=801 d=-13 bh=10,801 bv=-312,12 adv=648,730 sf=0051 sid=95
+        img 4=70bb26bc 4r=d2063dc5 8=efc82985 24=52965dc5 32=38699dc5 sub=816cbbaf,ec2273d7,92694ef5
+        shadow 13x15 @-3,10 m=624x814 a=801 d=-13 bh=10,801 bv=-312,12 adv=648,730 sf=0051 sid=95
+        shadow img 8=293aab29 4=3afc6bdd sub=d8dbe8f5
+  00e9: 8x11 @1,10 m=499x653 a=631 d=-22 bh=66,631 bv=-249,12 adv=533,730 sf=0051 sid=112
+        img 4=153361e3 4r=d2063dc5 8=ce236b3f 24=52965dc5 32=38699dc5 sub=9dba4157,70e867bf,1e2671bb
+        shadow 12x13 @-3,8 m=499x653 a=631 d=-22 bh=66,631 bv=-249,12 adv=533,730 sf=0051 sid=112
+        shadow img 8=f9bedb09 4=9be5c6fc sub=04ab3551
+  00ff: 9x13 @0,10 m=561x750 a=616 d=-134 bh=14,616 bv=-280,11 adv=492,730 sf=0051 sid=118
+        img 4=cd8fcd4d 4r=d2063dc5 8=977a7092 24=52965dc5 32=38699dc5 sub=53e5d974,65bbcf4c,f691a49a
+        shadow 12x14 @-3,8 m=561x750 a=616 d=-134 bh=14,616 bv=-280,11 adv=492,730 sf=0051 sid=118
+        shadow img 8=f5616e52 4=784fd584 sub=4c71b74c
+  0152: 13x11 @1,10 m=780x630 a=610 d=-20 bh=74,610 bv=-390,11 adv=768,730 sf=0051 sid=36
+        img 4=75499fbd 4r=d2063dc5 8=f46e05e4 24=52965dc5 32=38699dc5 sub=48128b14,6986c854,d60eb604
+        shadow 13x13 @-3,8 m=780x630 a=610 d=-20 bh=74,610 bv=-390,11 adv=768,730 sf=0051 sid=36
+        shadow img 8=c23cf3f8 4=228c59de sub=7eb5e2ea
+  2026: 11x3 @1,2 m=653x112 a=100 d=-12 bh=67,100 bv=-326,11 adv=768,730 sf=0006 sid=129
+        img 4=659990e0 4r=d2063dc5 8=23a79499 24=52965dc5 32=38699dc5 sub=d217b08b,5c05b08b,c9fcc8d7
+        shadow 11x9 @-3,5 m=653x112 a=100 d=-12 bh=67,100 bv=-326,11 adv=768,730 sf=0006 sid=129
+        shadow img 8=a2660faf 4=49877713 sub=cc457869
+  20ac: 11x11 @1,10 m=652x636 a=610 d=-26 bh=64,610 bv=-326,11 adv=670,730 sf=0016 sid=84
+        img 4=3e65faf8 4r=d2063dc5 8=6c622ab1 24=52965dc5 32=38699dc5 sub=ddd6d4dd,7c59bb45,cf37cccf
+        shadow 13x13 @-3,8 m=652x636 a=610 d=-26 bh=64,610 bv=-326,11 adv=670,730 sf=0016 sid=84
+        shadow img 8=7fd76901 4=76142b1b sub=710a157f
+  3042: 7x1 @-1,-1 m=390x36 a=-91 d=-127 bh=-26,-91 bv=-195,11 adv=384,730 sf=004e sid=13
+        img 4=2f40974a 4r=d2063dc5 8=d051064b 24=52965dc5 32=38699dc5 sub=70cc290f,ec4efee7,6ed54db3
+        shadow 9x9 @-3,4 m=390x36 a=-91 d=-127 bh=-26,-91 bv=-195,11 adv=384,730 sf=004e sid=13
+        shadow img 8=5b9ce1f1 4=d47bb400 sub=c37d7cf7
+  ac00: 7x1 @-1,-1 m=390x36 a=-91 d=-127 bh=-26,-91 bv=-195,11 adv=384,730 sf=004e sid=13
+        img 4=2f40974a 4r=d2063dc5 8=d051064b 24=52965dc5 32=38699dc5 sub=70cc290f,ec4efee7,6ed54db3
+        shadow 9x9 @-3,4 m=390x36 a=-91 d=-127 bh=-26,-91 bv=-195,11 adv=384,730 sf=004e sid=13
+        shadow img 8=5b9ce1f1 4=d47bb400 sub=c37d7cf7
+  0000: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  ffff: 7x1 @-1,-1 m=390x36 a=-91 d=-127 bh=-26,-91 bv=-195,11 adv=384,730 sf=004e sid=13
+        img 4=2f40974a 4r=d2063dc5 8=d051064b 24=52965dc5 32=38699dc5 sub=70cc290f,ec4efee7,6ed54db3
+        shadow 9x9 @-3,4 m=390x36 a=-91 d=-127 bh=-26,-91 bv=-195,11 adv=384,730 sf=004e sid=13
+        shadow img 8=5b9ce1f1 4=d47bb400 sub=c37d7cf7
+Font 12:
+  info 00000000: max 17x14 bpp=4 charmap=324 shadowmap=0
+    I: w=1028 h=784 a=576 d=-131 lx=204 by=770 cx=-514 ty=12 ax=1057 ay=730
+    F*64: w=1028 h=784 a=576 d=-131 lx=204 by=770 cx=-514 ty=12 ax=1057 ay=730
+    style: H*64=448 V*64=448 res*64=8192,8192 fam=2 style=2 sub=0 lang=2 region=0 country=1 'FTT-Matisse Pro Latin' 'ltn11.pgf' attr=0 expire=0
+  0020: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,12 adv=282,730 sf=0046 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 8x8 @-3,3 m=0x0 a=0 d=0 bh=0,0 bv=0,12 adv=282,730 sf=0046 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  0021: 5x10 @0,9 m=220x559 a=555 d=-4 bh=39,555 bv=-110,12 adv=282,730 sf=0046 sid=1
+        img 4=573a5dae 4r=d2063dc5 8=0ccfc558 24=52965dc5 32=38699dc5 sub=88c4730e,a7d58796,11a5ab6c
+        shadow 10x13 @-3,8 m=220x559 a=555 d=-4 bh=39,555 bv=-110,12 adv=282,730 sf=0046 sid=1
+        shadow img 8=d51df171 4=d892b0f9 sub=31ccf609
+  0030: 8x10 @0,9 m=415x573 a=565 d=-8 bh=61,565 bv=-207,12 adv=498,730 sf=0052 sid=15
+        img 4=d6797476 4r=d2063dc5 8=3d0af160 24=52965dc5 32=38699dc5 sub=0c763fa0,25401ca8,5ccc524c
+        shadow 12x13 @-3,8 m=415x573 a=565 d=-8 bh=61,565 bv=-207,12 adv=498,730 sf=0052 sid=15
+        shadow img 8=cfb5f0be 4=ae4e21a0 sub=5ba47e48
+  0041: 10x9 @-1,9 m=571x571 a=571 d=0 bh=-43,571 bv=-285,12 adv=552,730 sf=0051 sid=28
+        img 4=2bb6c1d7 4r=d2063dc5 8=1fed6b4b 24=52965dc5 32=38699dc5 sub=6f3c155b,fde0437b,2e7345fd
+        shadow 13x12 @-4,8 m=571x571 a=571 d=0 bh=-43,571 bv=-285,12 adv=552,730 sf=0051 sid=28
+        shadow img 8=b3bed6ac 4=da8427d5 sub=e14b81be
+  0057: 13x10 @0,9 m=737x563 a=555 d=-8 bh=48,555 bv=-368,12 adv=717,730 sf=0051 sid=50
+        img 4=47cc703f 4r=d2063dc5 8=f4e0d29a 24=52965dc5 32=38699dc5 sub=4e63e41c,e546e24c,3c1918cc
+        shadow 14x13 @-3,8 m=737x563 a=555 d=-8 bh=48,555 bv=-368,12 adv=717,730 sf=0051 sid=50
+        shadow img 8=5c743c77 4=451abe57 sub=1f92fe3d
+  0061: 8x8 @0,7 m=430x394 a=387 d=-7 bh=25,387 bv=-215,12 adv=453,730 sf=0051 sid=57
+        img 4=fd6d02fa 4r=d2063dc5 8=e28e3101 24=52965dc5 32=38699dc5 sub=5a36fbc1,2f17bb79,efc4fc91
+        shadow 12x12 @-3,7 m=430x394 a=387 d=-7 bh=25,387 bv=-215,12 adv=453,730 sf=0051 sid=57
+        shadow img 8=c3c7363e 4=8ae59915 sub=a8d0554a
+  0067: 9x10 @-1,7 m=491x528 a=386 d=-142 bh=-11,386 bv=-245,12 adv=417,730 sf=0051 sid=63
+        img 4=d0599d7d 4r=d2063dc5 8=78cfd430 24=52965dc5 32=38699dc5 sub=5b3000d2,0c66784a,ed37e920
+        shadow 12x13 @-4,7 m=491x528 a=386 d=-142 bh=-11,386 bv=-245,12 adv=417,730 sf=0051 sid=63
+        shadow img 8=397207e3 4=3a6a72d3 sub=dfec5043
+  006a: 7x12 @-2,9 m=365x712 a=570 d=-142 bh=-77,570 bv=-182,11 adv=253,730 sf=0051 sid=66
+        img 4=62d3bb2a 4r=d2063dc5 8=895ad9a5 24=52965dc5 32=38699dc5 sub=b938f993,7e740afb,3405ed1b
+        shadow 11x14 @-4,8 m=365x712 a=570 d=-142 bh=-77,570 bv=-182,11 adv=253,730 sf=0051 sid=66
+        shadow img 8=692c5b87 4=9a70905e sub=6dd7d9e1
+  0071: 8x10 @0,7 m=413x523 a=386 d=-137 bh=39,386 bv=-206,11 adv=482,730 sf=0051 sid=73
+        img 4=9889cdb9 4r=d2063dc5 8=6ea794f6 24=52965dc5 32=38699dc5 sub=2c7e63ca,65e6f992,419cbd8a
+        shadow 12x13 @-3,7 m=413x523 a=386 d=-137 bh=39,386 bv=-206,11 adv=482,730 sf=0051 sid=73
+        shadow img 8=667a5c6c 4=30ec4bdf sub=e078dc1e
+  0079: 8x10 @-1,7 m=425x529 a=386 d=-143 bh=-33,386 bv=-212,11 adv=413,730 sf=0051 sid=81
+        img 4=94eabb28 4r=d2063dc5 8=80cd487c 24=52965dc5 32=38699dc5 sub=97a2ab34,44b4c044,3e718762
+        shadow 12x13 @-4,7 m=425x529 a=386 d=-143 bh=-33,386 bv=-212,11 adv=413,730 sf=0051 sid=81
+        shadow img 8=371a58d8 4=a4ed06c0 sub=23722386
+  007e: 6x3 @1,5 m=341x111 a=266 d=155 bh=78,266 bv=-170,11 adv=498,730 sf=0006 sid=13
+        img 4=b2f83242 4r=d2063dc5 8=a539ad22 24=52965dc5 32=38699dc5 sub=7c016752,42d4fc72,2cf413c8
+        shadow 10x9 @-3,5 m=341x111 a=266 d=155 bh=78,266 bv=-170,11 adv=498,730 sf=0006 sid=13
+        shadow img 8=b84d11b8 4=63d06d3d sub=2be3611a
+  00a9: 9x10 @0,9 m=523x522 a=520 d=-2 bh=45,520 bv=-261,11 adv=614,730 sf=004e sid=85
+        img 4=4e74e68f 4r=d2063dc5 8=516ba3ec 24=52965dc5 32=38699dc5 sub=5152d4a8,631463d0,ee83966a
+        shadow 12x13 @-3,8 m=523x522 a=520 d=-2 bh=45,520 bv=-261,11 adv=614,730 sf=004e sid=85
+        shadow img 8=d0ba7dae 4=3e2c1248 sub=628107ee
+  00c5: 10x12 @-1,12 m=571x730 a=730 d=0 bh=-43,730 bv=-285,11 adv=552,730 sf=0051 sid=91
+        img 4=38937033 4r=d2063dc5 8=30f1515b 24=52965dc5 32=38699dc5 sub=5883824d,c79dada5,e03f520d
+        shadow 13x13 @-4,9 m=571x730 a=730 d=0 bh=-43,730 bv=-285,11 adv=552,730 sf=0051 sid=91
+        shadow img 8=00884738 4=7bfba913 sub=52bb1472
+  00e9: 7x10 @0,9 m=360x547 a=540 d=-7 bh=45,540 bv=-180,11 adv=428,730 sf=0051 sid=107
+        img 4=2773641c 4r=d2063dc5 8=a9ffc194 24=52965dc5 32=38699dc5 sub=5cc6e49c,87af5df4,e8433088
+        shadow 11x13 @-3,8 m=360x547 a=540 d=-7 bh=45,540 bv=-180,11 adv=428,730 sf=0051 sid=107
+        shadow img 8=09b404f7 4=71a71879 sub=3ff16833
+  00ff: 8x11 @-1,8 m=425x641 a=498 d=-143 bh=-33,498 bv=-212,11 adv=413,730 sf=0051 sid=83
+        img 4=2daf1757 4r=d2063dc5 8=bd03936c 24=52965dc5 32=38699dc5 sub=6ea262e8,7f3f2dc8,1f36afa0
+        shadow 11x13 @-3,7 m=425x641 a=498 d=-143 bh=-33,498 bv=-212,11 adv=413,730 sf=0051 sid=83
+        shadow img 8=9eea5bf3 4=351cc9d3 sub=94525821
+  0152: 12x10 @0,9 m=719x572 a=564 d=-8 bh=31,564 bv=-359,12 adv=768,730 sf=0051 sid=35
+        img 4=3d9a5b20 4r=d2063dc5 8=66f66286 24=52965dc5 32=38699dc5 sub=06943130,ac965178,7b97df1e
+        shadow 14x12 @-4,8 m=719x572 a=564 d=-8 bh=31,564 bv=-359,12 adv=768,730 sf=0051 sid=35
+        shadow img 8=b28104fc 4=33d869b6 sub=b7c70546
+  2026: 10x2 @1,2 m=616x102 a=102 d=0 bh=76,102 bv=-308,12 adv=768,730 sf=0006 sid=145
+        img 4=343ed45a 4r=d2063dc5 8=c6e30a3c 24=52965dc5 32=38699dc5 sub=38ae69fa,5ad6567a,8ab27162
+        shadow 14x9 @-3,5 m=616x102 a=102 d=0 bh=76,102 bv=-308,12 adv=768,730 sf=0006 sid=145
+        shadow img 8=87973c7c 4=6889d3fd sub=d44409de
+  20ac: 10x10 @-1,9 m=556x572 a=564 d=-8 bh=-2,564 bv=-278,12 adv=539,730 sf=0016 sid=32
+        img 4=6036def1 4r=d2063dc5 8=0e96c72e 24=52965dc5 32=38699dc5 sub=43c88c0a,c1338cc2,37c42822
+        shadow 13x13 @-4,8 m=556x572 a=564 d=-8 bh=-2,564 bv=-278,12 adv=539,730 sf=0016 sid=32
+        shadow img 8=c9a7becc 4=4b8c0ff4 sub=350a14e2
+  3042: 6x2 @0,-1 m=384x40 a=-121 d=-161 bh=0,-121 bv=-192,12 adv=384,730 sf=004e sid=55
+        img 4=f237a1a7 4r=d2063dc5 8=17698d8d 24=52965dc5 32=38699dc5 sub=212cd1c3,d5a11413,eb5659fd
+        shadow 11x9 @-3,3 m=384x40 a=-121 d=-161 bh=0,-121 bv=-192,12 adv=384,730 sf=004e sid=55
+        shadow img 8=99d3528e 4=691a574f sub=e7b67686
+  ac00: 6x2 @0,-1 m=384x40 a=-121 d=-161 bh=0,-121 bv=-192,12 adv=384,730 sf=004e sid=55
+        img 4=f237a1a7 4r=d2063dc5 8=17698d8d 24=52965dc5 32=38699dc5 sub=212cd1c3,d5a11413,eb5659fd
+        shadow 11x9 @-3,3 m=384x40 a=-121 d=-161 bh=0,-121 bv=-192,12 adv=384,730 sf=004e sid=55
+        shadow img 8=99d3528e 4=691a574f sub=e7b67686
+  0000: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  ffff: 6x2 @0,-1 m=384x40 a=-121 d=-161 bh=0,-121 bv=-192,12 adv=384,730 sf=004e sid=55
+        img 4=f237a1a7 4r=d2063dc5 8=17698d8d 24=52965dc5 32=38699dc5 sub=212cd1c3,d5a11413,eb5659fd
+        shadow 11x9 @-3,3 m=384x40 a=-121 d=-161 bh=0,-121 bv=-192,12 adv=384,730 sf=004e sid=55
+        shadow img 8=99d3528e 4=691a574f sub=e7b67686
+Font 13:
+  info 00000000: max 17x15 bpp=4 charmap=324 shadowmap=0
+    I: w=1006 h=865 a=576 d=-131 lx=124 by=847 cx=-503 ty=12 ax=1084 ay=730
+    F*64: w=1006 h=865 a=576 d=-131 lx=124 by=847 cx=-503 ty=12 ax=1084 ay=730
+    style: H*64=448 V*64=448 res*64=8192,8192 fam=1 style=5 sub=0 lang=2 region=0 country=1 'FTT-NewRodin Pro Latin' 'ltn12.pgf' attr=0 expire=0
+  0020: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,12 adv=265,730 sf=0046 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 8x8 @-3,3 m=0x0 a=0 d=0 bh=0,0 bv=0,12 adv=265,730 sf=0046 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  0021: 3x11 @0,10 m=153x624 a=604 d=-20 bh=37,604 bv=-76,12 adv=234,730 sf=0046 sid=1
+        img 4=f7b127d4 4r=d2063dc5 8=bbb5c5ab 24=52965dc5 32=38699dc5 sub=ecccd2ff,e1b89da7,8a9bbab1
+        shadow 9x13 @-3,8 m=153x624 a=604 d=-20 bh=37,604 bv=-76,12 adv=234,730 sf=0046 sid=1
+        shadow img 8=5ddd000f 4=e2704440 sub=cc30383d
+  0030: 10x11 @0,10 m=567x655 a=621 d=-34 bh=33,621 bv=-283,12 adv=635,730 sf=0052 sid=16
+        img 4=acd38b67 4r=d2063dc5 8=d48e41a6 24=52965dc5 32=38699dc5 sub=c9935c7a,2f1b6f1a,e2cb3ad2
+        shadow 13x13 @-3,8 m=567x655 a=621 d=-34 bh=33,621 bv=-283,12 adv=635,730 sf=0052 sid=16
+        shadow img 8=ecc667d1 4=6599ce5f sub=c941952b
+  0041: 11x11 @0,10 m=668x622 a=604 d=-18 bh=10,604 bv=-334,12 adv=687,730 sf=0051 sid=30
+        img 4=7a8c468a 4r=d2063dc5 8=a59e61ae 24=52965dc5 32=38699dc5 sub=d6bb994c,dd65135c,d64030dc
+        shadow 13x13 @-3,8 m=668x622 a=604 d=-18 bh=10,604 bv=-334,12 adv=687,730 sf=0051 sid=30
+        shadow img 8=30566991 4=15ab0680 sub=b34bee85
+  0057: 13x11 @0,10 m=797x624 a=604 d=-20 bh=9,604 bv=-398,11 adv=816,730 sf=0051 sid=52
+        img 4=b8901d96 4r=d2063dc5 8=9d00746d 24=52965dc5 32=38699dc5 sub=f0a98be1,f637cbb9,61d8bc3f
+        shadow 14x13 @-3,8 m=797x624 a=604 d=-20 bh=9,604 bv=-398,11 adv=816,730 sf=0051 sid=52
+        shadow img 8=f7a91c51 4=ab14b824 sub=faaa4415
+  0061: 8x9 @0,8 m=481x498 a=470 d=-28 bh=24,470 bv=-240,12 adv=535,730 sf=0051 sid=56
+        img 4=57399e48 4r=d2063dc5 8=b978f06b 24=52965dc5 32=38699dc5 sub=0514b93f,1f1af13f,98748ab9
+        shadow 12x12 @-3,7 m=481x498 a=470 d=-28 bh=24,470 bv=-240,12 adv=535,730 sf=0051 sid=56
+        shadow img 8=f3633340 4=7f97dc2f sub=8eb6b59c
+  0067: 9x11 @0,8 m=537x633 a=485 d=-148 bh=16,485 bv=-268,11 adv=569,730 sf=0051 sid=62
+        img 4=b5a49309 4r=d2063dc5 8=78233335 24=52965dc5 32=38699dc5 sub=9b0f3c3f,a6f31e9f,973d3267
+        shadow 12x13 @-3,7 m=537x633 a=485 d=-148 bh=16,485 bv=-268,11 adv=569,730 sf=0051 sid=62
+        shadow img 8=aa9cf551 4=0db732a8 sub=ad7be10f
+  006a: 5x13 @0,10 m=265x745 a=604 d=-141 bh=15,604 bv=-132,12 adv=317,730 sf=0051 sid=65
+        img 4=3eadcfbf 4r=d2063dc5 8=a2f2ff22 24=52965dc5 32=38699dc5 sub=2f3d2ca6,25324efe,3b8280e4
+        shadow 10x14 @-3,8 m=265x745 a=604 d=-141 bh=15,604 bv=-132,12 adv=317,730 sf=0051 sid=65
+        shadow img 8=317d7840 4=4ed5a071 sub=2fb4fda4
+  0071: 9x11 @0,8 m=499x611 a=469 d=-142 bh=23,469 bv=-249,12 adv=566,730 sf=0051 sid=72
+        img 4=6c9ed926 4r=d2063dc5 8=587c094d 24=52965dc5 32=38699dc5 sub=a1f8c7b3,008e5d9b,5d283871
+        shadow 12x13 @-3,7 m=499x611 a=469 d=-142 bh=23,469 bv=-249,12 adv=566,730 sf=0051 sid=72
+        shadow img 8=de41b71a 4=e1d0d985 sub=7ecfb3cc
+  0079: 9x11 @0,8 m=520x597 a=458 d=-139 bh=7,458 bv=-260,11 adv=535,730 sf=0051 sid=80
+        img 4=9f196f55 4r=d2063dc5 8=b2fc600a 24=52965dc5 32=38699dc5 sub=9bcc49dc,e0b1b214,0b58c83e
+        shadow 12x13 @-3,7 m=520x597 a=458 d=-139 bh=7,458 bv=-260,11 adv=535,730 sf=0051 sid=80
+        shadow img 8=07a9b427 4=af6d655b sub=a9d8010b
+  007e: 7x3 @0,5 m=373x130 a=300 d=170 bh=22,300 bv=-186,11 adv=410,730 sf=0006 sid=82
+        img 4=7fc31312 4r=d2063dc5 8=93b49c52 24=52965dc5 32=38699dc5 sub=e1d9f930,42ae1678,71995394
+        shadow 11x9 @-3,6 m=373x130 a=300 d=170 bh=22,300 bv=-186,11 adv=410,730 sf=0006 sid=82
+        shadow img 8=e6ba0dc1 4=490803ac sub=6b27c373
+  00a9: 11x11 @0,10 m=623x620 a=602 d=-18 bh=32,602 bv=-311,12 adv=690,730 sf=004e sid=86
+        img 4=48f9ca35 4r=d2063dc5 8=b9383e6e 24=52965dc5 32=38699dc5 sub=eabbd356,bf77f0ce,77b042a8
+        shadow 13x13 @-3,8 m=623x620 a=602 d=-18 bh=32,602 bv=-311,12 adv=690,730 sf=004e sid=86
+        shadow img 8=a0f90da5 4=c3f29282 sub=ef5aaec7
+  00c5: 11x15 @0,14 m=668x865 a=847 d=-18 bh=10,847 bv=-334,12 adv=687,730 sf=0051 sid=94
+        img 4=04feaa66 4r=d2063dc5 8=478f0480 24=52965dc5 32=38699dc5 sub=6af5fdda,94537272,537600ac
+        shadow 13x15 @-3,10 m=668x865 a=847 d=-18 bh=10,847 bv=-334,12 adv=687,730 sf=0051 sid=94
+        shadow img 8=51bf7fd6 4=cfaf78df sub=9ea675f0
+  00e9: 9x12 @0,11 m=493x686 a=652 d=-34 bh=26,652 bv=-246,12 adv=546,730 sf=0051 sid=112
+        img 4=9153e367 4r=d2063dc5 8=83c5d609 24=52965dc5 32=38699dc5 sub=70449423,d2c046ab,6eaace01
+        shadow 12x14 @-3,9 m=493x686 a=652 d=-34 bh=26,652 bv=-246,12 adv=546,730 sf=0051 sid=112
+        shadow img 8=02921791 4=5d8a9530 sub=bfa0a779
+  00ff: 9x14 @0,11 m=520x784 a=645 d=-139 bh=7,645 bv=-260,12 adv=535,730 sf=0051 sid=121
+        img 4=2b85ee70 4r=d2063dc5 8=cdb87f72 24=52965dc5 32=38699dc5 sub=ac87103c,50a54554,27afd5fc
+        shadow 12x15 @-3,9 m=520x784 a=645 d=-139 bh=7,645 bv=-260,12 adv=535,730 sf=0051 sid=121
+        shadow img 8=720541b1 4=8b087c72 sub=a010617f
+  0152: 12x11 @0,10 m=708x640 a=612 d=-28 bh=35,612 bv=-354,12 adv=768,730 sf=0051 sid=96
+        img 4=f02aad74 4r=d2063dc5 8=59fc90fa 24=52965dc5 32=38699dc5 sub=d5918aac,66cd6334,4e5b6520
+        shadow 14x13 @-4,8 m=708x640 a=612 d=-28 bh=35,612 bv=-354,12 adv=768,730 sf=0051 sid=96
+        shadow img 8=6cfc4d86 4=5292353c sub=ff751f7e
+  2026: 12x4 @0,3 m=672x157 a=137 d=-20 bh=48,137 bv=-336,12 adv=768,730 sf=0006 sid=134
+        img 4=a773b004 4r=d2063dc5 8=c5b3cde7 24=52965dc5 32=38699dc5 sub=eb942813,ec8c065b,12baead1
+        shadow 14x9 @-3,6 m=672x157 a=137 d=-20 bh=48,137 bv=-336,12 adv=768,730 sf=0006 sid=134
+        shadow img 8=51572a17 4=02830a57 sub=15f51107
+  20ac: 11x11 @0,10 m=651x652 a=617 d=-35 bh=19,617 bv=-325,11 adv=690,730 sf=0016 sid=83
+        img 4=f4dd4432 4r=d2063dc5 8=6c782f36 24=52965dc5 32=38699dc5 sub=972e2df6,c2e2e596,90cbb030
+        shadow 13x13 @-3,8 m=651x652 a=617 d=-35 bh=19,617 bv=-325,11 adv=690,730 sf=0016 sid=83
+        shadow img 8=1153a116 4=9a62cba0 sub=8e415488
+  3042: 6x1 @0,-1 m=384x37 a=-91 d=-128 bh=0,-91 bv=-192,11 adv=384,730 sf=004e sid=14
+        img 4=88e4b77e 4r=d2063dc5 8=e5ac11a3 24=52965dc5 32=38699dc5 sub=fef8b233,8f3ce9b3,7b5a846b
+        shadow 10x10 @-3,5 m=384x37 a=-91 d=-128 bh=0,-91 bv=-192,11 adv=384,730 sf=004e sid=14
+        shadow img 8=39aad362 4=722960f2 sub=d7a8f4cc
+  ac00: 6x1 @0,-1 m=384x37 a=-91 d=-128 bh=0,-91 bv=-192,11 adv=384,730 sf=004e sid=14
+        img 4=88e4b77e 4r=d2063dc5 8=e5ac11a3 24=52965dc5 32=38699dc5 sub=fef8b233,8f3ce9b3,7b5a846b
+        shadow 10x10 @-3,5 m=384x37 a=-91 d=-128 bh=0,-91 bv=-192,11 adv=384,730 sf=004e sid=14
+        shadow img 8=39aad362 4=722960f2 sub=d7a8f4cc
+  0000: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  ffff: 6x1 @0,-1 m=384x37 a=-91 d=-128 bh=0,-91 bv=-192,11 adv=384,730 sf=004e sid=14
+        img 4=88e4b77e 4r=d2063dc5 8=e5ac11a3 24=52965dc5 32=38699dc5 sub=fef8b233,8f3ce9b3,7b5a846b
+        shadow 10x10 @-3,5 m=384x37 a=-91 d=-128 bh=0,-91 bv=-192,11 adv=384,730 sf=004e sid=14
+        shadow img 8=39aad362 4=722960f2 sub=d7a8f4cc
+Font 14:
+  info 00000000: max 17x14 bpp=4 charmap=324 shadowmap=0
+    I: w=1006 h=806 a=576 d=-131 lx=140 by=786 cx=-503 ty=12 ax=1084 ay=730
+    F*64: w=1006 h=806 a=576 d=-131 lx=140 by=786 cx=-503 ty=12 ax=1084 ay=730
+    style: H*64=448 V*64=448 res*64=8192,8192 fam=2 style=5 sub=0 lang=2 region=0 country=1 'FTT-Matisse Pro Latin' 'ltn13.pgf' attr=0 expire=0
+  0020: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,12 adv=293,730 sf=0046 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 8x8 @-3,3 m=0x0 a=0 d=0 bh=0,0 bv=0,12 adv=293,730 sf=0046 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  0021: 3x11 @1,10 m=137x596 a=584 d=-12 bh=78,584 bv=-68,11 adv=293,730 sf=0046 sid=1
+        img 4=99502d74 4r=d2063dc5 8=454f57db 24=52965dc5 32=38699dc5 sub=c99e8b51,8704baa9,305a8be9
+        shadow 9x13 @-3,8 m=137x596 a=584 d=-12 bh=78,584 bv=-68,11 adv=293,730 sf=0046 sid=1
+        shadow img 8=e0495c60 4=4dc881e0 sub=def1e118
+  0030: 8x11 @0,10 m=418x600 a=586 d=-14 bh=46,586 bv=-209,12 adv=510,730 sf=0052 sid=14
+        img 4=d7ec4568 4r=d2063dc5 8=0dbc05d6 24=52965dc5 32=38699dc5 sub=8c3a771e,3b2e6836,1581056a
+        shadow 12x13 @-3,8 m=418x600 a=586 d=-14 bh=46,586 bv=-209,12 adv=510,730 sf=0052 sid=14
+        shadow img 8=1a96c225 4=2b50dea7 sub=1a877bcd
+  0041: 10x10 @-1,10 m=606x586 a=586 d=0 bh=-35,586 bv=-303,12 adv=545,730 sf=0051 sid=28
+        img 4=2ab9eaec 4r=d2063dc5 8=94061d47 24=52965dc5 32=38699dc5 sub=57be5835,cc6fd67d,69175287
+        shadow 13x13 @-4,8 m=606x586 a=586 d=0 bh=-35,586 bv=-303,12 adv=545,730 sf=0051 sid=28
+        shadow img 8=90c0fdd8 4=6783ce9d sub=378e7222
+  0057: 14x10 @-1,9 m=809x586 a=572 d=-14 bh=-22,572 bv=-404,12 adv=756,730 sf=0051 sid=50
+        img 4=f1914586 4r=d2063dc5 8=d86a7244 24=52965dc5 32=38699dc5 sub=3782c398,6ef18a90,9b78baf6
+        shadow 15x13 @-4,8 m=809x586 a=572 d=-14 bh=-22,572 bv=-404,12 adv=756,730 sf=0051 sid=50
+        shadow img 8=ac11b426 4=48e6b2b0 sub=c56afcda
+  0061: 8x8 @0,7 m=428x413 a=401 d=-12 bh=34,401 bv=-214,11 adv=468,730 sf=0051 sid=56
+        img 4=bb6c50d3 4r=d2063dc5 8=87258b5c 24=52965dc5 32=38699dc5 sub=77acfb54,446be4fc,97fd399a
+        shadow 12x12 @-3,7 m=428x413 a=401 d=-12 bh=34,401 bv=-214,11 adv=468,730 sf=0051 sid=56
+        shadow img 8=a4f9ca67 4=d76e64b1 sub=c37b2bd3
+  0067: 8x10 @0,7 m=441x558 a=401 d=-157 bh=21,401 bv=-220,11 adv=455,730 sf=0051 sid=62
+        img 4=a9efe9fd 4r=d2063dc5 8=270ed978 24=52965dc5 32=38699dc5 sub=d5e796c4,d60b5d94,4c0f8e02
+        shadow 12x13 @-3,7 m=441x558 a=401 d=-157 bh=21,401 bv=-220,11 adv=455,730 sf=0051 sid=62
+        shadow img 8=6e7554a5 4=088b5407 sub=3be06c01
+  006a: 5x13 @-1,10 m=265x743 a=586 d=-157 bh=-55,586 bv=-132,12 adv=276,730 sf=0051 sid=65
+        img 4=2bad08bf 4r=d2063dc5 8=e5942c9a 24=52965dc5 32=38699dc5 sub=12200304,18836184,405862f4
+        shadow 10x14 @-4,8 m=265x743 a=586 d=-157 bh=-55,586 bv=-132,12 adv=276,730 sf=0051 sid=65
+        shadow img 8=c27c46a9 4=69374084 sub=25efc5a3
+  0071: 8x10 @0,7 m=454x552 a=401 d=-151 bh=34,401 bv=-227,11 adv=505,730 sf=0051 sid=72
+        img 4=3c3dd143 4r=d2063dc5 8=7ecf7820 24=52965dc5 32=38699dc5 sub=547cdb66,56999c56,00441af2
+        shadow 12x13 @-3,7 m=454x552 a=401 d=-151 bh=34,401 bv=-227,11 adv=505,730 sf=0051 sid=72
+        shadow img 8=ec1bd0ca 4=38486262 sub=59b7f5c6
+  0079: 8x10 @-1,7 m=462x546 a=389 d=-157 bh=-16,389 bv=-231,12 adv=417,730 sf=0051 sid=80
+        img 4=ea70eec8 4r=d2063dc5 8=469ef0c4 24=52965dc5 32=38699dc5 sub=3cf77056,4b0599b6,5ba058ea
+        shadow 12x13 @-4,7 m=462x546 a=389 d=-157 bh=-16,389 bv=-231,12 adv=417,730 sf=0051 sid=80
+        shadow img 8=64ef7f48 4=8e53bbb2 sub=5dddfa98
+  007e: 7x3 @0,5 m=386x133 a=287 d=154 bh=61,287 bv=-193,12 adv=510,730 sf=0006 sid=26
+        img 4=fd525856 4r=d2063dc5 8=d22acb0f 24=52965dc5 32=38699dc5 sub=0db4ba85,84719565,13458d7d
+        shadow 12x10 @-3,6 m=386x133 a=287 d=154 bh=61,287 bv=-193,12 adv=510,730 sf=0006 sid=26
+        shadow img 8=2e391c47 4=3adaad95 sub=acd3d2fd
+  00a9: 10x10 @0,9 m=559x557 a=545 d=-12 bh=31,545 bv=-279,12 adv=620,730 sf=004e sid=41
+        img 4=26a9d148 4r=d2063dc5 8=3ccd5cc4 24=52965dc5 32=38699dc5 sub=0ec4aba0,2366b960,38c1a684
+        shadow 13x13 @-3,8 m=559x557 a=545 d=-12 bh=31,545 bv=-279,12 adv=620,730 sf=004e sid=41
+        shadow img 8=2cf83452 4=faebde6a sub=cecfb9d8
+  00c5: 10x12 @-1,12 m=610x756 a=756 d=0 bh=-39,756 bv=-305,12 adv=545,730 sf=0051 sid=91
+        img 4=bac3a974 4r=d2063dc5 8=b060fd4e 24=52965dc5 32=38699dc5 sub=206f7e8c,664dbef4,c517061e
+        shadow 13x14 @-4,9 m=610x756 a=756 d=0 bh=-39,756 bv=-305,12 adv=545,730 sf=0051 sid=91
+        shadow img 8=3db22a31 4=dc76d3e1 sub=a000cb9b
+  00e9: 7x11 @0,10 m=392x591 a=579 d=-12 bh=34,579 bv=-196,12 adv=458,730 sf=0051 sid=107
+        img 4=a1a5a1c9 4r=d2063dc5 8=777f3d03 24=52965dc5 32=38699dc5 sub=ae43ef29,dbcde281,b505101b
+        shadow 11x13 @-3,8 m=392x591 a=579 d=-12 bh=34,579 bv=-196,12 adv=458,730 sf=0051 sid=107
+        shadow img 8=f13d79e2 4=f38ca935 sub=8dc92c2e
+  00ff: 8x12 @-1,9 m=462x707 a=550 d=-157 bh=-16,550 bv=-231,11 adv=417,730 sf=0051 sid=33
+        img 4=c67f694c 4r=d2063dc5 8=b2e02938 24=52965dc5 32=38699dc5 sub=02c9d924,9346a4b4,3d24e900
+        shadow 12x13 @-3,8 m=462x707 a=550 d=-157 bh=-16,550 bv=-231,11 adv=417,730 sf=0051 sid=33
+        shadow img 8=c22c3ae3 4=23c6de73 sub=8ee0ffdb
+  0152: 11x11 @0,10 m=605x600 a=586 d=-14 bh=40,586 bv=-302,12 adv=675,730 sf=0051 sid=35
+        img 4=1be3a9f0 4r=d2063dc5 8=2bad8b31 24=52965dc5 32=38699dc5 sub=b216c04f,e248263f,3e56c9db
+        shadow 13x12 @-3,8 m=605x600 a=586 d=-14 bh=40,586 bv=-302,12 adv=675,730 sf=0051 sid=35
+        shadow img 8=3cbc9ee9 4=13ef446d sub=7e657b7b
+  2026: 12x3 @0,3 m=646x133 a=133 d=0 bh=61,133 bv=-323,11 adv=768,730 sf=0006 sid=146
+        img 4=94a97afd 4r=d2063dc5 8=f9af7b51 24=52965dc5 32=38699dc5 sub=0129dc65,5c2064d5,08c8a771
+        shadow 14x9 @-3,5 m=646x133 a=133 d=0 bh=61,133 bv=-323,11 adv=768,730 sf=0006 sid=146
+        shadow img 8=88ab3f43 4=e3a901a0 sub=9849f3cf
+  20ac: 9x11 @0,10 m=544x600 a=586 d=-14 bh=10,586 bv=-272,12 adv=588,730 sf=0016 sid=32
+        img 4=e5202ab6 4r=d2063dc5 8=52897d06 24=52965dc5 32=38699dc5 sub=91e0d378,f7a098a8,2b2772fa
+        shadow 12x13 @-3,8 m=544x600 a=586 d=-14 bh=10,586 bv=-272,12 adv=588,730 sf=0016 sid=32
+        shadow img 8=49cd6964 4=aab21773 sub=8be8d77a
+  3042: 6x2 @0,-1 m=384x55 a=-117 d=-172 bh=0,-117 bv=-192,12 adv=384,730 sf=004e sid=55
+        img 4=fa186b7d 4r=d2063dc5 8=96022421 24=52965dc5 32=38699dc5 sub=8529bd01,0c80f9c9,2e094e2d
+        shadow 11x9 @-3,3 m=384x55 a=-117 d=-172 bh=0,-117 bv=-192,12 adv=384,730 sf=004e sid=55
+        shadow img 8=d1253503 4=e15b5656 sub=7c79b39f
+  ac00: 6x2 @0,-1 m=384x55 a=-117 d=-172 bh=0,-117 bv=-192,12 adv=384,730 sf=004e sid=55
+        img 4=fa186b7d 4r=d2063dc5 8=96022421 24=52965dc5 32=38699dc5 sub=8529bd01,0c80f9c9,2e094e2d
+        shadow 11x9 @-3,3 m=384x55 a=-117 d=-172 bh=0,-117 bv=-192,12 adv=384,730 sf=004e sid=55
+        shadow img 8=d1253503 4=e15b5656 sub=7c79b39f
+  0000: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  ffff: 6x2 @0,-1 m=384x55 a=-117 d=-172 bh=0,-117 bv=-192,12 adv=384,730 sf=004e sid=55
+        img 4=fa186b7d 4r=d2063dc5 8=96022421 24=52965dc5 32=38699dc5 sub=8529bd01,0c80f9c9,2e094e2d
+        shadow 11x9 @-3,3 m=384x55 a=-117 d=-172 bh=0,-117 bv=-192,12 adv=384,730 sf=004e sid=55
+        shadow img 8=d1253503 4=e15b5656 sub=7c79b39f
+Font 15:
+  info 00000000: max 18x15 bpp=4 charmap=324 shadowmap=0
+    I: w=1082 h=865 a=576 d=-131 lx=223 by=847 cx=-541 ty=12 ax=1084 ay=730
+    F*64: w=1082 h=865 a=576 d=-131 lx=223 by=847 cx=-541 ty=12 ax=1084 ay=730
+    style: H*64=448 V*64=448 res*64=8192,8192 fam=1 style=6 sub=0 lang=2 region=0 country=1 'FTT-NewRodin Pro Latin' 'ltn14.pgf' attr=0 expire=0
+  0020: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,12 adv=265,730 sf=0046 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 8x8 @-3,3 m=0x0 a=0 d=0 bh=0,0 bv=0,12 adv=265,730 sf=0046 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  0021: 5x11 @0,10 m=286x623 a=604 d=-19 bh=32,604 bv=-143,12 adv=234,730 sf=0046 sid=1
+        img 4=9b860893 4r=d2063dc5 8=bffdf614 24=52965dc5 32=38699dc5 sub=bd909e76,482abee6,0949579a
+        shadow 10x13 @-3,8 m=286x623 a=604 d=-19 bh=32,604 bv=-143,12 adv=234,730 sf=0046 sid=1
+        shadow img 8=67d8b97f 4=7ba7d7f4 sub=8af0ce71
+  0030: 10x11 @1,10 m=621x655 a=621 d=-34 bh=67,621 bv=-310,12 adv=635,730 sf=0052 sid=15
+        img 4=0751c3e3 4r=d2063dc5 8=8e68e1eb 24=52965dc5 32=38699dc5 sub=3c1b2e3d,140ed375,a01709d5
+        shadow 13x13 @-3,8 m=621x655 a=621 d=-34 bh=67,621 bv=-310,12 adv=635,730 sf=0052 sid=15
+        shadow img 8=6b9fb891 4=b00591a5 sub=ecfeb14b
+  0041: 11x11 @0,10 m=668x622 a=604 d=-18 bh=6,604 bv=-334,12 adv=687,730 sf=0051 sid=29
+        img 4=9a34c2b2 4r=d2063dc5 8=98b0e6f4 24=52965dc5 32=38699dc5 sub=611e2896,4a5efb9e,c5a68564
+        shadow 13x13 @-3,8 m=668x622 a=604 d=-18 bh=6,604 bv=-334,12 adv=687,730 sf=0051 sid=29
+        shadow img 8=f77ef12e 4=555705d7 sub=7cbd07de
+  0057: 13x11 @2,10 m=804x624 a=604 d=-20 bh=130,604 bv=-402,11 adv=816,730 sf=0051 sid=51
+        img 4=38c24f3f 4r=d2063dc5 8=221418a9 24=52965dc5 32=38699dc5 sub=c9ee5891,f7d5e119,63d70465
+        shadow 14x13 @-2,8 m=804x624 a=604 d=-20 bh=130,604 bv=-402,11 adv=816,730 sf=0051 sid=51
+        shadow img 8=fa226ba6 4=320d5117 sub=72478afa
+  0061: 9x9 @0,8 m=525x498 a=470 d=-28 bh=43,470 bv=-262,12 adv=535,730 sf=0051 sid=57
+        img 4=1503d4e7 4r=d2063dc5 8=bc60a04b 24=52965dc5 32=38699dc5 sub=d94fad29,fe4c4871,54228697
+        shadow 12x12 @-3,7 m=525x498 a=470 d=-28 bh=43,470 bv=-262,12 adv=535,730 sf=0051 sid=57
+        shadow img 8=f181b5db 4=23d7a819 sub=b45b408d
+  0067: 11x11 @0,8 m=650x633 a=485 d=-148 bh=6,485 bv=-325,11 adv=569,730 sf=0051 sid=63
+        img 4=8363ac6e 4r=d2063dc5 8=8d99f82c 24=52965dc5 32=38699dc5 sub=68a23934,7a445af4,8898a342
+        shadow 13x13 @-3,7 m=650x633 a=485 d=-148 bh=6,485 bv=-325,11 adv=569,730 sf=0051 sid=63
+        shadow img 8=22b4997b 4=649df425 sub=3421418b
+  006a: 8x13 @-1,10 m=424x745 a=604 d=-141 bh=-15,604 bv=-212,12 adv=317,730 sf=0051 sid=66
+        img 4=dadbab65 4r=d2063dc5 8=826e5124 24=52965dc5 32=38699dc5 sub=bfa182ce,c4db52c6,007c7678
+        shadow 12x14 @-4,8 m=424x745 a=604 d=-141 bh=-15,604 bv=-212,12 adv=317,730 sf=0051 sid=66
+        shadow img 8=913d7111 4=12c35981 sub=d20c510f
+  0071: 10x11 @0,8 m=566x610 a=469 d=-141 bh=53,469 bv=-283,12 adv=566,730 sf=0051 sid=73
+        img 4=8f0e9b5d 4r=d2063dc5 8=bf243cd3 24=52965dc5 32=38699dc5 sub=3a9580f7,78d1e7d7,0fadac8b
+        shadow 13x13 @-3,7 m=566x610 a=469 d=-141 bh=53,469 bv=-283,12 adv=566,730 sf=0051 sid=73
+        shadow img 8=0433b760 4=118a13ac sub=c33b5ee6
+  0079: 10x11 @0,8 m=619x597 a=458 d=-139 bh=5,458 bv=-309,11 adv=535,730 sf=0051 sid=81
+        img 4=c2c50764 4r=d2063dc5 8=d680c502 24=52965dc5 32=38699dc5 sub=e947b144,ef3702a4,7d0bf8c2
+        shadow 13x13 @-3,7 m=619x597 a=458 d=-139 bh=5,458 bv=-309,11 adv=535,730 sf=0051 sid=81
+        shadow img 8=f8c82857 4=7ff982cd sub=4e183c03
+  007e: 8x3 @0,5 m=400x130 a=300 d=170 bh=55,300 bv=-200,11 adv=410,730 sf=0006 sid=83
+        img 4=99c1d3f9 4r=d2063dc5 8=fab7e721 24=52965dc5 32=38699dc5 sub=5a9bdcb3,174d3f63,24b0bd7f
+        shadow 12x9 @-3,6 m=400x130 a=300 d=170 bh=55,300 bv=-200,11 adv=410,730 sf=0006 sid=83
+        shadow img 8=a568815a 4=1c4b34d2 sub=402b9bb8
+  00a9: 11x11 @1,10 m=622x620 a=602 d=-18 bh=98,602 bv=-311,12 adv=690,730 sf=004e sid=86
+        img 4=270c5949 4r=d2063dc5 8=9b177275 24=52965dc5 32=38699dc5 sub=d4de444d,785c196d,4b2795b9
+        shadow 13x13 @-3,8 m=622x620 a=602 d=-18 bh=98,602 bv=-311,12 adv=690,730 sf=004e sid=86
+        shadow img 8=f13fe43a 4=f2da0970 sub=be88de72
+  00c5: 11x15 @0,14 m=668x865 a=847 d=-18 bh=6,847 bv=-334,12 adv=687,730 sf=0051 sid=94
+        img 4=53e182d5 4r=d2063dc5 8=8597a92e 24=52965dc5 32=38699dc5 sub=c624c02c,166f802c,e1a6a684
+        shadow 13x15 @-3,10 m=668x865 a=847 d=-18 bh=6,847 bv=-334,12 adv=687,730 sf=0051 sid=94
+        shadow img 8=d80a01d3 4=cfd944f3 sub=18130dbf
+  00e9: 10x12 @0,11 m=533x685 a=651 d=-34 bh=54,651 bv=-266,12 adv=546,730 sf=0051 sid=113
+        img 4=ed110c66 4r=d2063dc5 8=99f3b289 24=52965dc5 32=38699dc5 sub=234f108b,f32e8eb3,e2ac3417
+        shadow 13x14 @-3,9 m=533x685 a=651 d=-34 bh=54,651 bv=-266,12 adv=546,730 sf=0051 sid=113
+        shadow img 8=aeb8a6bb 4=50901ec7 sub=8985f19d
+  00ff: 10x14 @0,11 m=619x783 a=644 d=-139 bh=5,644 bv=-309,12 adv=535,730 sf=0051 sid=122
+        img 4=4ca810a7 4r=d2063dc5 8=9c03de6d 24=52965dc5 32=38699dc5 sub=d7b57a11,21501e99,1dcfeac5
+        shadow 13x15 @-3,9 m=619x783 a=644 d=-139 bh=5,644 bv=-309,12 adv=535,730 sf=0051 sid=122
+        shadow img 8=ef069178 4=92038937 sub=ac605c80
+  0152: 13x11 @1,10 m=790x640 a=611 d=-29 bh=66,611 bv=-395,12 adv=768,730 sf=0051 sid=96
+        img 4=421c23a6 4r=d2063dc5 8=2480f0bd 24=52965dc5 32=38699dc5 sub=5adec9b1,02275ba9,bdf2e48b
+        shadow 15x13 @-4,8 m=790x640 a=611 d=-29 bh=66,611 bv=-395,12 adv=768,730 sf=0051 sid=96
+        shadow img 8=7add7885 4=5608b068 sub=d0eb61dd
+  2026: 12x4 @0,3 m=707x156 a=137 d=-19 bh=43,137 bv=-353,12 adv=768,730 sf=0006 sid=87
+        img 4=4c2f941a 4r=d2063dc5 8=cf49a9cd 24=52965dc5 32=38699dc5 sub=87ea37f3,c752c06b,1a070775
+        shadow 12x9 @-3,6 m=707x156 a=137 d=-19 bh=43,137 bv=-353,12 adv=768,730 sf=0006 sid=87
+        shadow img 8=510ef90a 4=0568b215 sub=e611a47e
+  20ac: 12x11 @0,10 m=705x652 a=617 d=-35 bh=55,617 bv=-352,11 adv=690,730 sf=0016 sid=101
+        img 4=81bb02bf 4r=d2063dc5 8=d6920c62 24=52965dc5 32=38699dc5 sub=b13f1b7a,b8893caa,4232aed2
+        shadow 14x13 @-3,8 m=705x652 a=617 d=-35 bh=55,617 bv=-352,11 adv=690,730 sf=0016 sid=101
+        shadow img 8=9a587cfd 4=210c9a8b sub=115e0233
+  3042: 7x1 @-1,-1 m=390x36 a=-91 d=-127 bh=-26,-91 bv=-195,11 adv=384,730 sf=004e sid=56
+        img 4=2f40974a 4r=d2063dc5 8=d051064b 24=52965dc5 32=38699dc5 sub=70cc290f,ec4efee7,6ed54db3
+        shadow 11x8 @-4,3 m=390x36 a=-91 d=-127 bh=-26,-91 bv=-195,11 adv=384,730 sf=004e sid=56
+        shadow img 8=ca2666ca 4=b2175db1 sub=9c0c954a
+  ac00: 7x1 @-1,-1 m=390x36 a=-91 d=-127 bh=-26,-91 bv=-195,11 adv=384,730 sf=004e sid=56
+        img 4=2f40974a 4r=d2063dc5 8=d051064b 24=52965dc5 32=38699dc5 sub=70cc290f,ec4efee7,6ed54db3
+        shadow 11x8 @-4,3 m=390x36 a=-91 d=-127 bh=-26,-91 bv=-195,11 adv=384,730 sf=004e sid=56
+        shadow img 8=ca2666ca 4=b2175db1 sub=9c0c954a
+  0000: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  ffff: 7x1 @-1,-1 m=390x36 a=-91 d=-127 bh=-26,-91 bv=-195,11 adv=384,730 sf=004e sid=56
+        img 4=2f40974a 4r=d2063dc5 8=d051064b 24=52965dc5 32=38699dc5 sub=70cc290f,ec4efee7,6ed54db3
+        shadow 11x8 @-4,3 m=390x36 a=-91 d=-127 bh=-26,-91 bv=-195,11 adv=384,730 sf=004e sid=56
+        shadow img 8=ca2666ca 4=b2175db1 sub=9c0c954a
+Font 16:
+  info 00000000: max 18x14 bpp=4 charmap=324 shadowmap=0
+    I: w=1082 h=806 a=576 d=-131 lx=184 by=786 cx=-541 ty=12 ax=1084 ay=730
+    F*64: w=1082 h=806 a=576 d=-131 lx=184 by=786 cx=-541 ty=12 ax=1084 ay=730
+    style: H*64=448 V*64=448 res*64=8192,8192 fam=2 style=6 sub=0 lang=2 region=0 country=1 'FTT-Matisse Pro Latin' 'ltn15.pgf' attr=0 expire=0
+  0020: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,12 adv=293,730 sf=0046 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 8x8 @-3,3 m=0x0 a=0 d=0 bh=0,0 bv=0,12 adv=293,730 sf=0046 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  0021: 5x10 @0,9 m=258x573 a=561 d=-12 bh=22,561 bv=-129,11 adv=293,730 sf=0046 sid=1
+        img 4=6a26cda1 4r=d2063dc5 8=1cac48af 24=52965dc5 32=38699dc5 sub=3c0cea59,99b9f551,e8a99113
+        shadow 10x13 @-3,8 m=258x573 a=561 d=-12 bh=22,561 bv=-129,11 adv=293,730 sf=0046 sid=1
+        shadow img 8=bbe6b126 4=3e10bf45 sub=ea2d020a
+  0030: 8x10 @0,9 m=447x578 a=570 d=-8 bh=46,570 bv=-223,11 adv=510,730 sf=0052 sid=14
+        img 4=f76f4620 4r=d2063dc5 8=7c549906 24=52965dc5 32=38699dc5 sub=86d8a558,2fb125c8,994eaf20
+        shadow 12x13 @-3,8 m=447x578 a=570 d=-8 bh=46,570 bv=-223,11 adv=510,730 sf=0052 sid=14
+        shadow img 8=64fb761f 4=a61b38fa sub=c65100d9
+  0041: 10x9 @-1,9 m=605x576 a=576 d=0 bh=-56,576 bv=-302,12 adv=560,730 sf=0051 sid=28
+        img 4=15c4c716 4r=d2063dc5 8=9b98ce64 24=52965dc5 32=38699dc5 sub=0cac1966,ba520d46,27d8abe8
+        shadow 13x12 @-4,8 m=605x576 a=576 d=0 bh=-56,576 bv=-302,12 adv=560,730 sf=0051 sid=28
+        shadow img 8=4e6d22e1 4=f8a0f5a5 sub=710eb469
+  0057: 13x10 @0,9 m=752x568 a=560 d=-8 bh=48,560 bv=-376,11 adv=725,730 sf=0051 sid=50
+        img 4=3a4b36de 4r=d2063dc5 8=18b0578f 24=52965dc5 32=38699dc5 sub=9c9a994b,9b8e4e03,2bdf568b
+        shadow 14x13 @-3,8 m=752x568 a=560 d=-8 bh=48,560 bv=-376,11 adv=725,730 sf=0051 sid=50
+        shadow img 8=5c97cbe9 4=85b7dec0 sub=14c83139
+  0061: 8x8 @0,7 m=435x398 a=391 d=-7 bh=36,391 bv=-217,11 adv=468,730 sf=0051 sid=56
+        img 4=d2e90959 4r=d2063dc5 8=66356c0b 24=52965dc5 32=38699dc5 sub=64914f2b,3e4d4fb3,1582555d
+        shadow 12x12 @-3,7 m=435x398 a=391 d=-7 bh=36,391 bv=-217,11 adv=468,730 sf=0051 sid=56
+        shadow img 8=b12fe4c4 4=538f1201 sub=a4db3902
+  0067: 9x10 @-1,7 m=521x533 a=391 d=-142 bh=-13,391 bv=-260,11 adv=440,730 sf=0051 sid=62
+        img 4=9f76fd29 4r=d2063dc5 8=60bb8be9 24=52965dc5 32=38699dc5 sub=0f7ffa8b,a6e9f463,67c90bf7
+        shadow 12x13 @-4,7 m=521x533 a=391 d=-142 bh=-13,391 bv=-260,11 adv=440,730 sf=0051 sid=62
+        shadow img 8=d3c427ed 4=7a2ce979 sub=d4cf9601
+  006a: 7x13 @-2,10 m=393x729 a=587 d=-142 bh=-73,587 bv=-196,11 adv=276,730 sf=0051 sid=65
+        img 4=cee5e948 4r=d2063dc5 8=f0fe3857 24=52965dc5 32=38699dc5 sub=5fb4e6ad,5a2960ad,5594f9d9
+        shadow 11x14 @-4,8 m=393x729 a=587 d=-142 bh=-73,587 bv=-196,11 adv=276,730 sf=0051 sid=65
+        shadow img 8=617b3b9d 4=0edc298f sub=c3bacb03
+  0071: 8x10 @0,7 m=435x528 a=391 d=-137 bh=39,391 bv=-217,11 adv=482,730 sf=0051 sid=72
+        img 4=1eaa9adb 4r=d2063dc5 8=189ec9ca 24=52965dc5 32=38699dc5 sub=dd2906f2,13f2a2e2,0ef690b0
+        shadow 12x13 @-3,7 m=435x528 a=391 d=-137 bh=39,391 bv=-217,11 adv=482,730 sf=0051 sid=72
+        shadow img 8=b9954b92 4=dc2fb108 sub=08e9ee9c
+  0079: 8x10 @-1,7 m=435x534 a=390 d=-144 bh=-30,390 bv=-217,12 adv=402,730 sf=0051 sid=80
+        img 4=29acf45e 4r=d2063dc5 8=a4066548 24=52965dc5 32=38699dc5 sub=f1fe22d6,8cb0d27e,e324f988
+        shadow 12x13 @-4,7 m=435x534 a=390 d=-144 bh=-30,390 bv=-217,12 adv=402,730 sf=0051 sid=80
+        shadow img 8=54cb16bd 4=243a534d sub=a6bceeef
+  007e: 7x3 @0,5 m=386x134 a=288 d=154 bh=61,288 bv=-193,12 adv=510,730 sf=0006 sid=26
+        img 4=12497a56 4r=d2063dc5 8=1feff3bb 24=52965dc5 32=38699dc5 sub=b640b32b,2170478b,5269d7e7
+        shadow 12x10 @-3,6 m=386x134 a=288 d=154 bh=61,288 bv=-193,12 adv=510,730 sf=0006 sid=26
+        shadow img 8=a1622014 4=226116a5 sub=5c934e30
+  00a9: 10x10 @0,9 m=559x557 a=545 d=-12 bh=31,545 bv=-279,12 adv=620,730 sf=004e sid=83
+        img 4=26a9d148 4r=d2063dc5 8=3ccd5cc4 24=52965dc5 32=38699dc5 sub=0ec4aba0,2366b960,38c1a684
+        shadow 13x13 @-3,8 m=559x557 a=545 d=-12 bh=31,545 bv=-279,12 adv=620,730 sf=004e sid=83
+        shadow img 8=80fe303f 4=f967bc9f sub=eadb8acf
+  00c5: 10x12 @-1,12 m=605x718 a=718 d=0 bh=-56,718 bv=-302,12 adv=560,730 sf=0051 sid=92
+        img 4=03c4566e 4r=d2063dc5 8=0e4e37ee 24=52965dc5 32=38699dc5 sub=16734e04,f133fe54,6179dc86
+        shadow 13x14 @-4,9 m=605x718 a=718 d=0 bh=-56,718 bv=-302,12 adv=560,730 sf=0051 sid=92
+        shadow img 8=a4d02d10 4=7387987d sub=2de773f8
+  00e9: 7x10 @0,9 m=399x564 a=557 d=-7 bh=48,557 bv=-199,11 adv=434,730 sf=0051 sid=15
+        img 4=477981ee 4r=d2063dc5 8=477f4ae4 24=52965dc5 32=38699dc5 sub=99a3e842,ba1aa212,6511193a
+        shadow 11x12 @-3,8 m=399x564 a=557 d=-7 bh=48,557 bv=-199,11 adv=434,730 sf=0051 sid=15
+        shadow img 8=4a791cb0 4=52836312 sub=b0414500
+  00ff: 8x12 @-1,9 m=437x669 a=525 d=-144 bh=-30,525 bv=-218,11 adv=402,730 sf=0051 sid=106
+        img 4=bf34ea31 4r=d2063dc5 8=4921d7f7 24=52965dc5 32=38699dc5 sub=71af430d,d1c440e5,e8f49fdb
+        shadow 11x13 @-3,8 m=437x669 a=525 d=-144 bh=-30,525 bv=-218,11 adv=402,730 sf=0051 sid=106
+        shadow img 8=6f6309e2 4=ffd4d7d4 sub=a397e7ba
+  0152: 13x10 @0,9 m=756x578 a=569 d=-9 bh=27,569 bv=-378,12 adv=768,730 sf=0051 sid=100
+        img 4=53aa1f58 4r=d2063dc5 8=933331a1 24=52965dc5 32=38699dc5 sub=eff5dc91,c17c58b1,3f69774d
+        shadow 12x13 @-3,8 m=756x578 a=569 d=-9 bh=27,569 bv=-378,12 adv=768,730 sf=0051 sid=100
+        shadow img 8=20158ef5 4=f8a4ecdf sub=2c094149
+  2026: 12x3 @0,3 m=646x133 a=133 d=0 bh=61,133 bv=-323,11 adv=768,730 sf=0006 sid=145
+        img 4=94a97afd 4r=d2063dc5 8=f9af7b51 24=52965dc5 32=38699dc5 sub=0129dc65,5c2064d5,08c8a771
+        shadow 14x9 @-3,5 m=646x133 a=133 d=0 bh=61,133 bv=-323,11 adv=768,730 sf=0006 sid=145
+        shadow img 8=88ab3f43 4=e3a901a0 sub=9849f3cf
+  20ac: 10x10 @-1,9 m=561x577 a=569 d=-8 bh=-2,569 bv=-280,12 adv=539,730 sf=0016 sid=48
+        img 4=4049377f 4r=d2063dc5 8=2515a500 24=52965dc5 32=38699dc5 sub=b0934e62,4d17dd22,41dd6870
+        shadow 13x13 @-3,8 m=561x577 a=569 d=-8 bh=-2,569 bv=-280,12 adv=539,730 sf=0016 sid=48
+        shadow img 8=d49e7dad 4=dcab08a3 sub=e25114f3
+  3042: 6x2 @0,-1 m=384x56 a=-116 d=-172 bh=0,-116 bv=-192,12 adv=384,730 sf=004e sid=11
+        img 4=fa186b7d 4r=d2063dc5 8=96022421 24=52965dc5 32=38699dc5 sub=8529bd01,0c80f9c9,2e094e2d
+        shadow 10x10 @-3,4 m=384x56 a=-116 d=-172 bh=0,-116 bv=-192,12 adv=384,730 sf=004e sid=11
+        shadow img 8=7fa652f4 4=b794cfc4 sub=5673fbdc
+  ac00: 6x2 @0,-1 m=384x56 a=-116 d=-172 bh=0,-116 bv=-192,12 adv=384,730 sf=004e sid=11
+        img 4=fa186b7d 4r=d2063dc5 8=96022421 24=52965dc5 32=38699dc5 sub=8529bd01,0c80f9c9,2e094e2d
+        shadow 10x10 @-3,4 m=384x56 a=-116 d=-172 bh=0,-116 bv=-192,12 adv=384,730 sf=004e sid=11
+        shadow img 8=7fa652f4 4=b794cfc4 sub=5673fbdc
+  0000: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  ffff: 6x2 @0,-1 m=384x56 a=-116 d=-172 bh=0,-116 bv=-192,12 adv=384,730 sf=004e sid=11
+        img 4=fa186b7d 4r=d2063dc5 8=96022421 24=52965dc5 32=38699dc5 sub=8529bd01,0c80f9c9,2e094e2d
+        shadow 10x10 @-3,4 m=384x56 a=-116 d=-172 bh=0,-116 bv=-192,12 adv=384,730 sf=004e sid=11
+        shadow img 8=7fa652f4 4=b794cfc4 sub=5673fbdc
+Font 17:
+  info 00000000: max 21x20 bpp=4 charmap=11837 shadowmap=0
+    I: w=1250 h=1185 a=1000 d=-250 lx=913 by=971 cx=-625 ty=58 ax=1250 ay=1365
+    F*64: w=1250 h=1185 a=1000 d=-250 lx=913 by=971 cx=-625 ty=58 ax=1250 ay=1365
+    style: H*64=648 V*64=648 res*64=8192,8192 fam=1 style=1 sub=0 lang=3 region=0 country=3 'AsiaNHH(512Johab)' 'kr0.pgf' attr=0 expire=0
+  0020: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  0041: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  0067: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  1100: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  3131: 13x11 @3,11 m=762x612 a=675 d=63 bh=238,675 bv=-381,58 adv=1250,1365 sf=002f sid=2
+        img 4=48ce20fc 4r=d2063dc5 8=eecc484c 24=52965dc5 32=38699dc5 sub=9138fd00,906b8698,f5770d5e
+        shadow 17x17 @-3,11 m=762x612 a=675 d=63 bh=238,675 bv=-381,58 adv=1250,1365 sf=002f sid=2
+        shadow img 8=29148cb9 4=6bd562b2 sub=0db2545d
+  ac00: 19x19 @0,15 m=1161x1087 a=919 d=-168 bh=23,919 bv=-580,57 adv=1175,1365 sf=002f sid=3
+        img 4=e637354b 4r=d2063dc5 8=ce1e5e19 24=52965dc5 32=38699dc5 sub=7e96b2bd,9028e515,13baeb63
+        shadow 17x17 @-3,11 m=1161x1087 a=919 d=-168 bh=23,919 bv=-580,57 adv=1175,1365 sf=002f sid=3
+        shadow img 8=661ba79b 4=89b597e8 sub=c10c6e25
+  ac01: 19x19 @0,15 m=1157x1087 a=919 d=-168 bh=21,919 bv=-578,57 adv=1175,1365 sf=002f sid=3
+        img 4=1e9a4a33 4r=d2063dc5 8=c1315314 24=52965dc5 32=38699dc5 sub=56ce818a,bcc9416a,ec5e39b4
+        shadow 17x17 @-3,11 m=1157x1087 a=919 d=-168 bh=21,919 bv=-578,57 adv=1175,1365 sf=002f sid=3
+        shadow img 8=661ba79b 4=89b597e8 sub=c10c6e25
+  b098: 19x19 @0,15 m=1071x1087 a=919 d=-168 bh=104,919 bv=-535,57 adv=1175,1365 sf=002f sid=3
+        img 4=57377382 4r=d2063dc5 8=817ea701 24=52965dc5 32=38699dc5 sub=860c7d84,ef0e9135,aaff9631
+        shadow 17x17 @-3,11 m=1071x1087 a=919 d=-168 bh=104,919 bv=-535,57 adv=1175,1365 sf=002f sid=3
+        shadow img 8=661ba79b 4=89b597e8 sub=c10c6e25
+  d55c: 19x19 @0,15 m=1136x1099 a=931 d=-168 bh=49,931 bv=-568,58 adv=1175,1365 sf=002f sid=184
+        img 4=643716e1 4r=d2063dc5 8=71bbefab 24=52965dc5 32=38699dc5 sub=fc09d02b,78efea33,9822335d
+        shadow 18x17 @-4,11 m=1136x1099 a=931 d=-168 bh=49,931 bv=-568,58 adv=1175,1365 sf=002f sid=184
+        shadow img 8=6a53ca19 4=ede07214 sub=3f6f79ad
+  d7a3: 19x19 @0,15 m=960x1153 a=938 d=-215 bh=90,938 bv=-480,57 adv=1175,1365 sf=002f sid=173
+        img 4=e24f53f3 4r=d2063dc5 8=13013f44 24=52965dc5 32=38699dc5 sub=315365ca,15651412,5ff5b6c6
+        shadow 17x17 @-3,11 m=960x1153 a=938 d=-215 bh=90,938 bv=-480,57 adv=1175,1365 sf=002f sid=173
+        shadow img 8=c2f4caf9 4=d9d7d339 sub=30b8260f
+  4e00: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  3042: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  0000: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5
+  ffff: 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        img 4=d2063dc5 4r=d2063dc5 8=76efddc5 24=52965dc5 32=38699dc5 sub=76efddc5,76efddc5,76efddc5
+        shadow 0x0 @0,0 m=0x0 a=0 d=0 bh=0,0 bv=0,0 adv=0,0 sf=0000 sid=0
+        shadow img 8=76efddc5 4=d2063dc5 sub=76efddc5

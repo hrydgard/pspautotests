@@ -1,0 +1,773 @@
+Fonts: 18
+Family/style/language:
+  fam=0 style=0 lang=0                   optimum=0 find=0
+  fam=0 style=0 lang=1                   optimum=0 find=0
+  fam=0 style=0 lang=2                   optimum=16 find=1
+  fam=0 style=0 lang=3                   optimum=17 find=17
+  fam=0 style=0 lang=4                   optimum=0 find=-1
+  fam=0 style=1 lang=0                   optimum=17 find=1
+  fam=0 style=1 lang=1                   optimum=0 find=-1
+  fam=0 style=1 lang=2                   optimum=10 find=1
+  fam=0 style=1 lang=3                   optimum=17 find=17
+  fam=0 style=1 lang=4                   optimum=0 find=-1
+  fam=0 style=2 lang=0                   optimum=12 find=3
+  fam=0 style=2 lang=1                   optimum=0 find=-1
+  fam=0 style=2 lang=2                   optimum=12 find=3
+  fam=0 style=2 lang=3                   optimum=17 find=-1
+  fam=0 style=2 lang=4                   optimum=0 find=-1
+  fam=0 style=3 lang=0                   optimum=0 find=-1
+  fam=0 style=3 lang=1                   optimum=0 find=-1
+  fam=0 style=3 lang=2                   optimum=16 find=-1
+  fam=0 style=3 lang=3                   optimum=17 find=-1
+  fam=0 style=3 lang=4                   optimum=0 find=-1
+  fam=0 style=5 lang=0                   optimum=14 find=5
+  fam=0 style=5 lang=1                   optimum=0 find=-1
+  fam=0 style=5 lang=2                   optimum=14 find=5
+  fam=0 style=5 lang=3                   optimum=17 find=-1
+  fam=0 style=5 lang=4                   optimum=0 find=-1
+  fam=0 style=6 lang=0                   optimum=16 find=7
+  fam=0 style=6 lang=1                   optimum=0 find=-1
+  fam=0 style=6 lang=2                   optimum=16 find=7
+  fam=0 style=6 lang=3                   optimum=17 find=-1
+  fam=0 style=6 lang=4                   optimum=0 find=-1
+  fam=0 style=7 lang=0                   optimum=0 find=-1
+  fam=0 style=7 lang=1                   optimum=0 find=-1
+  fam=0 style=7 lang=2                   optimum=16 find=-1
+  fam=0 style=7 lang=3                   optimum=17 find=-1
+  fam=0 style=7 lang=4                   optimum=0 find=-1
+  fam=0 style=103 lang=0                 optimum=0 find=0
+  fam=0 style=103 lang=1                 optimum=0 find=0
+  fam=0 style=103 lang=2                 optimum=16 find=-1
+  fam=0 style=103 lang=3                 optimum=17 find=-1
+  fam=0 style=103 lang=4                 optimum=0 find=-1
+  fam=0 style=104 lang=0                 optimum=0 find=-1
+  fam=0 style=104 lang=1                 optimum=0 find=-1
+  fam=0 style=104 lang=2                 optimum=16 find=-1
+  fam=0 style=104 lang=3                 optimum=17 find=-1
+  fam=0 style=104 lang=4                 optimum=0 find=-1
+  fam=1 style=0 lang=0                   optimum=17 find=0
+  fam=1 style=0 lang=1                   optimum=0 find=0
+  fam=1 style=0 lang=2                   optimum=15 find=1
+  fam=1 style=0 lang=3                   optimum=17 find=17
+  fam=1 style=0 lang=4                   optimum=0 find=-1
+  fam=1 style=1 lang=0                   optimum=17 find=1
+  fam=1 style=1 lang=1                   optimum=0 find=-1
+  fam=1 style=1 lang=2                   optimum=9 find=1
+  fam=1 style=1 lang=3                   optimum=17 find=17
+  fam=1 style=1 lang=4                   optimum=0 find=-1
+  fam=1 style=2 lang=0                   optimum=11 find=3
+  fam=1 style=2 lang=1                   optimum=0 find=-1
+  fam=1 style=2 lang=2                   optimum=11 find=3
+  fam=1 style=2 lang=3                   optimum=17 find=-1
+  fam=1 style=2 lang=4                   optimum=0 find=-1
+  fam=1 style=3 lang=0                   optimum=0 find=-1
+  fam=1 style=3 lang=1                   optimum=0 find=-1
+  fam=1 style=3 lang=2                   optimum=16 find=-1
+  fam=1 style=3 lang=3                   optimum=17 find=-1
+  fam=1 style=3 lang=4                   optimum=0 find=-1
+  fam=1 style=5 lang=0                   optimum=13 find=5
+  fam=1 style=5 lang=1                   optimum=0 find=-1
+  fam=1 style=5 lang=2                   optimum=13 find=5
+  fam=1 style=5 lang=3                   optimum=17 find=-1
+  fam=1 style=5 lang=4                   optimum=0 find=-1
+  fam=1 style=6 lang=0                   optimum=15 find=7
+  fam=1 style=6 lang=1                   optimum=0 find=-1
+  fam=1 style=6 lang=2                   optimum=15 find=7
+  fam=1 style=6 lang=3                   optimum=17 find=-1
+  fam=1 style=6 lang=4                   optimum=0 find=-1
+  fam=1 style=7 lang=0                   optimum=0 find=-1
+  fam=1 style=7 lang=1                   optimum=0 find=-1
+  fam=1 style=7 lang=2                   optimum=16 find=-1
+  fam=1 style=7 lang=3                   optimum=17 find=-1
+  fam=1 style=7 lang=4                   optimum=0 find=-1
+  fam=1 style=103 lang=0                 optimum=0 find=0
+  fam=1 style=103 lang=1                 optimum=0 find=0
+  fam=1 style=103 lang=2                 optimum=16 find=-1
+  fam=1 style=103 lang=3                 optimum=17 find=-1
+  fam=1 style=103 lang=4                 optimum=0 find=-1
+  fam=1 style=104 lang=0                 optimum=0 find=-1
+  fam=1 style=104 lang=1                 optimum=0 find=-1
+  fam=1 style=104 lang=2                 optimum=16 find=-1
+  fam=1 style=104 lang=3                 optimum=17 find=-1
+  fam=1 style=104 lang=4                 optimum=0 find=-1
+  fam=2 style=0 lang=0                   optimum=16 find=2
+  fam=2 style=0 lang=1                   optimum=0 find=-1
+  fam=2 style=0 lang=2                   optimum=16 find=2
+  fam=2 style=0 lang=3                   optimum=17 find=-1
+  fam=2 style=0 lang=4                   optimum=0 find=-1
+  fam=2 style=1 lang=0                   optimum=10 find=2
+  fam=2 style=1 lang=1                   optimum=0 find=-1
+  fam=2 style=1 lang=2                   optimum=10 find=2
+  fam=2 style=1 lang=3                   optimum=17 find=-1
+  fam=2 style=1 lang=4                   optimum=0 find=-1
+  fam=2 style=2 lang=0                   optimum=12 find=4
+  fam=2 style=2 lang=1                   optimum=0 find=-1
+  fam=2 style=2 lang=2                   optimum=12 find=4
+  fam=2 style=2 lang=3                   optimum=17 find=-1
+  fam=2 style=2 lang=4                   optimum=0 find=-1
+  fam=2 style=3 lang=0                   optimum=0 find=-1
+  fam=2 style=3 lang=1                   optimum=0 find=-1
+  fam=2 style=3 lang=2                   optimum=16 find=-1
+  fam=2 style=3 lang=3                   optimum=17 find=-1
+  fam=2 style=3 lang=4                   optimum=0 find=-1
+  fam=2 style=5 lang=0                   optimum=14 find=6
+  fam=2 style=5 lang=1                   optimum=0 find=-1
+  fam=2 style=5 lang=2                   optimum=14 find=6
+  fam=2 style=5 lang=3                   optimum=17 find=-1
+  fam=2 style=5 lang=4                   optimum=0 find=-1
+  fam=2 style=6 lang=0                   optimum=16 find=8
+  fam=2 style=6 lang=1                   optimum=0 find=-1
+  fam=2 style=6 lang=2                   optimum=16 find=8
+  fam=2 style=6 lang=3                   optimum=17 find=-1
+  fam=2 style=6 lang=4                   optimum=0 find=-1
+  fam=2 style=7 lang=0                   optimum=0 find=-1
+  fam=2 style=7 lang=1                   optimum=0 find=-1
+  fam=2 style=7 lang=2                   optimum=16 find=-1
+  fam=2 style=7 lang=3                   optimum=17 find=-1
+  fam=2 style=7 lang=4                   optimum=0 find=-1
+  fam=2 style=103 lang=0                 optimum=0 find=-1
+  fam=2 style=103 lang=1                 optimum=0 find=-1
+  fam=2 style=103 lang=2                 optimum=16 find=-1
+  fam=2 style=103 lang=3                 optimum=17 find=-1
+  fam=2 style=103 lang=4                 optimum=0 find=-1
+  fam=2 style=104 lang=0                 optimum=0 find=-1
+  fam=2 style=104 lang=1                 optimum=0 find=-1
+  fam=2 style=104 lang=2                 optimum=16 find=-1
+  fam=2 style=104 lang=3                 optimum=17 find=-1
+  fam=2 style=104 lang=4                 optimum=0 find=-1
+  fam=3 style=0 lang=0                   optimum=0 find=-1
+  fam=3 style=0 lang=1                   optimum=0 find=-1
+  fam=3 style=0 lang=2                   optimum=16 find=-1
+  fam=3 style=0 lang=3                   optimum=17 find=-1
+  fam=3 style=0 lang=4                   optimum=0 find=-1
+  fam=3 style=1 lang=0                   optimum=0 find=-1
+  fam=3 style=1 lang=1                   optimum=0 find=-1
+  fam=3 style=1 lang=2                   optimum=16 find=-1
+  fam=3 style=1 lang=3                   optimum=17 find=-1
+  fam=3 style=1 lang=4                   optimum=0 find=-1
+  fam=3 style=2 lang=0                   optimum=0 find=-1
+  fam=3 style=2 lang=1                   optimum=0 find=-1
+  fam=3 style=2 lang=2                   optimum=16 find=-1
+  fam=3 style=2 lang=3                   optimum=17 find=-1
+  fam=3 style=2 lang=4                   optimum=0 find=-1
+  fam=3 style=3 lang=0                   optimum=0 find=-1
+  fam=3 style=3 lang=1                   optimum=0 find=-1
+  fam=3 style=3 lang=2                   optimum=16 find=-1
+  fam=3 style=3 lang=3                   optimum=17 find=-1
+  fam=3 style=3 lang=4                   optimum=0 find=-1
+  fam=3 style=5 lang=0                   optimum=0 find=-1
+  fam=3 style=5 lang=1                   optimum=0 find=-1
+  fam=3 style=5 lang=2                   optimum=16 find=-1
+  fam=3 style=5 lang=3                   optimum=17 find=-1
+  fam=3 style=5 lang=4                   optimum=0 find=-1
+  fam=3 style=6 lang=0                   optimum=0 find=-1
+  fam=3 style=6 lang=1                   optimum=0 find=-1
+  fam=3 style=6 lang=2                   optimum=16 find=-1
+  fam=3 style=6 lang=3                   optimum=17 find=-1
+  fam=3 style=6 lang=4                   optimum=0 find=-1
+  fam=3 style=7 lang=0                   optimum=0 find=-1
+  fam=3 style=7 lang=1                   optimum=0 find=-1
+  fam=3 style=7 lang=2                   optimum=16 find=-1
+  fam=3 style=7 lang=3                   optimum=17 find=-1
+  fam=3 style=7 lang=4                   optimum=0 find=-1
+  fam=3 style=103 lang=0                 optimum=0 find=-1
+  fam=3 style=103 lang=1                 optimum=0 find=-1
+  fam=3 style=103 lang=2                 optimum=16 find=-1
+  fam=3 style=103 lang=3                 optimum=17 find=-1
+  fam=3 style=103 lang=4                 optimum=0 find=-1
+  fam=3 style=104 lang=0                 optimum=0 find=-1
+  fam=3 style=104 lang=1                 optimum=0 find=-1
+  fam=3 style=104 lang=2                 optimum=16 find=-1
+  fam=3 style=104 lang=3                 optimum=17 find=-1
+  fam=3 style=104 lang=4                 optimum=0 find=-1
+Other fields:
+  styleSub=1                             optimum=0 find=-1
+  region=1                               optimum=0 find=-1
+  country=1                              optimum=16 find=0
+  country=1 lang=2                       optimum=16 find=1
+  styleSub=2                             optimum=0 find=-1
+  region=2                               optimum=0 find=-1
+  country=2                              optimum=0 find=-1
+  country=2 lang=2                       optimum=16 find=-1
+  styleSub=3                             optimum=0 find=-1
+  region=3                               optimum=0 find=-1
+  country=3                              optimum=17 find=17
+  country=3 lang=2                       optimum=16 find=-1
+  styleSub=65535                         optimum=0 find=-1
+  region=65535                           optimum=0 find=-1
+  country=65535                          optimum=0 find=-1
+  country=65535 lang=2                   optimum=16 find=-1
+  weight=-1.000000                       optimum=0 find=0
+  weight=0.500000                        optimum=0 find=-1
+  weight=1.000000                        optimum=0 find=-1
+  weight=5.000000                        optimum=0 find=-1
+  attributes=1                           optimum=0 find=0
+  expire=1                               optimum=0 find=0
+  attributes=1 fam=2                     optimum=16 find=2
+Names:
+  name='FTT-NewRodin Pro DB'             optimum=0 find=0
+  name='FTT-NewRodin Pro Latin'          optimum=15 find=1
+  name='FTT-Matisse Pro Latin'           optimum=16 find=2
+  name='AsiaNHH(512Johab)'               optimum=17 find=17
+  name='FTT-NewRodin Pro'                optimum=0 find=-1
+  name='ftt-matisse pro latin'           optimum=0 find=-1
+  name='FTT-Matisse Pro Latin '          optimum=0 find=-1
+  name='Nonexistent'                     optimum=0 find=-1
+  file='jpn0.pgf'                        optimum=0 find=0
+  file='ltn0.pgf'                        optimum=1 find=1
+  file='ltn5.pgf'                        optimum=6 find=6
+  file='ltn15.pgf'                       optimum=16 find=16
+  file='kr0.pgf'                         optimum=17 find=17
+  file='LTN5.PGF'                        optimum=0 find=-1
+  file='ltn5'                            optimum=0 find=-1
+  file='ltn5.pgf '                       optimum=0 find=-1
+  file='flash0:/font/ltn5.pgf'           optimum=0 find=-1
+  file='zh_gb.pgf'                       optimum=0 find=-1
+  Matisse + style=5                      optimum=14 find=6
+  Matisse + fam=1                        optimum=0 find=-1
+  ltn5.pgf + style=1                     optimum=0 find=-1
+  ltn5.pgf + H=7                         optimum=6 find=-1
+  NewRodin Latin + H=7                   optimum=9 find=9
+  NewRodin Latin + ltn9.pgf              optimum=0 find=-1
+Sizes with family/style/language:
+  0/0/0 H=0                              optimum=0 find=0
+  0/0/0 V=0                              optimum=0 find=0
+  0/0/0 HV=0                             optimum=0 find=0
+  0/0/0 H=5                              optimum=9 find=-1
+  0/0/0 V=5                              optimum=9 find=-1
+  0/0/0 HV=5                             optimum=9 find=-1
+  0/0/0 H=7                              optimum=9 find=9
+  0/0/0 V=7                              optimum=9 find=-1
+  0/0/0 HV=7                             optimum=9 find=9
+  0/0/0 H=8                              optimum=9 find=-1
+  0/0/0 V=8                              optimum=9 find=-1
+  0/0/0 HV=8                             optimum=9 find=-1
+  0/0/0 H=8.5624                         optimum=9 find=-1
+  0/0/0 V=8.5624                         optimum=9 find=-1
+  0/0/0 HV=8.5624                        optimum=9 find=-1
+  0/0/0 H=8.5625                         optimum=0 find=-1
+  0/0/0 V=8.5625                         optimum=9 find=-1
+  0/0/0 HV=8.5625                        optimum=0 find=-1
+  0/0/0 H=9                              optimum=0 find=-1
+  0/0/0 V=9                              optimum=9 find=-1
+  0/0/0 HV=9                             optimum=0 find=-1
+  0/0/0 H=10                             optimum=0 find=-1
+  0/0/0 V=10                             optimum=9 find=-1
+  0/0/0 HV=10                            optimum=0 find=-1
+  0/0/0 H=10.125                         optimum=0 find=0
+  0/0/0 V=10.125                         optimum=9 find=-1
+  0/0/0 HV=10.125                        optimum=0 find=0
+  0/0/0 H=12                             optimum=0 find=-1
+  0/0/0 V=12                             optimum=9 find=-1
+  0/0/0 HV=12                            optimum=0 find=-1
+  0/0/0 H=20                             optimum=0 find=-1
+  0/0/0 V=20                             optimum=9 find=-1
+  0/0/0 HV=20                            optimum=0 find=-1
+  2/5/2 H=0                              optimum=14 find=6
+  2/5/2 V=0                              optimum=14 find=6
+  2/5/2 HV=0                             optimum=14 find=6
+  2/5/2 H=5                              optimum=14 find=-1
+  2/5/2 V=5                              optimum=14 find=-1
+  2/5/2 HV=5                             optimum=14 find=-1
+  2/5/2 H=7                              optimum=14 find=14
+  2/5/2 V=7                              optimum=14 find=-1
+  2/5/2 HV=7                             optimum=14 find=14
+  2/5/2 H=8                              optimum=14 find=-1
+  2/5/2 V=8                              optimum=14 find=-1
+  2/5/2 HV=8                             optimum=14 find=-1
+  2/5/2 H=8.5624                         optimum=14 find=-1
+  2/5/2 V=8.5624                         optimum=14 find=-1
+  2/5/2 HV=8.5624                        optimum=14 find=-1
+  2/5/2 H=8.5625                         optimum=6 find=-1
+  2/5/2 V=8.5625                         optimum=14 find=-1
+  2/5/2 HV=8.5625                        optimum=6 find=-1
+  2/5/2 H=9                              optimum=6 find=-1
+  2/5/2 V=9                              optimum=14 find=-1
+  2/5/2 HV=9                             optimum=6 find=-1
+  2/5/2 H=10                             optimum=6 find=-1
+  2/5/2 V=10                             optimum=14 find=-1
+  2/5/2 HV=10                            optimum=6 find=-1
+  2/5/2 H=10.125                         optimum=6 find=6
+  2/5/2 V=10.125                         optimum=14 find=-1
+  2/5/2 HV=10.125                        optimum=6 find=6
+  2/5/2 H=12                             optimum=6 find=-1
+  2/5/2 V=12                             optimum=14 find=-1
+  2/5/2 HV=12                            optimum=6 find=-1
+  2/5/2 H=20                             optimum=6 find=-1
+  2/5/2 V=20                             optimum=14 find=-1
+  2/5/2 HV=20                            optimum=6 find=-1
+  1/1/2 H=0                              optimum=9 find=1
+  1/1/2 V=0                              optimum=9 find=1
+  1/1/2 HV=0                             optimum=9 find=1
+  1/1/2 H=5                              optimum=9 find=-1
+  1/1/2 V=5                              optimum=9 find=-1
+  1/1/2 HV=5                             optimum=9 find=-1
+  1/1/2 H=7                              optimum=9 find=9
+  1/1/2 V=7                              optimum=9 find=-1
+  1/1/2 HV=7                             optimum=9 find=9
+  1/1/2 H=8                              optimum=9 find=-1
+  1/1/2 V=8                              optimum=9 find=-1
+  1/1/2 HV=8                             optimum=9 find=-1
+  1/1/2 H=8.5624                         optimum=9 find=-1
+  1/1/2 V=8.5624                         optimum=9 find=-1
+  1/1/2 HV=8.5624                        optimum=9 find=-1
+  1/1/2 H=8.5625                         optimum=1 find=-1
+  1/1/2 V=8.5625                         optimum=9 find=-1
+  1/1/2 HV=8.5625                        optimum=1 find=-1
+  1/1/2 H=9                              optimum=1 find=-1
+  1/1/2 V=9                              optimum=9 find=-1
+  1/1/2 HV=9                             optimum=1 find=-1
+  1/1/2 H=10                             optimum=1 find=-1
+  1/1/2 V=10                             optimum=9 find=-1
+  1/1/2 HV=10                            optimum=1 find=-1
+  1/1/2 H=10.125                         optimum=1 find=1
+  1/1/2 V=10.125                         optimum=9 find=-1
+  1/1/2 HV=10.125                        optimum=1 find=1
+  1/1/2 H=12                             optimum=1 find=-1
+  1/1/2 V=12                             optimum=9 find=-1
+  1/1/2 HV=12                            optimum=1 find=-1
+  1/1/2 H=20                             optimum=1 find=-1
+  1/1/2 V=20                             optimum=9 find=-1
+  1/1/2 HV=20                            optimum=1 find=-1
+  2/6/0 H=0                              optimum=16 find=8
+  2/6/0 V=0                              optimum=16 find=8
+  2/6/0 HV=0                             optimum=16 find=8
+  2/6/0 H=5                              optimum=16 find=-1
+  2/6/0 V=5                              optimum=16 find=-1
+  2/6/0 HV=5                             optimum=16 find=-1
+  2/6/0 H=7                              optimum=16 find=16
+  2/6/0 V=7                              optimum=16 find=-1
+  2/6/0 HV=7                             optimum=16 find=16
+  2/6/0 H=8                              optimum=16 find=-1
+  2/6/0 V=8                              optimum=16 find=-1
+  2/6/0 HV=8                             optimum=16 find=-1
+  2/6/0 H=8.5624                         optimum=16 find=-1
+  2/6/0 V=8.5624                         optimum=16 find=-1
+  2/6/0 HV=8.5624                        optimum=16 find=-1
+  2/6/0 H=8.5625                         optimum=8 find=-1
+  2/6/0 V=8.5625                         optimum=16 find=-1
+  2/6/0 HV=8.5625                        optimum=8 find=-1
+  2/6/0 H=9                              optimum=8 find=-1
+  2/6/0 V=9                              optimum=16 find=-1
+  2/6/0 HV=9                             optimum=8 find=-1
+  2/6/0 H=10                             optimum=8 find=-1
+  2/6/0 V=10                             optimum=16 find=-1
+  2/6/0 HV=10                            optimum=8 find=-1
+  2/6/0 H=10.125                         optimum=8 find=8
+  2/6/0 V=10.125                         optimum=16 find=-1
+  2/6/0 HV=10.125                        optimum=8 find=8
+  2/6/0 H=12                             optimum=8 find=-1
+  2/6/0 V=12                             optimum=16 find=-1
+  2/6/0 HV=12                            optimum=8 find=-1
+  2/6/0 H=20                             optimum=8 find=-1
+  2/6/0 V=20                             optimum=16 find=-1
+  2/6/0 HV=20                            optimum=8 find=-1
+  1/0/1 H=0                              optimum=0 find=0
+  1/0/1 V=0                              optimum=0 find=0
+  1/0/1 HV=0                             optimum=0 find=0
+  1/0/1 H=5                              optimum=0 find=-1
+  1/0/1 V=5                              optimum=0 find=-1
+  1/0/1 HV=5                             optimum=0 find=-1
+  1/0/1 H=7                              optimum=0 find=-1
+  1/0/1 V=7                              optimum=0 find=-1
+  1/0/1 HV=7                             optimum=0 find=-1
+  1/0/1 H=8                              optimum=0 find=-1
+  1/0/1 V=8                              optimum=0 find=-1
+  1/0/1 HV=8                             optimum=0 find=-1
+  1/0/1 H=8.5624                         optimum=0 find=-1
+  1/0/1 V=8.5624                         optimum=0 find=-1
+  1/0/1 HV=8.5624                        optimum=0 find=-1
+  1/0/1 H=8.5625                         optimum=0 find=-1
+  1/0/1 V=8.5625                         optimum=0 find=-1
+  1/0/1 HV=8.5625                        optimum=0 find=-1
+  1/0/1 H=9                              optimum=0 find=-1
+  1/0/1 V=9                              optimum=0 find=-1
+  1/0/1 HV=9                             optimum=0 find=-1
+  1/0/1 H=10                             optimum=0 find=-1
+  1/0/1 V=10                             optimum=0 find=-1
+  1/0/1 HV=10                            optimum=0 find=-1
+  1/0/1 H=10.125                         optimum=0 find=0
+  1/0/1 V=10.125                         optimum=0 find=-1
+  1/0/1 HV=10.125                        optimum=0 find=0
+  1/0/1 H=12                             optimum=0 find=-1
+  1/0/1 V=12                             optimum=0 find=-1
+  1/0/1 HV=12                            optimum=0 find=-1
+  1/0/1 H=20                             optimum=0 find=-1
+  1/0/1 V=20                             optimum=0 find=-1
+  1/0/1 HV=20                            optimum=0 find=-1
+  1/0/3 H=0                              optimum=17 find=17
+  1/0/3 V=0                              optimum=17 find=17
+  1/0/3 HV=0                             optimum=17 find=17
+  1/0/3 H=5                              optimum=17 find=-1
+  1/0/3 V=5                              optimum=17 find=-1
+  1/0/3 HV=5                             optimum=17 find=-1
+  1/0/3 H=7                              optimum=17 find=-1
+  1/0/3 V=7                              optimum=17 find=-1
+  1/0/3 HV=7                             optimum=17 find=-1
+  1/0/3 H=8                              optimum=17 find=-1
+  1/0/3 V=8                              optimum=17 find=-1
+  1/0/3 HV=8                             optimum=17 find=-1
+  1/0/3 H=8.5624                         optimum=17 find=-1
+  1/0/3 V=8.5624                         optimum=17 find=-1
+  1/0/3 HV=8.5624                        optimum=17 find=-1
+  1/0/3 H=8.5625                         optimum=17 find=-1
+  1/0/3 V=8.5625                         optimum=17 find=-1
+  1/0/3 HV=8.5625                        optimum=17 find=-1
+  1/0/3 H=9                              optimum=17 find=-1
+  1/0/3 V=9                              optimum=17 find=-1
+  1/0/3 HV=9                             optimum=17 find=-1
+  1/0/3 H=10                             optimum=17 find=-1
+  1/0/3 V=10                             optimum=17 find=-1
+  1/0/3 HV=10                            optimum=17 find=-1
+  1/0/3 H=10.125                         optimum=17 find=17
+  1/0/3 V=10.125                         optimum=17 find=-1
+  1/0/3 HV=10.125                        optimum=17 find=17
+  1/0/3 H=12                             optimum=17 find=-1
+  1/0/3 V=12                             optimum=17 find=-1
+  1/0/3 HV=12                            optimum=17 find=-1
+  1/0/3 H=20                             optimum=17 find=-1
+  1/0/3 V=20                             optimum=17 find=-1
+  1/0/3 HV=20                            optimum=17 find=-1
+  0/2/0 H=0                              optimum=12 find=3
+  0/2/0 V=0                              optimum=12 find=3
+  0/2/0 HV=0                             optimum=12 find=3
+  0/2/0 H=5                              optimum=11 find=-1
+  0/2/0 V=5                              optimum=11 find=-1
+  0/2/0 HV=5                             optimum=11 find=-1
+  0/2/0 H=7                              optimum=11 find=11
+  0/2/0 V=7                              optimum=11 find=-1
+  0/2/0 HV=7                             optimum=11 find=11
+  0/2/0 H=8                              optimum=11 find=-1
+  0/2/0 V=8                              optimum=11 find=-1
+  0/2/0 HV=8                             optimum=11 find=-1
+  0/2/0 H=8.5624                         optimum=11 find=-1
+  0/2/0 V=8.5624                         optimum=11 find=-1
+  0/2/0 HV=8.5624                        optimum=11 find=-1
+  0/2/0 H=8.5625                         optimum=3 find=-1
+  0/2/0 V=8.5625                         optimum=11 find=-1
+  0/2/0 HV=8.5625                        optimum=3 find=-1
+  0/2/0 H=9                              optimum=3 find=-1
+  0/2/0 V=9                              optimum=11 find=-1
+  0/2/0 HV=9                             optimum=3 find=-1
+  0/2/0 H=10                             optimum=3 find=-1
+  0/2/0 V=10                             optimum=11 find=-1
+  0/2/0 HV=10                            optimum=3 find=-1
+  0/2/0 H=10.125                         optimum=3 find=3
+  0/2/0 V=10.125                         optimum=11 find=-1
+  0/2/0 HV=10.125                        optimum=3 find=3
+  0/2/0 H=12                             optimum=3 find=-1
+  0/2/0 V=12                             optimum=11 find=-1
+  0/2/0 HV=12                            optimum=3 find=-1
+  0/2/0 H=20                             optimum=3 find=-1
+  0/2/0 V=20                             optimum=11 find=-1
+  0/2/0 HV=20                            optimum=3 find=-1
+Sizes with resolutions:
+  H=0 HRes=0                             optimum=0 find=0
+  V=0 VRes=0                             optimum=0 find=0
+  H=0 VRes=0                             optimum=0 find=0
+  H=5 HRes=0                             optimum=9 find=-1
+  V=5 VRes=0                             optimum=9 find=-1
+  H=5 VRes=0                             optimum=9 find=-1
+  H=7 HRes=0                             optimum=9 find=9
+  V=7 VRes=0                             optimum=9 find=-1
+  H=7 VRes=0                             optimum=9 find=9
+  H=8 HRes=0                             optimum=9 find=-1
+  V=8 VRes=0                             optimum=9 find=-1
+  H=8 VRes=0                             optimum=9 find=-1
+  H=8.5624 HRes=0                        optimum=9 find=-1
+  V=8.5624 VRes=0                        optimum=9 find=-1
+  H=8.5624 VRes=0                        optimum=9 find=-1
+  H=8.5625 HRes=0                        optimum=0 find=-1
+  V=8.5625 VRes=0                        optimum=9 find=-1
+  H=8.5625 VRes=0                        optimum=0 find=-1
+  H=9 HRes=0                             optimum=0 find=-1
+  V=9 VRes=0                             optimum=9 find=-1
+  H=9 VRes=0                             optimum=0 find=-1
+  H=10 HRes=0                            optimum=0 find=-1
+  V=10 VRes=0                            optimum=9 find=-1
+  H=10 VRes=0                            optimum=0 find=-1
+  H=10.125 HRes=0                        optimum=0 find=0
+  V=10.125 VRes=0                        optimum=9 find=-1
+  H=10.125 VRes=0                        optimum=0 find=0
+  H=12 HRes=0                            optimum=0 find=-1
+  V=12 VRes=0                            optimum=9 find=-1
+  H=12 VRes=0                            optimum=0 find=-1
+  H=20 HRes=0                            optimum=0 find=-1
+  V=20 VRes=0                            optimum=9 find=-1
+  H=20 VRes=0                            optimum=0 find=-1
+  H=0 HRes=64                            optimum=0 find=0
+  V=0 VRes=64                            optimum=0 find=0
+  H=0 VRes=64                            optimum=0 find=0
+  H=5 HRes=64                            optimum=9 find=-1
+  V=5 VRes=64                            optimum=9 find=-1
+  H=5 VRes=64                            optimum=9 find=-1
+  H=7 HRes=64                            optimum=9 find=-1
+  V=7 VRes=64                            optimum=9 find=-1
+  H=7 VRes=64                            optimum=9 find=9
+  H=8 HRes=64                            optimum=9 find=-1
+  V=8 VRes=64                            optimum=9 find=-1
+  H=8 VRes=64                            optimum=9 find=-1
+  H=8.5624 HRes=64                       optimum=9 find=-1
+  V=8.5624 VRes=64                       optimum=9 find=-1
+  H=8.5624 VRes=64                       optimum=9 find=-1
+  H=8.5625 HRes=64                       optimum=9 find=-1
+  V=8.5625 VRes=64                       optimum=9 find=-1
+  H=8.5625 VRes=64                       optimum=0 find=-1
+  H=9 HRes=64                            optimum=9 find=-1
+  V=9 VRes=64                            optimum=9 find=-1
+  H=9 VRes=64                            optimum=0 find=-1
+  H=10 HRes=64                           optimum=9 find=-1
+  V=10 VRes=64                           optimum=9 find=-1
+  H=10 VRes=64                           optimum=0 find=-1
+  H=10.125 HRes=64                       optimum=9 find=-1
+  V=10.125 VRes=64                       optimum=9 find=-1
+  H=10.125 VRes=64                       optimum=0 find=0
+  H=12 HRes=64                           optimum=9 find=-1
+  V=12 VRes=64                           optimum=9 find=-1
+  H=12 VRes=64                           optimum=0 find=-1
+  H=20 HRes=64                           optimum=0 find=-1
+  V=20 VRes=64                           optimum=9 find=-1
+  H=20 VRes=64                           optimum=0 find=-1
+  H=0 HRes=72                            optimum=0 find=0
+  V=0 VRes=72                            optimum=0 find=0
+  H=0 VRes=72                            optimum=0 find=0
+  H=5 HRes=72                            optimum=9 find=-1
+  V=5 VRes=72                            optimum=9 find=-1
+  H=5 VRes=72                            optimum=9 find=-1
+  H=7 HRes=72                            optimum=9 find=-1
+  V=7 VRes=72                            optimum=9 find=-1
+  H=7 VRes=72                            optimum=9 find=9
+  H=8 HRes=72                            optimum=9 find=-1
+  V=8 VRes=72                            optimum=9 find=-1
+  H=8 VRes=72                            optimum=9 find=-1
+  H=8.5624 HRes=72                       optimum=9 find=-1
+  V=8.5624 VRes=72                       optimum=9 find=-1
+  H=8.5624 VRes=72                       optimum=9 find=-1
+  H=8.5625 HRes=72                       optimum=9 find=-1
+  V=8.5625 VRes=72                       optimum=9 find=-1
+  H=8.5625 VRes=72                       optimum=0 find=-1
+  H=9 HRes=72                            optimum=9 find=-1
+  V=9 VRes=72                            optimum=9 find=-1
+  H=9 VRes=72                            optimum=0 find=-1
+  H=10 HRes=72                           optimum=9 find=-1
+  V=10 VRes=72                           optimum=9 find=-1
+  H=10 VRes=72                           optimum=0 find=-1
+  H=10.125 HRes=72                       optimum=9 find=-1
+  V=10.125 VRes=72                       optimum=9 find=-1
+  H=10.125 VRes=72                       optimum=0 find=0
+  H=12 HRes=72                           optimum=9 find=-1
+  V=12 VRes=72                           optimum=9 find=-1
+  H=12 VRes=72                           optimum=0 find=-1
+  H=20 HRes=72                           optimum=0 find=-1
+  V=20 VRes=72                           optimum=9 find=-1
+  H=20 VRes=72                           optimum=0 find=-1
+  H=0 HRes=128                           optimum=0 find=0
+  V=0 VRes=128                           optimum=0 find=0
+  H=0 VRes=128                           optimum=0 find=0
+  H=5 HRes=128                           optimum=9 find=-1
+  V=5 VRes=128                           optimum=9 find=-1
+  H=5 VRes=128                           optimum=9 find=-1
+  H=7 HRes=128                           optimum=9 find=9
+  V=7 VRes=128                           optimum=9 find=-1
+  H=7 VRes=128                           optimum=9 find=9
+  H=8 HRes=128                           optimum=9 find=-1
+  V=8 VRes=128                           optimum=9 find=-1
+  H=8 VRes=128                           optimum=9 find=-1
+  H=8.5624 HRes=128                      optimum=9 find=-1
+  V=8.5624 VRes=128                      optimum=9 find=-1
+  H=8.5624 VRes=128                      optimum=9 find=-1
+  H=8.5625 HRes=128                      optimum=0 find=-1
+  V=8.5625 VRes=128                      optimum=9 find=-1
+  H=8.5625 VRes=128                      optimum=0 find=-1
+  H=9 HRes=128                           optimum=0 find=-1
+  V=9 VRes=128                           optimum=9 find=-1
+  H=9 VRes=128                           optimum=0 find=-1
+  H=10 HRes=128                          optimum=0 find=-1
+  V=10 VRes=128                          optimum=9 find=-1
+  H=10 VRes=128                          optimum=0 find=-1
+  H=10.125 HRes=128                      optimum=0 find=0
+  V=10.125 VRes=128                      optimum=9 find=-1
+  H=10.125 VRes=128                      optimum=0 find=0
+  H=12 HRes=128                          optimum=0 find=-1
+  V=12 VRes=128                          optimum=9 find=-1
+  H=12 VRes=128                          optimum=0 find=-1
+  H=20 HRes=128                          optimum=0 find=-1
+  V=20 VRes=128                          optimum=9 find=-1
+  H=20 VRes=128                          optimum=0 find=-1
+  H=0 HRes=256                           optimum=0 find=0
+  V=0 VRes=256                           optimum=0 find=0
+  H=0 VRes=256                           optimum=0 find=0
+  H=5 HRes=256                           optimum=0 find=-1
+  V=5 VRes=256                           optimum=9 find=-1
+  H=5 VRes=256                           optimum=9 find=-1
+  H=7 HRes=256                           optimum=0 find=-1
+  V=7 VRes=256                           optimum=9 find=-1
+  H=7 VRes=256                           optimum=9 find=9
+  H=8 HRes=256                           optimum=0 find=-1
+  V=8 VRes=256                           optimum=9 find=-1
+  H=8 VRes=256                           optimum=9 find=-1
+  H=8.5624 HRes=256                      optimum=0 find=-1
+  V=8.5624 VRes=256                      optimum=9 find=-1
+  H=8.5624 VRes=256                      optimum=9 find=-1
+  H=8.5625 HRes=256                      optimum=0 find=-1
+  V=8.5625 VRes=256                      optimum=9 find=-1
+  H=8.5625 VRes=256                      optimum=0 find=-1
+  H=9 HRes=256                           optimum=0 find=-1
+  V=9 VRes=256                           optimum=9 find=-1
+  H=9 VRes=256                           optimum=0 find=-1
+  H=10 HRes=256                          optimum=0 find=-1
+  V=10 VRes=256                          optimum=9 find=-1
+  H=10 VRes=256                          optimum=0 find=-1
+  H=10.125 HRes=256                      optimum=0 find=-1
+  V=10.125 VRes=256                      optimum=9 find=-1
+  H=10.125 VRes=256                      optimum=0 find=0
+  H=12 HRes=256                          optimum=0 find=-1
+  V=12 VRes=256                          optimum=9 find=-1
+  H=12 VRes=256                          optimum=0 find=-1
+  H=20 HRes=256                          optimum=0 find=-1
+  V=20 VRes=256                          optimum=9 find=-1
+  H=20 VRes=256                          optimum=0 find=-1
+Sizes with library resolution:
+  lib 64/64 H=0                          optimum=0 find=0
+  lib 64/64 V=0                          optimum=0 find=0
+  lib 64/64 H=5                          optimum=9 find=-1
+  lib 64/64 V=5                          optimum=9 find=-1
+  lib 64/64 H=7                          optimum=9 find=-1
+  lib 64/64 V=7                          optimum=9 find=-1
+  lib 64/64 H=8                          optimum=9 find=-1
+  lib 64/64 V=8                          optimum=9 find=-1
+  lib 64/64 H=8.5624                     optimum=9 find=-1
+  lib 64/64 V=8.5624                     optimum=9 find=-1
+  lib 64/64 H=8.5625                     optimum=9 find=-1
+  lib 64/64 V=8.5625                     optimum=9 find=-1
+  lib 64/64 H=9                          optimum=9 find=-1
+  lib 64/64 V=9                          optimum=9 find=-1
+  lib 64/64 H=10                         optimum=9 find=-1
+  lib 64/64 V=10                         optimum=9 find=-1
+  lib 64/64 H=10.125                     optimum=9 find=-1
+  lib 64/64 V=10.125                     optimum=9 find=-1
+  lib 64/64 H=12                         optimum=9 find=-1
+  lib 64/64 V=12                         optimum=9 find=-1
+  lib 64/64 H=20                         optimum=0 find=-1
+  lib 64/64 V=20                         optimum=9 find=-1
+  lib 256/128 H=0                        optimum=0 find=0
+  lib 256/128 V=0                        optimum=0 find=0
+  lib 256/128 H=5                        optimum=0 find=-1
+  lib 256/128 V=5                        optimum=9 find=-1
+  lib 256/128 H=7                        optimum=0 find=-1
+  lib 256/128 V=7                        optimum=9 find=-1
+  lib 256/128 H=8                        optimum=0 find=-1
+  lib 256/128 V=8                        optimum=9 find=-1
+  lib 256/128 H=8.5624                   optimum=0 find=-1
+  lib 256/128 V=8.5624                   optimum=9 find=-1
+  lib 256/128 H=8.5625                   optimum=0 find=-1
+  lib 256/128 V=8.5625                   optimum=9 find=-1
+  lib 256/128 H=9                        optimum=0 find=-1
+  lib 256/128 V=9                        optimum=9 find=-1
+  lib 256/128 H=10                       optimum=0 find=-1
+  lib 256/128 V=10                       optimum=9 find=-1
+  lib 256/128 H=10.125                   optimum=0 find=-1
+  lib 256/128 V=10.125                   optimum=9 find=-1
+  lib 256/128 H=12                       optimum=0 find=-1
+  lib 256/128 V=12                       optimum=9 find=-1
+  lib 256/128 H=20                       optimum=0 find=-1
+  lib 256/128 V=20                       optimum=9 find=-1
+  lib 128/256 H=0                        optimum=0 find=0
+  lib 128/256 V=0                        optimum=0 find=0
+  lib 128/256 H=5                        optimum=9 find=-1
+  lib 128/256 V=5                        optimum=9 find=-1
+  lib 128/256 H=7                        optimum=9 find=9
+  lib 128/256 V=7                        optimum=9 find=-1
+  lib 128/256 H=8                        optimum=9 find=-1
+  lib 128/256 V=8                        optimum=9 find=-1
+  lib 128/256 H=8.5624                   optimum=9 find=-1
+  lib 128/256 V=8.5624                   optimum=9 find=-1
+  lib 128/256 H=8.5625                   optimum=0 find=-1
+  lib 128/256 V=8.5625                   optimum=9 find=-1
+  lib 128/256 H=9                        optimum=0 find=-1
+  lib 128/256 V=9                        optimum=9 find=-1
+  lib 128/256 H=10                       optimum=0 find=-1
+  lib 128/256 V=10                       optimum=9 find=-1
+  lib 128/256 H=10.125                   optimum=0 find=0
+  lib 128/256 V=10.125                   optimum=9 find=-1
+  lib 128/256 H=12                       optimum=0 find=-1
+  lib 128/256 V=12                       optimum=9 find=-1
+  lib 128/256 H=20                       optimum=0 find=-1
+  lib 128/256 V=20                       optimum=9 find=-1
+  lib 72/72 H=0                          optimum=0 find=0
+  lib 72/72 V=0                          optimum=0 find=0
+  lib 72/72 H=5                          optimum=9 find=-1
+  lib 72/72 V=5                          optimum=9 find=-1
+  lib 72/72 H=7                          optimum=9 find=-1
+  lib 72/72 V=7                          optimum=9 find=-1
+  lib 72/72 H=8                          optimum=9 find=-1
+  lib 72/72 V=8                          optimum=9 find=-1
+  lib 72/72 H=8.5624                     optimum=9 find=-1
+  lib 72/72 V=8.5624                     optimum=9 find=-1
+  lib 72/72 H=8.5625                     optimum=9 find=-1
+  lib 72/72 V=8.5625                     optimum=9 find=-1
+  lib 72/72 H=9                          optimum=9 find=-1
+  lib 72/72 V=9                          optimum=9 find=-1
+  lib 72/72 H=10                         optimum=9 find=-1
+  lib 72/72 V=10                         optimum=9 find=-1
+  lib 72/72 H=10.125                     optimum=9 find=-1
+  lib 72/72 V=10.125                     optimum=9 find=-1
+  lib 72/72 H=12                         optimum=9 find=-1
+  lib 72/72 V=12                         optimum=9 find=-1
+  lib 72/72 H=20                         optimum=0 find=-1
+  lib 72/72 V=20                         optimum=9 find=-1
+Mixed H/V:
+  H=7 V=10.125 HRes=0 VRes=0             optimum=9 find=9
+  H=7 V=10.125 HRes=0 VRes=0 lang=2      optimum=9 find=9
+  H=10.125 V=7 HRes=0 VRes=0             optimum=0 find=0
+  H=10.125 V=7 HRes=0 VRes=0 lang=2      optimum=1 find=1
+  H=20 V=7 HRes=0 VRes=0                 optimum=0 find=-1
+  H=20 V=7 HRes=0 VRes=0 lang=2          optimum=1 find=-1
+  H=5 V=10.125 HRes=0 VRes=0             optimum=9 find=-1
+  H=5 V=10.125 HRes=0 VRes=0 lang=2      optimum=9 find=-1
+  H=10 V=10 HRes=128 VRes=64             optimum=0 find=-1
+  H=10 V=10 HRes=128 VRes=64 lang=2      optimum=1 find=-1
+  H=10 V=10 HRes=64 VRes=128             optimum=9 find=-1
+  H=10 V=10 HRes=64 VRes=128 lang=2      optimum=9 find=-1
+  H=10 V=10 HRes=0 VRes=64               optimum=0 find=-1
+  H=10 V=10 HRes=0 VRes=64 lang=2        optimum=1 find=-1
+  H=10 V=10 HRes=64 VRes=0               optimum=0 find=-1
+  H=10 V=10 HRes=64 VRes=0 lang=2        optimum=1 find=-1
+  H=7 V=7 HRes=0 VRes=256                optimum=9 find=-1
+  H=7 V=7 HRes=0 VRes=256 lang=2         optimum=9 find=-1
+  H=14 V=20 HRes=64 VRes=32              optimum=9 find=9
+  H=14 V=20 HRes=64 VRes=32 lang=2       optimum=9 find=9
+  H=3.5 V=7 HRes=256 VRes=0              optimum=9 find=-1
+  H=3.5 V=7 HRes=256 VRes=0 lang=2       optimum=9 find=-1
+  H=0 V=7 HRes=128 VRes=128              optimum=9 find=-1
+  H=0 V=7 HRes=128 VRes=128 lang=2       optimum=9 find=-1
+  lib 128/64 HV=10                       optimum=0 find=-1
+  lib 128/64 HV=20                       optimum=0 find=-1
+Near sizes:
+  fam=2 H=10.115                         optimum=2 find=2
+  fam=2 H=10.116                         optimum=2 find=2
+  fam=2 H=10.134                         optimum=2 find=2
+  fam=2 H=10.136                         optimum=2 find=-1
+  fam=2 H=6.993                          optimum=10 find=-1
+  fam=2 H=6.994                          optimum=10 find=10
+  fam=2 H=7.006                          optimum=10 find=10
+  fam=2 H=7.008                          optimum=10 find=-1
+Odd sizes:
+  H=-10                                  optimum=0 find=0
+  V=-10                                  optimum=0 find=0
+  H=10 HRes=-10                          optimum=0 find=-1
+  H=-0                                   optimum=0 find=0
+  V=-0                                   optimum=0 find=0
+  H=10 HRes=-0                           optimum=0 find=-1
+  H=inf                                  optimum=0 find=-1
+  V=inf                                  optimum=9 find=-1
+  H=10 HRes=inf                          optimum=0 find=-1
+  H=-inf                                 optimum=0 find=0
+  V=-inf                                 optimum=0 find=0
+  H=10 HRes=-inf                         optimum=0 find=-1
+  H=1e-30                                optimum=9 find=-1
+  V=1e-30                                optimum=9 find=-1
+  H=10 HRes=1e-30                        optimum=9 find=-1
+  H=1e+30                                optimum=0 find=-1
+  V=1e+30                                optimum=9 find=-1
+  H=10 HRes=1e+30                        optimum=0 find=-1
