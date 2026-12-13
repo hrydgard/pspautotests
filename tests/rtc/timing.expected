@@ -1,0 +1,12 @@
+[x] CPU 222 MHz, bus 111 MHz
+[x] empty loop                         253 ns per call
+[x] sceRtcGetCurrentTick              1703 ns per call
+[x] sceKernelGetSystemTimeWide        1403 ns per call
+[x] sceKernelGetSystemTimeLow          969 ns per call
+[x] sceRtcGetCurrentClockLocalTime   10019 ns per call
+[r] CPU 333 MHz, bus 166 MHz
+[x] empty loop                         170 ns per call
+[x] sceRtcGetCurrentTick              1152 ns per call
+[x] sceKernelGetSystemTimeWide         957 ns per call
+[x] sceKernelGetSystemTimeLow          670 ns per call
+[x] sceRtcGetCurrentClockLocalTime    6678 ns per call
