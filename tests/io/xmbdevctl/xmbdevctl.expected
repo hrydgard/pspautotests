@@ -1,0 +1,11 @@
+Free space (0x02425818)
+ef0: 80020321
+ms0: 00000000
+
+fatms0: 0x0241D813
+User mode: 800200d1
+
+Flush (0x00005802)
+flashfat0: 00000000
+flashfat1: 00000000
+flashfat1, with an argument: 00000000
