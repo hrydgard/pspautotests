@@ -77,6 +77,8 @@ asm(
 );
 
 static u32 results[RESULT_WORDS] __attribute__((aligned(64)));
+ProgressMark g_progressMarks[32];
+int g_progressMarkCount;
 
 int RunOnMe(MeFunc func, u32 *out, int timeoutMs) {
 	u32 bootstrap[0xD4 / 4];
@@ -109,8 +111,20 @@ int RunOnMe(MeFunc func, u32 *out, int timeoutMs) {
 	HW(0xBC10004C) = 0;
 	asm volatile("sync");
 
-	for (int i = 0; i < timeoutMs && r[0] != ME_DONE; ++i) {
-		sceKernelDelayThread(1000);
+	g_progressMarkCount = 0;
+	u32 last = 0xFFFFFFFF;
+	const u32 start = sceKernelGetSystemTimeLow();
+	while (sceKernelGetSystemTimeLow() - start < (u32)timeoutMs * 1000) {
+		const u32 progress = r[0];
+		if (progress != last && g_progressMarkCount < 32) {
+			g_progressMarks[g_progressMarkCount].progress = progress;
+			g_progressMarks[g_progressMarkCount].time = sceKernelGetSystemTimeLow();
+			g_progressMarkCount++;
+			last = progress;
+		}
+		if (progress == ME_DONE)
+			break;
+		sceKernelDelayThread(100);
 	}
 	for (int i = 0; i < RESULT_WORDS; ++i) {
 		out[i] = r[i];
@@ -118,6 +132,14 @@ int RunOnMe(MeFunc func, u32 *out, int timeoutMs) {
 	int reached = HW(BOOT_PROGRESS) == 2;
 	if (!reached) {
 		printf("The bootstrap stopped at step %d\n", (int)HW(BOOT_PROGRESS));
+	}
+
+	// Without Sony's ME code at 0x88300000 (an emulator without the firmware) there's nothing to
+	// give it back to: hold it in reset.
+	if (HW(0x88300000) == 0) {
+		HW(0xBC10004C) |= 4;
+		asm volatile("sync");
+		return reached;
 	}
 
 	// Give the ME back to Sony's firmware: its bootstrap with a0 outside the firmware's image

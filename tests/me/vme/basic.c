@@ -200,9 +200,12 @@ static const char *YesNo(int b) {
 	return b ? "yes" : "no";
 }
 
-static void PrintStart(const char *title, const u32 *w, u32 busy) {
-	printf("%s: %s, busy right after the start: %s, after: %s\n", title, w[0] < 200000 ? "finished" : "timed out",
-		YesNo((w[1] & busy) == busy), YesNo((w[2] & busy) != 0));
+// Whether it was busy at the first read depends on how fast this code runs, except for a long one.
+static void PrintStart(const char *title, const u32 *w, u32 busy, int showFirst) {
+	printf("%s: %s, busy after: %s\n", title, w[0] < 200000 ? "finished" : "timed out", YesNo((w[2] & busy) != 0));
+	if (showFirst) {
+		printf("  busy right after the start: %s\n", YesNo((w[1] & busy) == busy));
+	}
 }
 
 int main(int argc, char **argv) {
@@ -226,12 +229,12 @@ int main(int argc, char **argv) {
 	PrintWords("Top 0 after the same four, then top n word 16 (written 20000n)", r + R_TOP_WORDS, 8);
 	PrintWords("Word 16 at 44028000 4402A000 44030000 4403E000", r + R_TOP_MIRRORS, 4);
 
-	PrintStart("Clear (0x21)", r + R_CLEAR, 0x200);
-	PrintStart("DMA to top 0 (0x40)", r + R_DMA, 0x200);
+	PrintStart("Clear (0x21) of 2048 words", r + R_CLEAR, 0x200, 1);
+	PrintStart("DMA to top 0 (0x40)", r + R_DMA, 0x200, 0);
 	PrintWords("Top 0 after the DMA", r + R_DMA_TOP0, 16);
-	PrintStart("Run A (0x18)", r + R_RUN_A, 0x800);
+	PrintStart("Run A (0x18)", r + R_RUN_A, 0x800, 0);
 	PrintWords("Run A base 0", r + R_RUN_A_BASE0, 20);
-	PrintStart("Run B (0x18)", r + R_RUN_B, 0x800);
+	PrintStart("Run B (0x18)", r + R_RUN_B, 0x800, 0);
 	for (int n = 0; n < 4; ++n) {
 		char title[32];
 		snprintf(title, sizeof(title), "Run B base %d", n);

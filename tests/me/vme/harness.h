@@ -49,6 +49,14 @@ typedef void (*MeFunc)(volatile u32 *r);
 // to timeoutMs for r[0] to be ME_DONE, copies the results into out, and gives the ME back to
 // Sony's firmware. Returns whether the bootstrap reached func.
 int RunOnMe(MeFunc func, u32 *out, int timeoutMs);
+// While RunOnMe waits: each progress value the ME function set, and when the main CPU saw it, in
+// microseconds (sceKernelGetSystemTimeLow), polling every 100 us.
+typedef struct {
+	u32 progress;
+	u32 time;
+} ProgressMark;
+extern ProgressMark g_progressMarks[32];
+extern int g_progressMarkCount;
 
 // Polls until the status bits in mask clear, then acks as Sony's wait does. Returns the polls.
 static inline u32 MeWaitStatus(u32 mask) {
