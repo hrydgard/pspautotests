@@ -39,7 +39,7 @@
 
 // The results area the ME function gets in a0: uncached main RAM. Word 0 is its progress, which
 // it sets with PROGRESS (a stall can lose the last few progress writes, so don't trust it alone).
-#define RESULT_WORDS 1024
+#define RESULT_WORDS 4096
 #define PROGRESS(n) do { r[0] = (n); asm volatile("sync"); } while (0)
 #define ME_DONE 999
 
