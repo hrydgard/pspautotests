@@ -1,0 +1,16 @@
+sceNetAdhocInit: 00000000
+Role: host
+sceNetAdhocctlInit: 00000000
+sceWlanGetEtherAddr: 00000000, switch 1
+Create group: 00000000, event 1 (error 00000000), state 1
+Peers: 1
+PdpCreate: ok
+  PDP, 32 bytes, round trip                    n= 96 min     4389 med     4508 avg     4869 max     8552 us
+  (4 lost)
+  PDP, 512 bytes, round trip                   n=100 min     5996 med     6276 avg     6884 max    13281 us
+  PDP, 1024 bytes, round trip                  n=100 min     7997 med     8157 avg     8828 max    20402 us
+PTP: connected
+  PTP, 32 bytes, round trip                    n=100 min     5766 med     6864 avg     7558 max    22696 us
+  PTP, 512 bytes, round trip                   n=100 min     8204 med     8429 avg     9036 max    20064 us
+  PTP, 1024 bytes, round trip                  n=100 min     9964 med    10264 avg    10683 max    18220 us
+Leave group: 00000000, event 2, state 0
