@@ -1,0 +1,6 @@
+lw of word 4: done, read ffabcdef, words 4 and 5 then ffabcdef 00123456
+lbu of byte 16: stalled
+lhu of half 10: stalled
+sh 7788 to half 8: stalled
+sb 99 to byte 20: stalled
+lw of word 4 again: done, read ffabcdef, words 4 and 5 then ffabcdef 00123456
