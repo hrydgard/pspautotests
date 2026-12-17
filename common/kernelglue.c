@@ -95,7 +95,11 @@ int module_start(SceSize args, void *argp) {
 		sceKernelStartThread(thread, 0, NULL);
 		return 0;
 	}
-	return mainThread(0, NULL);
+	mainThread(0, NULL);
+	// 1 (SCE_KERNEL_NO_RESIDENT) unloads the module. A resident one keeps its kernel memory (on a
+	// real PSP, sceKernelExitGame from a kernel module doesn't reset PSPLink), and after a test or
+	// two the next load fails with 800200D9.
+	return 1;
 }
 
 int module_stop(SceSize args, void *argp) {

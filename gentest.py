@@ -267,7 +267,8 @@ def gen_test(test, args):
   # Okay, time to run the command.
   c = Command([PSPSH, "-p", str(PORT), "-e", prx_path[len(HOST0):] + " " + " ".join(args)])
   c.run(TIMEOUT)
-  if not re.match(r"^Load/Start [^ ]+ UID: 0x[0-9A-F]+ Name: TESTMODULE\s*$", c.output.decode('utf-8')):
+  # A kernel-mode test has already unloaded itself by the time PSPLink reports, so it has no name.
+  if not re.match(r"^Load/Start [^ ]+ UID: 0x[0-9A-F]+( Name: TESTMODULE)?\s*$", c.output.decode('utf-8')):
     print(c.output)
 
   # PSPSH returns right away, though, so do the timeout here.
