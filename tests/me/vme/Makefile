@@ -1,5 +1,5 @@
 # Kernel-mode modules that run code on the Media Engine and probe its VME.
-TARGETS = basic subword opcodes
+TARGETS = basic subword opcodes opcodes_slim
 COMMON_KERNEL = 1
 EXTRA_OBJS = harness.o
 
