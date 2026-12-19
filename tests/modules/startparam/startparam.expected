@@ -1,0 +1,183 @@
+No parameter export:
+  start: OK
+    start thread: stack=00040000 attr=800000ff priority=20 in user memory
+  stop: OK
+    stop thread: stack=00040000 attr=800000ff priority=20 in user memory
+All zero:
+  start: 80020193
+    start thread: didn't run
+Priority 0, stack 0x2000:
+  start: 80020193
+    start thread: didn't run
+[x] Defaults:
+
+Stack 0:
+  start: OK
+    start thread: stack=00040000 attr=800000ff priority=20 in user memory
+  stop: OK
+    stop thread: stack=00040000 attr=800000ff priority=20 in user memory
+Stack 0x1:
+  start: 80020194
+    start thread: didn't run
+Stack 0x100:
+  start: 80020194
+    start thread: didn't run
+Stack 0x1FF:
+  start: 80020194
+    start thread: didn't run
+Stack 0x200:
+  start: OK
+    start thread: stack=00000200 attr=800000ff priority=20 in user memory
+  stop: OK
+    stop thread: stack=00040000 attr=800000ff priority=20 in user memory
+Stack 0x201:
+  start: OK
+    start thread: stack=00000300 attr=800000ff priority=20 in user memory
+  stop: OK
+    stop thread: stack=00040000 attr=800000ff priority=20 in user memory
+Stack 0x2000:
+  start: OK
+    start thread: stack=00002000 attr=800000ff priority=20 in user memory
+  stop: OK
+    stop thread: stack=00040000 attr=800000ff priority=20 in user memory
+Stack 0x10000000:
+  start: 80020190
+    start thread: didn't run
+[x] Start stack size:
+
+Priority 0x01:
+  start: 80020193
+    start thread: didn't run
+Priority 0x07:
+  start: 80020193
+    start thread: didn't run
+Priority 0x08:
+  start: OK
+    start thread: stack=00040000 attr=800000ff priority=08 in user memory
+  stop: OK
+    stop thread: stack=00040000 attr=800000ff priority=20 in user memory
+Priority 0x77:
+  start: OK
+    start thread: stack=00040000 attr=800000ff priority=77 in user memory
+  stop: OK
+    stop thread: stack=00040000 attr=800000ff priority=20 in user memory
+Priority 0x78:
+  start: 80020193
+    start thread: didn't run
+Priority 0x80:
+  start: 80020193
+    start thread: didn't run
+[x] Start priority:
+
+Attr VFPU:
+  start: OK
+    start thread: stack=00040000 attr=800040ff priority=20 in user memory
+  stop: OK
+    stop thread: stack=00040000 attr=800000ff priority=20 in user memory
+Attr user:
+  start: OK
+    start thread: stack=00040000 attr=800000ff priority=20 in user memory
+  stop: OK
+    stop thread: stack=00040000 attr=800000ff priority=20 in user memory
+Attr kernel:
+  start: 80020191
+    start thread: didn't run
+Attr 0x00000001:
+  start: OK
+    start thread: stack=00040000 attr=800000ff priority=20 in user memory
+  stop: OK
+    stop thread: stack=00040000 attr=800000ff priority=20 in user memory
+[x] Start attr:
+
+Stack 0x100, option stack 0x2000:
+  start: OK
+    start thread: stack=00002000 attr=800000ff priority=20 in user memory
+  stop: OK
+    stop thread: stack=00040000 attr=800000ff priority=20 in user memory
+Stack 0x100, option priority 0x30:
+  start: 80020194
+    start thread: didn't run
+Priority 0x80, option priority 0x30:
+  start: OK
+    start thread: stack=00040000 attr=800000ff priority=30 in user memory
+  stop: OK
+    stop thread: stack=00040000 attr=800000ff priority=20 in user memory
+[x] Options over the export:
+
+Stop stack 0x100, priority 0x20:
+  start: OK
+    start thread: stack=00040000 attr=800000ff priority=20 in user memory
+  stop: 80020194
+  stop with stack 0x2000, priority 0x20: OK
+    stop thread: stack=00002000 attr=800000ff priority=20 in user memory
+Stop stack 0x2000, priority 0x31, VFPU:
+  start: OK
+    start thread: stack=00040000 attr=800000ff priority=20 in user memory
+  stop: OK
+    stop thread: stack=00002000 attr=800040ff priority=31 in user memory
+Stop priority 0x80:
+  start: OK
+    start thread: stack=00040000 attr=800000ff priority=20 in user memory
+  stop: 80020193
+  stop with stack 0x2000, priority 0x20: OK
+    stop thread: stack=00002000 attr=800000ff priority=20 in user memory
+Start and stop stack 0x100, priority 0x20:
+  start: 80020194
+    start thread: didn't run
+Stop stack 0x100, stop option stack 0x2000:
+  start: OK
+    start thread: stack=00040000 attr=800000ff priority=20 in user memory
+  stop: OK
+    stop thread: stack=00002000 attr=800000ff priority=20 in user memory
+[x] Stop parameters:
+
+Count 0, stack 0x2000, priority 0x30, VFPU:
+  start: OK
+    start thread: stack=00002000 attr=800040ff priority=30 in user memory
+  stop: OK
+    stop thread: stack=00040000 attr=800000ff priority=20 in user memory
+Count 0, stack 0x100, priority 0x30, VFPU:
+  start: 80020194
+    start thread: didn't run
+Count 1, stack 0x2000, priority 0x30, VFPU:
+  start: OK
+    start thread: stack=00002000 attr=800040ff priority=30 in user memory
+  stop: OK
+    stop thread: stack=00040000 attr=800000ff priority=20 in user memory
+Count 2, stack 0x2000, priority 0x30, VFPU:
+  start: OK
+    start thread: stack=00002000 attr=800040ff priority=30 in user memory
+  stop: OK
+    stop thread: stack=00040000 attr=800000ff priority=20 in user memory
+Count 4, stack 0x2000, priority 0x30, VFPU:
+  start: OK
+    start thread: stack=00002000 attr=800040ff priority=30 in user memory
+  stop: OK
+    stop thread: stack=00040000 attr=800000ff priority=20 in user memory
+Count 1, stack 0x100, priority 0x30:
+  start: 80020194
+    start thread: didn't run
+[x] Count:
+
+Stack 0x80000000:
+  start: 80020190
+    start thread: didn't run
+Stack 0xFFFFFF01:
+  start: 80020190
+    start thread: didn't run
+Stack 0xFFFFFFFF:
+  start: OK
+    start thread: stack=00040000 attr=800000ff priority=20 in user memory
+  stop: OK
+    stop thread: stack=00040000 attr=800000ff priority=20 in user memory
+Priority 0xFFFFFFFF, stack 0x2000:
+  start: OK
+    start thread: stack=00002000 attr=800000ff priority=20 in user memory
+  stop: OK
+    stop thread: stack=00040000 attr=800000ff priority=20 in user memory
+Attr 0xFFFFFFFF, stack 0x2000:
+  start: OK
+    start thread: stack=00002000 attr=800000ff priority=20 in user memory
+  stop: OK
+    stop thread: stack=00040000 attr=800000ff priority=20 in user memory
+[x] Negative values:
