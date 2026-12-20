@@ -1,0 +1,28 @@
+[x] 2MB, fbp 000000:
+[x]   sceGeEdramGetSize: 00200000, draw: 00000000
+[x]   04000000: 1024 of 1024 pixels
+
+[x] 2MB, fbp 200000:
+[x]   sceGeEdramGetSize: 00200000, draw: 00000000
+[x]   04000000: 1024 of 1024 pixels
+
+[x] Switch to 4MB:
+[x]   sceGeEdramSetSize: 00000000
+
+[x] 4MB, fbp 000000:
+[x]   sceGeEdramGetSize: 00400000, draw: 00000000
+[x]   04000000: 1024 of 1024 pixels
+[x]   04200000: 0 of 1024 pixels
+
+[x] 4MB, fbp 200000:
+[x]   sceGeEdramGetSize: 00400000, draw: 00000000
+[x]   04000000: 0 of 1024 pixels
+[x]   04200000: 1024 of 1024 pixels
+
+[x] 4MB, fbp 3FF000:
+[x]   sceGeEdramGetSize: 00400000, draw: 00000000
+[x]   041ff000: 0 of 1024 pixels
+[x]   043ff000: 1024 of 1024 pixels
+
+[x] Back to 2MB:
+[x]   sceGeEdramSetSize: 00000000
