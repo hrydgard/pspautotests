@@ -1,5 +1,5 @@
 # A kernel-mode module: sceGe_driver's VRAM size calls are kernel only.
-TARGETS = edramsize
+TARGETS = edramsize edrammirror
 EXTRA_OBJS = ge-imports.o
 COMMON_KERNEL = 1
 
