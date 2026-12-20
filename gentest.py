@@ -167,13 +167,14 @@ class Command(object):
       self.timeout = True
       try:
         self.process.terminate()
-      except WindowsError:
+      except OSError:
         print("Could not terminate process")
       self.thread.join()
 
   def run(self, timeout):
     self.start()
     self.thread.join(timeout)
+    self.stop()
 
 def wait_until(predicate, timeout, interval):
   mustend = time.time() + timeout
@@ -267,9 +268,13 @@ def gen_test(test, args):
   # Okay, time to run the command.
   c = Command([PSPSH, "-p", str(PORT), "-e", prx_path[len(HOST0):] + " " + " ".join(args)])
   c.run(TIMEOUT)
+  if c.timeout or c.output is None:
+    # The shell waits for module_start, which a kernel-mode test runs in. A PSPLink that times
+    # that wait out (ldstarttimeout) answers, and can still be reset.
+    print("ERROR: No answer from PSPLink within %d seconds" % (TIMEOUT))
   # A kernel-mode test has already unloaded itself by the time PSPLink reports, so it has no name.
-  if not re.match(r"^Load/Start [^ ]+ UID: 0x[0-9A-F]+( Name: TESTMODULE)?\s*$", c.output.decode('utf-8')):
-    print(c.output)
+  elif not re.match(r"^Load/Start [^ ]+ UID: 0x[0-9A-F]+( Name: TESTMODULE)?\s*$", c.output.decode('utf-8')):
+    print(c.output.decode('utf-8', 'replace'))
 
   # PSPSH returns right away, though, so do the timeout here.
   wait_until(lambda: os.path.exists(FINISHFILE), TIMEOUT, 0.1)
@@ -278,7 +283,11 @@ def gen_test(test, args):
     print("ERROR: Test timed out after %d seconds" % (TIMEOUT))
 
     # Reset the test, it's probably dead.
-    os.system("%s -p %i -e reset" % (PSPSH, PORT))
+    # The PSP can reboot before pspsh prints anything, so check that it comes back instead.
+    Command([PSPSH, "-p", str(PORT), "-e", "reset"]).run(TIMEOUT)
+    time.sleep(2)
+    if not wait_until(pspsh_is_ready, 30, 0.5):
+      print("ERROR: PSPLink didn't come back after a reset, the PSP needs a manual restart")
   elif os.path.exists(OUTFILE2) and os.path.getsize(OUTFILE2) > 0:
     print("ERROR: Script produced stderr output")
   elif os.path.exists(OUTFILE) and os.path.getsize(OUTFILE) > 0:
@@ -343,6 +352,7 @@ def main():
         continue
       if arg == "-t" or arg == "--timeout":
         TIMEOUT = int(next(it))
+        continue
 
       args.append(arg)
     else:
