@@ -1,8 +1,8 @@
 #include <common.h>
 
-// How the VRAM mirrors at 0x04200000, 0x04400000 and 0x04600000 behave with 2MB and with 4MB of
-// EDRAM enabled. Only a PSP-2000 or later can switch to 4MB; a PSP-1000 refuses the switch, and
-// prints the 2MB layout throughout.
+// How VRAM's mirrors up to 0x04FFFFFF behave with 2MB and with 4MB of EDRAM enabled. Only a
+// PSP-2000 or later can switch to 4MB; a PSP-1000 refuses the switch, and prints the 2MB layout
+// throughout.
 //
 // Every word is written with a tag and its own offset, so a word read back says where it was
 // written. All accesses go through the uncached 0x44000000 view.
@@ -37,10 +37,13 @@ static const char *TagName(u32 v) {
 
 static void Describe(const char *title) {
 	checkpointNext(title);
-	checkpoint("  sceGeEdramGetSize: %08x", sceGeEdramGetSize());
+	const int size = sceGeEdramGetSize();
+	checkpoint("  sceGeEdramGetSize: %08x", size);
 
+	// With 2MB, reading 0x04800000 hung a PSP-2000, so only the 4MB layout is read that far.
+	const int regions = size == 0x400000 ? 8 : 4;
 	static const u32 probes[] = { 0, 4, 0x10, 0x40, 0x200, 0x400, 0x800, 0x1000, 0x2000, 0x10000, 0x100000, 0x1FFFFC };
-	for (int r = 0; r < 4; ++r) {
+	for (int r = 0; r < regions; ++r) {
 		volatile u32 *p = Region(r);
 		u32 countA = 0, countB = 0, countOther = 0, identity = 0;
 		for (u32 i = 0; i < REGION_WORDS; ++i) {
@@ -54,7 +57,11 @@ static void Describe(const char *title) {
 				identity++;
 			}
 		}
-		checkpoint("  %08x: A=%d B=%d other=%d, at own offset=%d", 0x04000000 + r * REGION_SIZE, countA, countB, countOther, identity);
+		// A new checkpoint block for each region: eight don't fit in the checkpoint buffer, and the long
+		// loop above lets other threads run, which isn't what's being tested.
+		char header[128];
+		snprintf(header, sizeof(header), "  %08x: A=%d B=%d other=%d, at own offset=%d", (unsigned)(0x04000000 + r * REGION_SIZE), (int)countA, (int)countB, (int)countOther, (int)identity);
+		checkpointNext(header);
 		for (size_t j = 0; j < ARRAY_SIZE(probes); ++j) {
 			const u32 v = p[probes[j] / 4];
 			checkpoint("    +%06x: %s %06x", probes[j], TagName(v), v & 0x0FFFFFFF);

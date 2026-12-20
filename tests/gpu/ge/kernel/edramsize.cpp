@@ -1,7 +1,7 @@
 #include <common.h>
 
-// The VRAM size calls a PSP-2000 and later use to switch to their 4MB. Recorded on a PSP-1000,
-// which only has 2MB.
+// The VRAM size calls a PSP-2000 and later use to switch to their 4MB. Recorded on a PSP-2000. A
+// PSP-1000 reports 2MB from sceGeEdramGetHwSize and refuses 0x400000 with 80000104.
 
 extern "C" {
 int sceGeEdramGetSize();
