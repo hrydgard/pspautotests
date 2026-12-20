@@ -140,6 +140,35 @@ void drawNearEdge() {
 	//displayBuffer("Load from 0");
 }
 
+void drawFromScratchpad() {
+	// The scratchpad is uncached, so no writeback is needed.
+	u32 *scratchTex = (u32 *)0x00010000;
+	u32 *scratchClut = (u32 *)0x00010100;
+	static const u32 scratchClutPattern[] = { 0xAAAAAAAA, 0xBBBBBBBB, 0xCCCCCCCC, 0xDDDDDDDD };
+	// Index 2: 333333 from clutPattern, cccccc from the scratchpad copy.
+	scratchTex[0] = 2;
+	memcpy(scratchClut, scratchClutPattern, sizeof(scratchClutPattern));
+
+	sceDisplaySetMode(0, SCR_WIDTH, SCR_HEIGHT);
+
+	sceGuStart(GU_DIRECT, list);
+	sceGuTexFilter(GU_NEAREST, GU_NEAREST);
+	sceGuFinish();
+	sceGuSync(0, 0);
+
+	drawTexFlush(1, 1, 16, GU_PSM_T32, scratchTex, clutPattern, 1, vertices2);
+	sceDisplayWaitVblank();
+	displayBuffer("Scratchpad texture");
+
+	drawTexFlush(1, 1, 16, GU_PSM_T32, imageData, scratchClut, 1, vertices2);
+	sceDisplayWaitVblank();
+	displayBuffer("Scratchpad CLUT");
+
+	drawTexFlush(1, 1, 16, GU_PSM_T32, scratchTex, scratchClut, 1, vertices2);
+	sceDisplayWaitVblank();
+	displayBuffer("Scratchpad texture and CLUT");
+}
+
 void init() {
 	void *fbp0 = 0;
 
@@ -167,6 +196,7 @@ extern "C" int main(int argc, char *argv[]) {
 	init();
 	drawWithOffsets();
 	drawNearEdge();
+	drawFromScratchpad();
 	sceGuTerm();
 
 	return 0;

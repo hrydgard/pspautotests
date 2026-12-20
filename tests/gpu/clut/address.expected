@@ -21,3 +21,6 @@
 [r] Blocks near edge 63: 111111
 [r] Outside VRAM: 000000
 [r] Reset: 111111
+[r] Scratchpad texture: 333333
+[r] Scratchpad CLUT: aaaaaa
+[r] Scratchpad texture and CLUT: cccccc
