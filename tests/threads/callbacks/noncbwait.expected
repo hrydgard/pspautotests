@@ -1,0 +1,41 @@
+[x] Semaphore wait:
+[r]   wait: 00000000
+[x]   notify from the other thread: 00000000
+[x]   release: 00000000
+[x]   semaphore, callback ran 0 times during the wait
+[x]     callback ran
+[x]   check: 00000001
+
+[x] Ctrl read:
+[r]   read: 00000001
+[x]   notify from the other thread: 00000000
+[x]   ctrl read, callback ran 0 times during the wait
+[x]     callback ran
+[x]   check: 00000001
+
+[x] GE list sync:
+[x]   enqueued: OK
+[r]   sync: 00000000
+[x]   notify from the other thread: 00000000
+[x]   release: 00000000
+[x]   GE list sync, callback ran 0 times during the wait
+[x]     callback ran
+[x]   check: 00000001
+
+[x] GE draw sync:
+[x]   enqueued: OK
+[r]   sync: 00000000
+[x]   notify from the other thread: 00000000
+[x]   release: 00000000
+[x]   GE draw sync, callback ran 0 times during the wait
+[x]     callback ran
+[x]   check: 00000001
+
+[x] Notified by itself before a GE draw sync:
+[x]   notify: 00000000
+[x]   enqueued: OK
+[r]   sync: 00000000
+[x]   release: 00000000
+[x]   GE draw sync, callback ran 0 times during the wait
+[x]     callback ran
+[x]   check: 00000001
