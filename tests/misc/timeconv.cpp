@@ -49,6 +49,9 @@ extern "C" int main(int argc, char *argv[]) {
 	testSysClock2USec("  -1", -1);
 	testSysClock2USec("  Low only", 0x1337, false, true);
 	testSysClock2USec("  High only", 0x1337, true, false);
+	testSysClock2USec("  Low only, over a second", 1234567ULL, false, true);
+	testSysClock2USec("  Low only, over 32 bits", 0x123456789ULL, false, true);
+	testSysClock2USec("  High only, over a second", 1234567ULL, true, false);
 
 	checkpointNext("sceKernelSysClock2USecWide");
 	// Crashes.
@@ -58,6 +61,9 @@ extern "C" int main(int argc, char *argv[]) {
 	testSysClock2USecWide("  -1", -1);
 	testSysClock2USecWide("  Low only", 0x1337, false, true);
 	testSysClock2USecWide("  High only", 0x1337, true, false);
+	testSysClock2USecWide("  Low only, over a second", 1234567ULL, false, true);
+	testSysClock2USecWide("  Low only, over 32 bits", 0x123456789ULL, false, true);
+	testSysClock2USecWide("  High only, over a second", 1234567ULL, true, false);
 
 	return 0;
 }
