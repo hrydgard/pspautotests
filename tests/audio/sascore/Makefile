@@ -1,4 +1,4 @@
-TARGETS = sascore adsrcurve getheight keyon keyoff noise outputmode pcm pitch setadsr vag pause
+TARGETS = sascore adsrcurve getheight keyon keyoff noise outputmode pcm pitch setadsr vag pause reinit
 EXTRA_LIBS = -lpspaudio
 EXTRA_OBJS = sascore-imports.o
 

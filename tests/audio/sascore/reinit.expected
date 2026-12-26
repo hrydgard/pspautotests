@@ -1,0 +1,36 @@
+Another core, after the voice ended:
+  init: 00000000
+  paused: 00000000, ended: ffffffff
+  key on: 00000000
+  [00] 0200 0200 0200 0200
+  [10] 0300 0300 0300 0300
+  [20] 0400 0400 0400 0400
+  [30] 0500 0500 0500 0500
+  height: 40000000
+Same core, after the voice ended:
+  init: 00000000
+  paused: 00000000, ended: ffffffff
+  key on: 00000000
+  [00] 0200 0200 0200 0200
+  [10] 0300 0300 0300 0300
+  [20] 0400 0400 0400 0400
+  [30] 0500 0500 0500 0500
+  height: 40000000
+Same core, with the voice paused:
+  init: 00000000
+  paused: 00000000, ended: ffffffff
+  key on: 00000000
+  [00] 0200 0200 0200 0200
+  [10] 0300 0300 0300 0300
+  [20] 0400 0400 0400 0400
+  [30] 0500 0500 0500 0500
+  height: 40000000
+Same core, no ADSR set:
+  init: 00000000
+  paused: 00000000, ended: ffffffff
+  key on: 00000000
+  [00] 0000 0000 0000 0000
+  [10] 0000 0000 0000 0000
+  [20] 0000 0000 0000 0000
+  [30] 0000 0000 0000 0000
+  height: 00000000
