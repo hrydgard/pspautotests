@@ -14,6 +14,9 @@
 // center of -65535 with a product above 65536 only leaves even depths, and a large Z translation
 // leaves depth in steps of a float24 ulp of the clip Z. Test Drive Unlimited's map depends on this:
 // its vertices land just around its minimum depth of 16 (#12786).
+//
+// Also what depth a float Z gives in through mode, including far outside the 16-bit range. Class of
+// Heroes 2 draws its damage numbers at 2^32 with GEQUAL, over sprites with ordinary depths (#23658).
 
 static unsigned int __attribute__((aligned(16))) list[65536];
 
@@ -104,6 +107,123 @@ static void testClipZ(float w) {
 	}
 }
 
+struct Case {
+	const char *name;
+	u32 bits;
+};
+
+static const Case inRange[] = {
+	{ "0", 0x00000000 },
+	{ "0.75", 0x3F400000 },
+	{ "1", 0x3F800000 },
+	{ "1.5", 0x3FC00000 },
+	{ "4095.75", 0x457FFC00 },
+	{ "32767.5", 0x46FFFF00 },
+	{ "32768", 0x47000000 },
+	{ "65534", 0x477FFE00 },
+	{ "65535", 0x477FFF00 },
+	{ "65535.5", 0x477FFF80 },
+};
+
+static const Case tooLarge[] = {
+	{ "65536", 0x47800000 },
+	{ "65537", 0x47800080 },
+	{ "100000", 0x47C35000 },
+	{ "131072", 0x48000000 },
+	{ "2^24", 0x4B800000 },
+	{ "2^31 - 128", 0x4EFFFFFF },
+	{ "2^31", 0x4F000000 },
+	{ "2^32 - 256", 0x4F7FFFFF },
+	{ "2^32", 0x4F800000 },
+	{ "2^33", 0x50000000 },
+	{ "2^64", 0x5F800000 },
+	{ "FLT_MAX", 0x7F7FFFFF },
+};
+
+static const Case negative[] = {
+	{ "-0", 0x80000000 },
+	{ "-0.75", 0xBF400000 },
+	{ "-1", 0xBF800000 },
+	{ "-65535", 0xC77FFF00 },
+	{ "-65536", 0xC7800000 },
+	{ "-100000", 0xC7C35000 },
+	{ "-2^31", 0xCF000000 },
+	{ "-2^32", 0xCF800000 },
+	{ "-FLT_MAX", 0xFF7FFFFF },
+};
+
+static const Case special[] = {
+	{ "inf", 0x7F800000 },
+	{ "-inf", 0xFF800000 },
+	{ "nan", 0x7FC00000 },
+	{ "-nan", 0xFFC00000 },
+};
+
+static float fromBits(u32 bits) {
+	float f;
+	memcpy(&f, &bits, sizeof(f));
+	return f;
+}
+
+static void beginThrough(int clearDepth, int func) {
+	sceGuStart(GU_DIRECT, list);
+	sceGuClearDepth(clearDepth);
+	sceGuClear(GU_DEPTH_BUFFER_BIT);
+	sceGuDepthFunc(func);
+	sceGuSendCommandi(0xD6, 0);
+	sceGuSendCommandi(0xD7, 65535);
+}
+
+static void drawThrough(int prim, int n) {
+	sceKernelDcacheWritebackRange(verts, sizeof(verts));
+	sceGuDrawArray(prim, GU_VERTEX_32BITF | GU_TRANSFORM_2D, n, NULL, verts);
+	sceGuFinish();
+	sceGuSync(0, 0);
+	sceKernelDelayThread(100);
+}
+
+static void testThroughPoints(const char *title, const Case *cases, int n) {
+	checkpointNext(title);
+	beginThrough(0x1234, GU_ALWAYS);
+	for (int i = 0; i < n; ++i) {
+		verts[i].x = 4 * i + 2;
+		verts[i].y = 2;
+		verts[i].z = fromBits(cases[i].bits);
+	}
+	drawThrough(GU_POINTS, n);
+	for (int i = 0; i < n; ++i) {
+		checkpoint("  %s: %d", cases[i].name, depthAt(i));
+	}
+}
+
+// A flat rectangle, like the game's sprites, against a cleared depth.
+static void testThroughStrip(const char *name, u32 bits, int clearDepth) {
+	beginThrough(clearDepth, GU_GEQUAL);
+	for (int i = 0; i < 4; ++i) {
+		verts[i].x = (i & 1) ? 32 : 16;
+		verts[i].y = (i & 2) ? 32 : 16;
+		verts[i].z = fromBits(bits);
+	}
+	drawThrough(GU_TRIANGLE_STRIP, 4);
+	const u16 depth = depthMirror[24 * 512 + 24];
+	checkpoint("  %s over %d: %s, %d", name, clearDepth, depth == clearDepth ? "unchanged" : "drawn", depth);
+}
+
+static void testThrough() {
+	testThroughPoints("Through mode, float Z in range", inRange, ARRAY_SIZE(inRange));
+	testThroughPoints("Through mode, float Z too large", tooLarge, ARRAY_SIZE(tooLarge));
+	testThroughPoints("Through mode, negative float Z", negative, ARRAY_SIZE(negative));
+
+	checkpointNext("Through mode, triangle strip with GEQUAL");
+	testThroughStrip("1000", 0x447A0000, 550);
+	testThroughStrip("65536", 0x47800000, 550);
+	testThroughStrip("2^31", 0x4F000000, 550);
+	testThroughStrip("2^32", 0x4F800000, 550);
+	testThroughStrip("-1", 0xBF800000, 550);
+
+	testThroughPoints("Through mode, float Z not finite", special, ARRAY_SIZE(special));
+}
+
 extern "C" int main(int argc, char *argv[]) {
 	sceGuInit();
 	sceGuStart(GU_DIRECT, list);
@@ -129,6 +249,7 @@ extern "C" int main(int argc, char *argv[]) {
 	testViewportAdd();
 	testClipZ(1.0f);
 	testClipZ(3.0f);
+	testThrough();
 
 	sceGuTerm();
 	return 0;

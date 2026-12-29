@@ -27,3 +27,53 @@
 [x]   z offset 5000/2^26: 3072
 [x]   z offset 9000/2^26: 7168
 [x]   z offset 40000/2^26: 37888
+
+[x] Through mode, float Z in range
+[r]   0: 0
+[x]   0.75: 0
+[x]   1: 1
+[x]   1.5: 1
+[x]   4095.75: 4095
+[x]   32767.5: 32767
+[x]   32768: 32768
+[x]   65534: 65534
+[x]   65535: 65535
+[x]   65535.5: 65535
+
+[x] Through mode, float Z too large
+[r]   65536: 65535
+[x]   65537: 65535
+[x]   100000: 65535
+[x]   131072: 65535
+[x]   2^24: 65535
+[x]   2^31 - 128: 65535
+[x]   2^31: 65535
+[x]   2^32 - 256: 65535
+[x]   2^32: 65535
+[x]   2^33: 65535
+[x]   2^64: 65535
+[x]   FLT_MAX: 65535
+
+[x] Through mode, negative float Z
+[r]   -0: 0
+[x]   -0.75: 0
+[x]   -1: 0
+[x]   -65535: 0
+[x]   -65536: 0
+[x]   -100000: 0
+[x]   -2^31: 0
+[x]   -2^32: 0
+[x]   -FLT_MAX: 0
+
+[x] Through mode, triangle strip with GEQUAL
+[r]   1000 over 550: drawn, 1000
+[r]   65536 over 550: drawn, 65535
+[r]   2^31 over 550: drawn, 65535
+[r]   2^32 over 550: drawn, 65535
+[r]   -1 over 550: unchanged, 550
+
+[x] Through mode, float Z not finite
+[r]   inf: 65535
+[x]   -inf: 0
+[x]   nan: 65535
+[x]   -nan: 0
