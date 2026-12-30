@@ -1,4 +1,4 @@
-TARGETS = blittiming
+TARGETS = blittiming transfertiming
 EXTRA_OBJS = sas-imports.o
 EXTRA_LIBS = -lpsppower -lpspaudio
 
