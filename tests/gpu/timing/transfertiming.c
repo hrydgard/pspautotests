@@ -6,7 +6,8 @@
 // from RAM to VRAM every frame, mostly 128 pixels wide at 32 bits, from 1 to 495 rows high. It waits for
 // the GE before flipping, so the time they take decides if it runs at 30 or 60 fps.
 //
-// Results on a PSP on 6.61, at 333/166 (it reported 333/166 when asked for 222/111 too):
+// Results on a PSP-2000 on 6.61, at 333/166. At 222/111 everything takes 1.51 to 1.54 times as long.
+// (If it says 333 when asked for 222, look for a fixed CPU clock in the custom firmware's settings.)
 // - A cost per transfer, and one per started burst of four 16-byte units in each row. 32 and 16-bit
 //   pixels cost the same.
 //     ram->vram   1.13us + 0.24us per burst (a 512x256 32-bit copy takes 1.95ms)
