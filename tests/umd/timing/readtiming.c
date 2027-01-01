@@ -9,7 +9,9 @@
 //   sectors), presumably from what the drive has read ahead. So does reading the same place again.
 // - Skipping ahead, then reading one sector: 64 sectors 150ms, 256 250ms, 1024 300ms, 4096 630ms,
 //   16384 to 131072 0.85 to 1.25s.
-// - Opening a file: disc0: 1.2ms (190ms the first time), flash0: 0.3 to 1ms, ms0: 10.5ms.
+// - Opening a file: disc0: 1.2ms (190ms the first time), flash0: 0.3 to 1.3ms, ms0: 10.5ms.
+// - Opening a file that does not exist: flash0: 0.3 to 1.3ms, but 7ms in vsh/resource, which has many
+//   files. ms0: 10.5 to 12.5ms. sceIoGetstat takes about as long as an open.
 // - Reading from flash0: 3.7 MB/s. From ms0: 16.6 MB/s (depends on the card).
 // - A read past the end of a file only takes as long as what's there: asking for 1 MB of a 472 byte
 //   file costs the same as asking for 1 KB.
@@ -138,6 +140,44 @@ static void file(const char *path, int count) {
 	printRow(name, result > 0 ? result : 0, result, us);
 }
 
+// Opens each file for the first time since boot (if nothing else has), then twice more. Then sceIoGetstat.
+static void opens() {
+	static const char *const paths[] = {
+		"flash0:/font/ltn1.pgf",
+		"flash0:/font/ltn5.pgf",
+		"flash0:/font/kr0.pgf",
+		"flash0:/vsh/resource/topmenu_plugin.rco",
+		"flash0:/vsh/resource/opening_plugin.rco",
+		"flash0:/vsh/module/opening_plugin.prx",
+		"flash0:/kd/mpeg_vsh.prx",
+		"flash0:/kd/libpsmfplayer.prx",
+		"flash0:/missing.bin",
+		"flash0:/font/missing.pgf",
+		"flash0:/vsh/resource/missing.rco",
+		"ms0:/missing.bin",
+		"ms0:/PSP/GAME/missing.bin",
+	};
+	int i, r;
+	printf("opens and sceIoGetstat\n");
+	for (i = 0; i < ARRAY_SIZE(paths); i++) {
+		SceIoStat stat;
+		u32 us[REPEATS], statUs;
+		int fd = 0, statResult;
+		for (r = 0; r < REPEATS; r++) {
+			const u32 t = now();
+			fd = sceIoOpen(paths[i], PSP_O_RDONLY, 0);
+			us[r] = now() - t;
+			if (fd >= 0) {
+				sceIoClose(fd);
+			}
+		}
+		statUs = now();
+		statResult = sceIoGetstat(paths[i], &stat);
+		statUs = now() - statUs;
+		printf("%-42s %08x  %6u %6u %6u  stat %08x %6u\n", paths[i], fd >= 0 ? 0 : fd, (unsigned int)us[0], (unsigned int)us[1], (unsigned int)us[2], statResult, (unsigned int)statUs);
+	}
+}
+
 static int activate() {
 	int result;
 	printf("sceUmdCheckMedium: %d\n", sceUmdCheckMedium());
@@ -230,6 +270,7 @@ int main(int argc, char *argv[]) {
 	g_buf = memalign(64, BUF_SIZE);
 
 	printf("%-30s %8s %8s  %7s %7s %7s\n", "", "bytes", "result", "us", "us", "us");
+	opens();
 	if (activate()) {
 		testUmd();
 	} else {
