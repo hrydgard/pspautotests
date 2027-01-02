@@ -49,16 +49,33 @@ Order:
   4 positive, 3 negative: 16384 8192
   3 negative, 4 positive: 16384 8192
   16 full positive, 16 full negative: -16 -8
-With input:
-  1 voice, same sign: 32767 32767
-  3 voices, opposite sign: 8191 0
-  4 voices, opposite sign: 8191 8191
-  3 negative voices, opposite sign: -8192 0
 Raw output:
   1: dry 16384 8192 send 16384 8192
   4: dry 32767 32767 send 32767 32767
   4 negative: dry -32768 -32768 send -32768 -32768
+Precision:
+  1 at 0400 and 0c00: dry 1 send 1
+  -1 at 0400 and 0c00: dry -1 send -1
+  1 at 0700 and 0900: dry 1 send 1
+  -1 at 0700 and 0900: dry -1 send -1
+  1 at 07c0 and 0840: dry 1 send 1
+  -1 at 07c0 and 0840: dry -1 send -1
+  1 at 07e0 and 0820: dry 1 send 1
+  -1 at 07e0 and 0820: dry -1 send -1
+  1 at 07f0 and 0810: dry 1 send 1
+  -1 at 07f0 and 0810: dry -1 send -1
+  1 at 07f8 and 0808: dry 1 send 1
+  -1 at 07f8 and 0808: dry -1 send -1
+  1 at 07fc and 0804: dry 0 send 0
+  -1 at 07fc and 0804: dry -2 send -2
+  1 at 07fe and 0802: dry 0 send 0
+  -1 at 07fe and 0802: dry -2 send -2
+  1 at 07ff and 0801: dry 0 send 0
+  -1 at 07ff and 0801: dry -2 send -2
 Dry and wet:
   1 dry, 1 wet: 32767 16384
   3 dry, 1 negative wet: 32767 16384
   1 negative dry, 3 wet: 32767 16384
+  1 negative dry, 3 wet at half volume: 8192 4096
+  3 wet at half volume: 24576 12288
+  2 negative dry, 32 - 2 wet: 32767 32767

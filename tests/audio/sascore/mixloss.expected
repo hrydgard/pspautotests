@@ -1,0 +1,29 @@
+With input:
+  1 voice, same sign: 32767 32767
+  3 voices, opposite sign: 8191 0
+  4 voices, opposite sign: 8191 8191
+  3 negative voices, opposite sign: -8192 0
+Wet:
+  wet 1 at 1000, dry 0 at 0000: 0
+  wet 7 at 1000, dry 0 at 0000: 0
+  wet 8 at 1000, dry 0 at 0000: 8
+  wet 9 at 1000, dry 0 at 0000: 8
+  wet 15 at 1000, dry 0 at 0000: 8
+  wet 16 at 1000, dry 0 at 0000: 16
+  wet 100 at 1000, dry 0 at 0000: 96
+  wet 1000 at 1000, dry 0 at 0000: 1000
+  wet 12345 at 1000, dry 0 at 0000: 12344
+  wet -1 at 1000, dry 0 at 0000: -8
+  wet -7 at 1000, dry 0 at 0000: -8
+  wet -8 at 1000, dry 0 at 0000: -8
+  wet -9 at 1000, dry 0 at 0000: -16
+  wet -100 at 1000, dry 0 at 0000: -104
+  wet -12345 at 1000, dry 0 at 0000: -12352
+  wet 12345 at 0800, dry 0 at 0000: 6172
+  wet 12345 at 0123, dry 0 at 0000: 876
+  wet -12345 at 0123, dry 0 at 0000: -878
+Dry and wet:
+  wet 8 at 0100, dry 0 at 0000: 0
+  wet 8 at 0100, dry 1 at 0800: 1
+  wet 8 at 0100, dry 1 at 07f0: 0
+  wet 100 at 1000, dry 5 at 1000: 101
